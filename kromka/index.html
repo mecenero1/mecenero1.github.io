@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Парикмахерская «Кромка»</title>
+<meta name="description" content="Мужская парикмахерская «Кромка» в Москве на Покровке: стрижки, борода, бритьё опасной бритвой. Ежедневно с 10:00 до 22:00. Запись онлайн.">
+<meta name="author" content="@mecenero">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Кромка">
+<meta property="og:url" content="https://mecenero1.github.io/kromka/">
+<meta property="og:title" content="Кромка — мужская парикмахерская на Покровке">
+<meta property="og:description" content="Стрижки, бороды и бритьё опасной бритвой. Каждый день с 10:00 до 22:00. Запись онлайн.">
+<meta property="og:image" content="https://mecenero1.github.io/kromka/preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="preload" href="assets/img/skull.webp" as="image" type="image/webp">
+<link rel="preload" href="assets/fonts/montserrat-600.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/fonts/kromka-script-bold-italic.woff" as="font" type="font/woff" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* VOICE  классическая мужская парикмахерская, спокойно и уверенно
+   IDEA   чёрно-белая фотосессия в зале: тёмный зал с клетчатым полом, свет сверху, золото на табличках
+   PICTURE череп-эмблема в луче света над клетчатым полом, под ним название и золотая кнопка
+   COLOUR светло-серый фон, почти чёрный, золото #c7a252 для линий, иконок и кнопок
+   TYPE   Montserrat заглавными для заголовков и меню, Lora курсивом для названия и подписи автора
+   LAYOUT по центру, как в образце: шапка, тёмный первый экран, приветствие, команда, прайс в две колонки, полоса, лента, контакты, подвал */
+@font-face{font-family:"Kromka Sans";font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/montserrat-400.woff) format("woff")}
+@font-face{font-family:"Kromka Sans";font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/montserrat-600.woff) format("woff")}
+@font-face{font-family:"Kromka Sans";font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/montserrat-700.woff) format("woff")}
+@font-face{font-family:"Kromka Script";font-style:italic;font-weight:700;font-display:swap;src:url(assets/fonts/kromka-script-bold-italic.woff) format("woff")}
+:root{color-scheme:light;--bg:#f4f4f4;--white:#fff;--ink:#1a1a1a;--soft:#5e5e5e;--line:#d9d9d9;--gold:#c7a252;--gold-d:#a8853a;--dark:#121212;--err:#b3261e;--ok:#1d6b3f;--g:max(5vw,18px);--s:"Kromka Script",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:88px;-webkit-text-size-adjust:100%;background:var(--bg)}
+html.lock{overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Kromka Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:4px}
+img{max-width:100%;height:auto;display:block}
+h2{font-weight:700;font-size:clamp(22px,2.4vw,28px);line-height:1.2;text-transform:uppercase;letter-spacing:.03em;text-align:center;margin:0 0 28px}
+p{margin:0 0 10px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:16px;top:-80px;background:var(--ink);color:#fff;padding:10px 16px;z-index:60}
+.skip:focus{top:12px}
+.sec{padding:clamp(56px,7vw,88px) var(--g)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 30px;font:700 13px/1 "Kromka Sans",sans-serif;text-transform:uppercase;letter-spacing:.08em;text-decoration:none;border:1px solid var(--ink);cursor:pointer;white-space:nowrap;background:transparent;color:var(--ink);border-radius:0}
+.btn:hover{background:rgba(0,0,0,.05)}
+.btn-gold,.btn-main{background:var(--gold);color:#1a1a1a;border-color:var(--gold);box-shadow:inset 0 0 0 3px var(--gold),inset 0 0 0 4px rgba(26,26,26,.55)}
+.btn-gold:hover,.btn-main:hover{background:#d4b066}
+.lnk{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer;text-align:left}
+/* шапка */
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;padding:0 var(--g);height:76px;background:var(--white);border-bottom:1px solid var(--line)}
+.nav{display:flex;gap:clamp(16px,2.6vw,40px)}
+.nav a{display:inline-flex;align-items:center;min-height:76px;font:600 13px/1 "Kromka Sans",sans-serif;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap}
+.nav a:hover{border-bottom-color:var(--gold)}
+.brand{grid-column:2;display:block}
+.sk{display:block;aspect-ratio:520/943;background:url(assets/img/skull.webp) center/contain no-repeat}
+.brand .sk{height:62px;width:34px}
+.tr{grid-column:3;justify-self:end;display:flex;align-items:center;gap:clamp(16px,2.6vw,40px)}
+.top .tel{font:600 14px/1 "Kromka Sans",sans-serif;text-decoration:none;white-space:nowrap}
+@media (min-width:900px){.top{position:sticky;top:0;z-index:20}}
+@media (max-width:1060px){.tr .nav{display:none}}
+@media (max-width:820px){.top>.nav{display:none}.top{height:64px}.brand .sk{height:52px;width:29px}.top .tel{font-size:13px}}
+/* первый экран */
+.hero{position:relative;overflow:hidden;contain:paint;min-height:min(94svh,820px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px var(--g) 110px;color:#fff;background:radial-gradient(ellipse 70% 62% at 50% 24%,#4a4a4a 0%,#1d1d1d 48%,#0a0a0a 80%)}
+.beam{position:absolute;left:50%;top:-4%;width:min(1100px,150vw);height:100%;transform:translateX(-50%);background:linear-gradient(to bottom,rgba(255,244,214,.13),rgba(255,244,214,0) 78%);clip-path:polygon(43% 0,57% 0,100% 100%,0 100%);-webkit-mask-image:linear-gradient(to right,transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(to right,transparent,#000 30%,#000 70%,transparent);pointer-events:none}
+.floor{position:absolute;left:-60%;right:-60%;bottom:-2px;height:50%;background:conic-gradient(#242424 25%,#0e0e0e 0 50%,#242424 0 75%,#0e0e0e 0) 0 0/96px 96px;transform:perspective(520px) rotateX(62deg);transform-origin:50% 100%;-webkit-mask-image:linear-gradient(to top,#000 15%,transparent 95%);mask-image:linear-gradient(to top,#000 15%,transparent 95%);pointer-events:none}
+.dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero>.in{position:relative;display:flex;flex-direction:column;align-items:center}
+.tilt{width:clamp(250px,32vw,400px);aspect-ratio:1;position:relative;transform-style:preserve-3d;transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out}
+.glow{position:absolute;inset:14%;border-radius:50%;background:radial-gradient(circle,rgba(255,240,205,.16),rgba(255,240,205,0) 68%)}
+.ring{position:absolute;inset:0;width:100%;height:100%;overflow:visible;will-change:transform}
+.ring-a{animation:spin 48s linear infinite}
+.ring-b{animation:spin 120s linear infinite reverse}
+.ring text{font:600 15px "Kromka Sans",sans-serif;fill:#e9d8a8}
+@keyframes spin{to{transform:rotate(360deg)}}
+.floaty{position:absolute;inset:0;display:grid;place-items:center;transform:translate3d(0,0,46px);animation:float 6s ease-in-out infinite;will-change:transform}
+@keyframes float{50%{transform:translate3d(0,-8px,46px)}}
+.floaty .sk{height:64%;width:auto}
+.hero.off .ring,.hero.off .floaty{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.ring-a,.ring-b,.floaty{animation:none}.tilt{transition:none}}
+.logo{font:italic 700 clamp(52px,7.4vw,88px)/1 var(--s);margin:10px 0 0;letter-spacing:-.01em;text-shadow:0 2px 24px rgba(0,0,0,.6)}
+.sub{display:flex;align-items:center;gap:14px;font:600 13px/1 "Kromka Sans",sans-serif;text-transform:uppercase;letter-spacing:.14em;margin:14px 0 28px}
+.sub::before,.sub::after{content:"";width:26px;height:2px;background:var(--gold)}
+.mouse{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);display:grid;place-items:center;width:44px;height:64px;color:#fff;opacity:.85}
+.mouse svg{width:26px;height:44px;fill:none;stroke:currentColor;stroke-width:1.6}
+section.sec,.dark,#gallery,.map{content-visibility:auto;contain-intrinsic-size:auto 700px}
+/* приветствие */
+.hello p{max-width:860px;margin:0 auto 12px;text-align:center;color:#333}
+/* команда */
+.team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,32px)}
+.pick{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:center;display:grid;gap:10px}
+.ph{aspect-ratio:1;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#3a3a3a,#141414 75%);color:#fff;font:italic 700 clamp(56px,7vw,88px)/1 var(--s);border:2px solid transparent;transition:border-color .2s}
+.pick:hover .ph,.pick:focus-visible .ph{border-color:var(--gold)}
+.pick b{font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.06em}
+.pick small{display:block;color:var(--soft);font-size:13px;margin-top:-8px}
+.pick span.go{font-size:13px;color:var(--gold-d);font-weight:600}
+@media (max-width:820px){.team{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* прайс */
+.price{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(40px,7vw,110px);max-width:960px;margin:0 auto;list-style:none;padding:0}
+.price li{display:grid;grid-template-columns:auto minmax(28px,1fr) auto;gap:16px;align-items:center;padding:12px 0;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.03em}
+.price li::after{content:"";order:2;height:1px;background:var(--gold)}
+.price li span:first-child{order:1}
+.price li span:last-child{order:3;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pnote{text-align:center;color:var(--soft);font-size:14px;margin-top:22px}
+@media (max-width:720px){.price{grid-template-columns:minmax(0,1fr)}.price li{font-size:13px;gap:12px}}
+/* тёмная полоса */
+.dark{position:relative;overflow:hidden;background:radial-gradient(ellipse 60% 70% at 50% 20%,#3a3a3a,#111 70%);color:#fff;text-align:center;padding:clamp(80px,11vw,150px) var(--g) clamp(110px,13vw,180px)}
+.dark .floor{height:60%}
+.dark blockquote{position:relative;margin:0 auto;max-width:900px;font:italic 700 clamp(30px,4.4vw,54px)/1.15 var(--s)}
+.dark p{position:relative;max-width:560px;margin:22px auto 0;color:#cfcfcf}
+/* лента */
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:16px;padding:16px var(--g);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.strip figure{margin:0;scroll-snap-align:start;aspect-ratio:4/3;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#2e2e2e,#111 78%)}
+.strip svg{width:58%;height:58%;fill:none;stroke:#d6d6d6;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.strip .g{stroke:var(--gold)}
+.strip .gf{fill:var(--gold);stroke:none}
+/* контакты */
+.cnt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 24px;max-width:1040px;margin:0 auto}
+.cnt div{display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+.cnt svg{width:30px;height:30px;fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.cnt b{display:block;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.04em}
+.cnt span,.cnt a{font-size:14px;color:var(--soft)}
+@media (max-width:900px){.cnt{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.cnt{grid-template-columns:minmax(0,1fr)}}
+.map{background:#e4e4e4;text-align:center;padding:clamp(40px,6vw,64px) var(--g)}
+.map p{color:var(--soft);margin-bottom:18px}
+/* подвал */
+.foot{background:#0d0d0d;color:#8f8f8f;padding:28px var(--g);font-size:13px}
+.frow{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px}
+.sign{display:flex;align-items:baseline;gap:10px;color:#8f8f8f}
+.sign a{font:italic 700 26px/1 var(--s);color:#fff;text-decoration:none}
+.sign a:hover{color:var(--gold)}
+.docs{display:flex;flex-wrap:wrap;gap:2px 18px}
+.docs a,.docs .lnk{color:#cfcfcf;display:inline-flex;align-items:center;min-height:32px}
+.rights{font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fff}
+.req{margin-top:18px;padding-top:16px;border-top:1px solid #262626}
+.req p{margin:0 0 4px}
+/* окна: запись и документы */
+.doc{background:var(--bg)}
+html.js .doc{display:none;position:fixed;inset:0;z-index:50;overflow-y:auto;overscroll-behavior:contain}
+html.js .doc.open{display:block}
+#booking{background:rgba(10,10,10,.72)}
+.panel{background:var(--white);max-width:520px;margin:max(5vh,16px) auto;padding:28px clamp(20px,4vw,36px) 32px}
+.panel-h{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}
+.panel-h h2{margin:0;text-align:left}
+.x{width:44px;height:44px;display:grid;place-items:center;background:none;border:1px solid var(--line);cursor:pointer;font-size:24px;line-height:1;color:var(--ink)}
+.form{display:grid;gap:16px}
+.fl{display:grid;gap:6px}
+.fl label{font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.fl label s{text-decoration:none;color:var(--gold-d)}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--white);border:1px solid #bdbdbd;border-radius:0;min-height:50px;padding:10px 14px;width:100%}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 20px) 52%,calc(100% - 14px) 52%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+input:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:0;border-color:var(--gold)}
+[aria-invalid=true]{border-color:var(--err)}
+.err{color:var(--err);font-size:13px;margin:0}
+.err:empty{display:none}
+.fl .agree{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:start;font:400 14px/1.5 "Kromka Sans",sans-serif;text-transform:none;letter-spacing:0}
+.agree input{width:20px;height:20px;min-height:0;margin:1px 0 0;padding:0;accent-color:var(--gold-d)}
+.form .btn{width:100%;margin-top:4px}
+.fine{font-size:13px;color:var(--soft);margin:0}
+.status{padding:12px 14px;border:1px solid var(--line);font-size:14px}
+.status[data-k=ok]{border-color:var(--ok)}
+.status[data-k=err],.status[data-k=demo]{border-color:var(--err)}
+@media (max-width:460px){.row{grid-template-columns:minmax(0,1fr)}.panel{margin:0;min-height:100%}}
+.doc-bar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px var(--g);background:var(--white);border-bottom:1px solid var(--line)}
+.doc-bar b{font:italic 700 24px/1 var(--s)}
+.doc-bar .btn{min-height:42px;padding:0 18px}
+.doc article{max-width:740px;margin:0 auto;padding:40px 24px 80px;font-size:15px}
+.doc article h2{text-align:left;font-size:clamp(22px,3vw,28px);margin-bottom:12px}
+.doc article h3{font-size:15px;text-transform:uppercase;letter-spacing:.04em;margin:26px 0 10px}
+.doc .ed{color:var(--soft)}
+.doc ul{padding-left:1.2em}
+.doc li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+.dt{width:100%;border-collapse:collapse;margin:8px 0}
+.dt th,.dt td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.dt thead th{font-weight:700}
+@media (max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--soft)}}
+/* окно о куки */
+.ck{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:40;width:min(400px,calc(100% - 32px));background:var(--white);color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--gold);padding:16px 18px;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.ck h2{font-size:15px;text-align:left;margin:0 0 6px}
+.ck p{color:var(--soft);margin:0}
+.ck-b{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+.ck-b .btn{flex:1 1 0;min-height:42px;padding:0 6px;font-size:11px;letter-spacing:.03em}
+.ck-b .btn-main{flex:1 1 100%}
+.ck-b .lnk{flex:0 0 100%;min-height:30px;font-size:13px}
+.ck-set{display:grid;gap:10px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.ck-set label{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start}
+.ck-set input{width:18px;height:18px;min-height:0;margin:2px 0 0;padding:0;accent-color:var(--gold-d)}
+.ck-set small{display:block;color:var(--soft);font-size:13px}
+@media (max-width:600px){.ck{left:8px;bottom:8px;width:calc(100% - 16px)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#salon">Перейти к содержанию</a>
+
+<header class="top">
+  <nav class="nav" aria-label="Разделы">
+    <a href="#salon">Салон</a>
+    <a href="#team">Команда</a>
+    <a href="#price">Прайс</a>
+  </nav>
+  <a class="brand" href="#main" aria-label="Кромка, на главную"><span class="sk" aria-hidden="true"></span></a>
+  <div class="tr">
+    <nav class="nav" aria-label="Ещё разделы">
+      <a href="#gallery">Галерея</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="tel" href="tel:+74950000000">+7 (495) 000-00-00</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h1">
+  <div class="beam" aria-hidden="true"></div>
+  <div class="floor" aria-hidden="true"></div>
+  <canvas class="dust" aria-hidden="true"></canvas>
+  <div class="in">
+    <div class="tilt" id="tilt">
+      <div class="glow" aria-hidden="true"></div>
+      <svg class="ring ring-b" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="194" fill="none" stroke="#c7a252" stroke-width="7" stroke-dasharray="1.3 8.85"/><circle cx="200" cy="200" r="186" fill="none" stroke="#c7a252" stroke-opacity=".7" stroke-width="1.2"/><circle cx="200" cy="200" r="146" fill="none" stroke="#c7a252" stroke-opacity=".7" stroke-width="1.2"/></svg>
+      <svg class="ring ring-a" viewBox="0 0 400 400" aria-hidden="true"><defs><path id="circ" d="M200 200m-160 0a160 160 0 1 1 320 0a160 160 0 1 1-320 0"/></defs><text id="ring-text" dy="5"><textPath href="#circ">МУЖСКАЯ ПАРИКМАХЕРСКАЯ • КРОМКА • МОСКВА, ПОКРОВКА, 12 • </textPath></text></svg>
+      <div class="floaty"><span class="sk" role="img" aria-label="Эмблема «Кромки»: череп с густой бородой и усами"></span></div>
+    </div>
+    <h1 class="logo" id="h1">Кромка</h1>
+    <p class="sub">Мужская парикмахерская</p>
+    <a class="btn btn-gold" href="#booking">Записаться онлайн</a>
+  </div>
+  <a class="mouse" href="#salon" aria-label="Листать вниз"><svg viewBox="0 0 26 44" aria-hidden="true"><rect x="1" y="1" width="24" height="42" rx="12"/><path d="M9 14l4 4 4-4M9 21l4 4 4-4M9 28l4 4 4-4"/></svg></a>
+</section>
+
+<section class="sec hello" id="salon" aria-labelledby="hello-t">
+  <h2 id="hello-t">Добро пожаловать!</h2>
+  <p>«Кромка» — мужская парикмахерская на Покровке. Здесь стригут, бреют и приводят в порядок бороды. Без лишних разговоров, без накруток в чеке и без спешки.</p>
+  <p>Мастер называет цену до начала работы и не отпускает, пока контур не станет ровным. Мытьё головы входит в стрижку, инструмент стерилизуем после каждого гостя, а лезвие для бритья всегда новое.</p>
+</section>
+
+<section class="sec" id="team" aria-labelledby="team-t" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="team-t">Наша команда</h2>
+    <div class="team">
+      <button class="pick m" type="button" data-name="Тимур" data-pick="Тимур" aria-label="Записаться к Тимуру, старший мастер"><span class="ph" aria-hidden="true">Т</span><b>Тимур</b><small>Старший мастер</small><span class="go">Записаться</span></button>
+      <button class="pick m" type="button" data-name="Артём" data-pick="Артём" aria-label="Записаться к Артёму, старший мастер"><span class="ph" aria-hidden="true">А</span><b>Артём</b><small>Старший мастер</small><span class="go">Записаться</span></button>
+      <button class="pick m" type="button" data-name="Глеб" data-pick="Глеб" aria-label="Записаться к Глебу, мастер"><span class="ph" aria-hidden="true">Г</span><b>Глеб</b><small>Мастер</small><span class="go">Записаться</span></button>
+      <button class="pick m" type="button" data-name="Савва" data-pick="Савва" aria-label="Записаться к Савве, мастер"><span class="ph" aria-hidden="true">С</span><b>Савва</b><small>Мастер</small><span class="go">Записаться</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="price" aria-labelledby="price-t" style="padding-top:0">
+  <h2 id="price-t">Прайс-лист</h2>
+  <ul class="price">
+    <li data-s="Мужская стрижка"><span>Мужская стрижка</span><span>от 2 400 ₽</span></li>
+    <li data-s="Борода"><span>Стрижка бороды</span><span>от 1 600 ₽</span></li>
+    <li data-s="Детская стрижка"><span>Детская стрижка</span><span>от 1 800 ₽</span></li>
+    <li data-s="Бритьё опасной бритвой"><span>Опасное бритьё</span><span>от 2 200 ₽</span></li>
+    <li data-s="Стрижка машинкой"><span>Стрижка машинкой</span><span>от 1 400 ₽</span></li>
+    <li data-s="Стрижка и борода"><span>Стрижка и борода</span><span>от 3 600 ₽</span></li>
+    <li data-s="Окантовка"><span>Окантовка</span><span>от 700 ₽</span></li>
+    <li data-s="Камуфляж седины"><span>Камуфляж седины</span><span>от 1 500 ₽</span></li>
+  </ul>
+  <p class="pnote">Цены указаны у мастера, у старшего мастера дороже. Итоговую стоимость называем до начала работы.</p>
+</section>
+
+<section class="dark" aria-label="О названии">
+  <div class="floor" aria-hidden="true"></div>
+  <blockquote>Кромка — это край лезвия и линия, по которой мастер ведёт контур</blockquote>
+  <p>Миллиметр в сторону, и стрижка уже не та. Поэтому мы не торопимся.</p>
+</section>
+
+<section id="gallery" aria-label="Галерея">
+  <div class="strip">
+    <figure><svg viewBox="0 0 160 160" role="img" aria-label="Ножницы"><circle cx="46" cy="120" r="14"/><circle cx="114" cy="120" r="14"/><path d="M55 109 124 26M105 109 36 26"/><circle class="gf" cx="80" cy="79" r="4"/></svg></figure>
+    <figure><svg viewBox="0 0 160 160" role="img" aria-label="Опасная бритва"><g transform="translate(80 84) rotate(-24) scale(.13) translate(-545 -110)"><path d="M40 58C14 58 14 102 40 102L588 98C612 98 612 62 588 62Z" fill="#d6d6d6" stroke="none"/><path d="M600 64L686 62L1046 58Q1072 58 1072 80V146Q1072 166 1050 166L726 162Q698 161 696 140L694 104Q693 94 682 94L600 96Z" stroke-width="18"/><path class="g" d="M732 138L1060 141" stroke-width="14"/></g></svg></figure>
+    <figure><svg viewBox="0 0 160 160" role="img" aria-label="Машинка для стрижки"><path d="M58 40Q58 30 68 30H92Q102 30 102 40L106 118Q106 132 92 132H68Q54 132 54 118Z"/><path class="g" d="M56 22H104M60 22V30M68 22V30M76 22V30M84 22V30M92 22V30M100 22V30"/><rect x="74" y="66" width="12" height="22" rx="3"/><path d="M80 132C80 146 104 144 116 154"/></svg></figure>
+    <figure><svg viewBox="0 0 160 160" role="img" aria-label="Расчёска"><rect x="28" y="56" width="104" height="16" rx="3"/><path d="M34 72V104M40 72V104M46 72V104M52 72V104M58 72V104M64 72V104M70 72V104M76 72V104M82 72V96M88 72V96M94 72V96M100 72V96M106 72V96M112 72V96M118 72V96M124 72V96"/></svg></figure>
+    <figure><svg viewBox="0 0 160 160" role="img" aria-label="Помазок для бритья"><path d="M60 90C52 60 60 32 80 26C100 32 108 60 100 90Z"/><path d="M72 40V86M80 34V86M88 40V86"/><rect class="g" x="58" y="90" width="44" height="8"/><path d="M62 98H98L94 136Q80 142 66 136Z"/></svg></figure>
+  </div>
+</section>
+
+<section class="sec" id="contacts" aria-labelledby="cnt-t">
+  <h2 id="cnt-t">Контакты</h2>
+  <div class="cnt">
+    <div><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12"/><path d="M15 8v7l5 3"/></svg><p><b>Ежедневно</b><span>с 10:00 до 22:00</span></p></div>
+    <div><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="7" width="24" height="17" rx="1"/><path d="m3 8 12 9 12-9"/></svg><p><b>Почта</b><a href="mailto:zapis@example.com">zapis@example.com</a></p></div>
+    <div><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M9 4h4l2 6-3 2c1.5 3 3.5 5 6.5 6.5l2-3 6 2v4c0 1.5-1 2.5-2.5 2.5C13 24 6 17 6 6.5 6 5 7.5 4 9 4Z"/></svg><p><b>Телефон</b><a href="tel:+74950000000">+7 (495) 000-00-00</a></p></div>
+    <div><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 27s9-8.5 9-15a9 9 0 0 0-18 0c0 6.5 9 15 9 15Z"/><circle cx="15" cy="12" r="3.2"/></svg><p><b>Наш адрес</b><span>г. Москва, ул. Покровка, 12</span></p></div>
+  </div>
+</section>
+<div class="map">
+  <p>Метро Китай-город, пять минут пешком. Вход со двора, ищите череп на двери.</p>
+  <a class="btn" href="https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%9F%D0%BE%D0%BA%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%2C%2012" target="_blank" rel="noopener">Открыть в Яндекс Картах</a>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="frow">
+    <p class="sign">Сайт сделал <a href="https://t.me/mecenero" target="_blank" rel="noopener">@mecenero</a></p>
+    <div class="docs">
+      <a href="#privacy">Политика обработки данных</a>
+      <a href="#consent">Согласие на обработку данных</a>
+      <a href="#cookies">Куки</a>
+      <button class="lnk" type="button" id="ck-open">Настройки куки</button>
+    </div>
+    <p class="rights">© <span id="yr">2026</span> «Кромка». Все права защищены</p>
+  </div>
+  <div class="req">
+    <p>ИП Фамилия Имя Отчество, ОГРНИП 000000000000000, ИНН 000000000000. Зарегистрирован Межрайонной ИФНС России № 46 по г. Москве. Адрес оказания услуг: г. Москва, ул. Покровка, д. 12.</p>
+    <p>Реквизиты, адрес, телефон и мастера указаны для примера.</p>
+  </div>
+</footer>
+
+<section class="doc" id="booking" role="dialog" aria-modal="true" aria-labelledby="book-t">
+  <div class="panel">
+    <div class="panel-h"><h2 id="book-t">Запись онлайн</h2><button class="x doc-x" type="button" aria-label="Закрыть">×</button></div>
+    <form class="form" id="form" novalidate>
+      <div class="fl"><label for="f-name">Имя <s aria-hidden="true">*</s></label><input id="f-name" name="name" type="text" autocomplete="given-name" maxlength="60" required aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+      <div class="fl"><label for="f-phone">Телефон <s aria-hidden="true">*</s></label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (900) 000-00-00" required aria-describedby="e-phone"><p class="err" id="e-phone"></p></div>
+      <div class="row">
+        <div class="fl"><label for="f-svc">Услуга</label><select id="f-svc" name="service"><option value="">Посоветуюсь с мастером</option></select></div>
+        <div class="fl"><label for="f-master">Мастер</label><select id="f-master" name="master"><option value="">Любой свободный</option></select></div>
+      </div>
+      <div class="row">
+        <div class="fl"><label for="f-date">День <s aria-hidden="true">*</s></label><input id="f-date" name="date" type="date" required aria-describedby="e-date"><p class="err" id="e-date"></p></div>
+        <div class="fl"><label for="f-time">Время <s aria-hidden="true">*</s></label><select id="f-time" name="time" required aria-describedby="e-time"><option value="">Выберите</option></select><p class="err" id="e-time"></p></div>
+      </div>
+      <div class="fl">
+        <label class="agree" for="f-ok"><input id="f-ok" name="consent" type="checkbox" required aria-describedby="e-ok"><span>Даю <a href="#consent">согласие на обработку персональных данных</a> и принимаю <a href="#privacy">политику обработки персональных данных</a></span></label>
+        <p class="err" id="e-ok"></p>
+      </div>
+      <button class="btn btn-gold" type="submit" id="f-send">Записаться</button>
+      <p class="fine">Телефон нужен только для подтверждения записи. Рекламу на него не отправляем.</p>
+      <div class="status" id="f-status" role="status" aria-live="polite" hidden></div>
+    </form>
+  </div>
+</section>
+
+<section class="doc" id="privacy" role="dialog" aria-modal="true" aria-labelledby="privacy-t">
+  <div class="doc-bar"><b>Кромка</b><button class="btn btn-line doc-x" type="button">Закрыть</button></div>
+  <article>
+    <h2 id="privacy-t">Политика обработки персональных данных</h2>
+    <p class="ed">Редакция от 29 ноября 2026 года</p>
+    <h3>1. Общие положения</h3>
+    <p>1.1. Политика определяет, как индивидуальный предприниматель Фамилия Имя Отчество (ОГРНИП 000000000000000, ИНН 000000000000, далее — Оператор) обрабатывает и защищает персональные данные посетителей сайта и клиентов мужской парикмахерской «Кромка». Политика составлена в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных».</p>
+    <p>1.2. Адрес Оператора: 101000, г. Москва, ул. Покровка, д. 12. Почта для обращений по вопросам персональных данных: zapis@example.com.</p>
+    <p>1.3. Ответственный за организацию обработки персональных данных: Фамилия Имя Отчество.</p>
+    <p>1.4. Политика опубликована на сайте и доступна любому посетителю без ограничений.</p>
+    <h3>2. Цели, состав данных, основания и сроки</h3>
+    <div class="scroll"><table class="dt stack">
+      <thead><tr><th>Цель</th><th>Данные</th><th>Основание</th><th>Срок</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Цель">Запись на услуги, подтверждение, перенос и отмена записи по телефону</td><td data-l="Данные">Имя, номер телефона, выбранные услуга и мастер, дата и время визита</td><td data-l="Основание">Согласие субъекта, п. 1 ч. 1 ст. 6 Закона № 152-ФЗ</td><td data-l="Срок">12 месяцев с даты записи или до отзыва согласия</td></tr>
+        <tr><td data-l="Цель">Анализ посещаемости сайта, только если посетитель включил аналитические куки</td><td data-l="Данные">Идентификатор куки, IP-адрес, сведения о браузере и устройстве, просмотренные страницы, дата и время посещения</td><td data-l="Основание">Согласие субъекта, п. 1 ч. 1 ст. 6 Закона № 152-ФЗ</td><td data-l="Срок">До отзыва согласия, но не более 12 месяцев</td></tr>
+        <tr><td data-l="Цель">Рассмотрение запросов субъектов персональных данных</td><td data-l="Данные">Имя, контактные данные, содержание запроса</td><td data-l="Основание">Исполнение обязанностей Оператора по закону, п. 2 ч. 1 ст. 6 Закона № 152-ФЗ</td><td data-l="Срок">1 год с даты ответа</td></tr>
+      </tbody>
+    </table></div>
+    <h3>3. Порядок обработки</h3>
+    <p>3.1. Оператор обрабатывает персональные данные с использованием средств автоматизации и без них. Действия с данными: сбор, запись, систематизация, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, блокирование, удаление, уничтожение.</p>
+    <p>3.2. Запись, систематизация, накопление, хранение, уточнение и извлечение персональных данных граждан Российской Федерации выполняются с использованием баз данных, находящихся на территории Российской Федерации (ч. 5 ст. 18 Закона № 152-ФЗ). Трансграничная передача персональных данных не осуществляется.</p>
+    <p>3.3. Оператор не продаёт персональные данные и не передаёт их третьим лицам, кроме случаев, предусмотренных законом, и лиц, которым Оператор поручил обработку по договору (ч. 3 ст. 6 Закона № 152-ФЗ): хостинг-провайдера сайта и сервиса онлайн-записи. Эти лица обязаны соблюдать конфиденциальность и хранить данные в России.</p>
+    <p>3.4. Если посетитель включил аналитические куки, обезличенную статистику посещений обрабатывает ООО «ЯНДЕКС» (119021, г. Москва, ул. Льва Толстого, д. 16) с помощью сервиса Яндекс Метрика.</p>
+    <p>3.5. Оператор не обрабатывает специальные категории персональных данных и биометрические персональные данные. Запись ребёнка на стрижку оформляет его родитель или другой законный представитель.</p>
+    <h3>4. Защита данных</h3>
+    <ul>
+      <li>назначен ответственный за организацию обработки персональных данных;</li>
+      <li>доступ к данным есть только у работников, которым они нужны для записи и обслуживания;</li>
+      <li>данные между браузером и сервером передаются по защищённому протоколу HTTPS;</li>
+      <li>приняты локальные акты по обработке персональных данных, работники с ними ознакомлены;</li>
+      <li>Оператор фиксирует согласие: дату, время, адрес страницы и текст согласия.</li>
+    </ul>
+    <h3>5. Права субъекта персональных данных</h3>
+    <p>5.1. Субъект вправе получать сведения об обработке своих данных (ст. 14 Закона № 152-ФЗ), требовать их уточнения, блокирования или уничтожения, если данные неполные, устаревшие, неточные или получены незаконно, отозвать согласие, а также обжаловать действия Оператора в Роскомнадзоре или в суде.</p>
+    <p>5.2. Запрос направляется на почту zapis@example.com или по адресу Оператора. Оператор отвечает в течение 10 рабочих дней с даты получения запроса. Срок может быть продлён не более чем на 5 рабочих дней, о чём Оператор сообщает с указанием причин.</p>
+    <h3>6. Отзыв согласия и уничтожение данных</h3>
+    <p>6.1. После отзыва согласия Оператор прекращает обработку и уничтожает данные в срок не более 30 дней с даты поступления отзыва, если иное не предусмотрено законом (ч. 5 ст. 21 Закона № 152-ФЗ).</p>
+    <p>6.2. Данные, цель обработки которых достигнута, уничтожаются в течение 30 дней (ч. 4 ст. 21 Закона № 152-ФЗ).</p>
+    <h3>7. Куки</h3>
+    <p>Какие куки использует сайт и как ими управлять, описано в <a href="#cookies">политике использования куки</a>.</p>
+    <h3>8. Заключительные положения</h3>
+    <p>Оператор может изменять политику. Новая редакция действует с момента публикации на сайте. Ранее полученные согласия действуют на тех условиях, на которых были даны.</p>
+  </article>
+</section>
+
+<section class="doc" id="consent" role="dialog" aria-modal="true" aria-labelledby="consent-t">
+  <div class="doc-bar"><b>Кромка</b><button class="btn btn-line doc-x" type="button">Закрыть</button></div>
+  <article>
+    <h2 id="consent-t">Согласие на обработку персональных данных</h2>
+    <p class="ed">Редакция от 29 ноября 2026 года</p>
+    <p>Отмечая поле «Даю согласие на обработку персональных данных» в форме записи на сайте, я свободно, своей волей и в своём интересе даю конкретное, предметное, информированное, сознательное и однозначное согласие индивидуальному предпринимателю Фамилия Имя Отчество (ОГРНИП 000000000000000, ИНН 000000000000, адрес: 101000, г. Москва, ул. Покровка, д. 12, далее — Оператор) на обработку моих персональных данных на следующих условиях.</p>
+    <p>1. Перечень данных: имя; номер телефона; выбранные услуга и мастер; дата и время визита.</p>
+    <p>2. Цель обработки: запись на услуги мужской парикмахерской «Кромка», подтверждение, перенос или отмена записи по телефону.</p>
+    <p>3. Действия с данными: сбор, запись, систематизация, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, блокирование, удаление, уничтожение, с использованием средств автоматизации и без них.</p>
+    <p>4. Передача: только лицам, которым Оператор поручил обработку по договору (хостинг-провайдеру сайта, сервису онлайн-записи), при условии хранения данных на территории Российской Федерации. Распространение данных неограниченному кругу лиц и трансграничная передача не осуществляются.</p>
+    <p>5. Срок действия: 12 месяцев с даты записи или до отзыва согласия.</p>
+    <p>6. Отзыв: я могу отозвать согласие, направив заявление на почту zapis@example.com или по адресу Оператора. После отзыва Оператор прекращает обработку и уничтожает данные в срок не более 30 дней, если иное не предусмотрено законом.</p>
+    <p>7. Согласие не включает рекламные рассылки: Оператор не отправляет рекламу на указанный номер.</p>
+    <p>8. Я ознакомлен(а) с <a href="#privacy">политикой обработки персональных данных</a>.</p>
+  </article>
+</section>
+
+<section class="doc" id="cookies" role="dialog" aria-modal="true" aria-labelledby="cookies-t">
+  <div class="doc-bar"><b>Кромка</b><button class="btn btn-line doc-x" type="button">Закрыть</button></div>
+  <article>
+    <h2 id="cookies-t">Политика использования куки</h2>
+    <p class="ed">Редакция от 29 ноября 2026 года</p>
+    <p>Куки (англ. cookie) — небольшие файлы, которые сайт сохраняет в браузере. Похожим образом работает локальное хранилище браузера. Ниже перечислено, что и зачем сохраняет этот сайт.</p>
+    <h3>1. Какие куки используются</h3>
+    <div class="scroll"><table class="dt stack">
+      <thead><tr><th>Категория</th><th>Зачем нужны</th><th>Срок</th><th>Когда включены</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Категория">Необходимые</td><td data-l="Зачем">Запоминают ваш выбор в окне о куки, чтобы оно не появлялось при каждом визите. Хранятся в локальном хранилище браузера</td><td data-l="Срок">12 месяцев</td><td data-l="Включены">Всегда</td></tr>
+        <tr><td data-l="Категория">Аналитические</td><td data-l="Зачем">Яндекс Метрика (ООО «ЯНДЕКС») считает посещения и показывает, какими разделами пользуются. Названия: _ym_uid, _ym_d, _ym_isad и другие куки сервиса</td><td data-l="Срок">До 1 года</td><td data-l="Включены">Только с вашего согласия</td></tr>
+      </tbody>
+    </table></div>
+    <h3>2. Как управлять куки</h3>
+    <p>Изменить выбор можно в любой момент кнопкой «Настройки куки» внизу сайта или в настройках браузера. Отказ от аналитических куки не влияет на работу сайта и запись. Если вы отключили аналитику, она перестанет работать после перезагрузки страницы.</p>
+    <h3>3. Обработка данных</h3>
+    <p>Сведения, полученные с помощью куки, обрабатываются в соответствии с <a href="#privacy">политикой обработки персональных данных</a>.</p>
+  </article>
+</section>
+
+<div class="ck" id="ck" role="region" aria-labelledby="ck-t" hidden>
+  <h2 id="ck-t">Мы используем куки</h2>
+  <p>Необходимые нужны для работы сайта. Аналитические включаем только с вашего согласия. Подробнее в <a href="#cookies">политике использования куки</a>.</p>
+  <div class="ck-set" id="ck-set" hidden>
+    <label><input type="checkbox" checked disabled><span><b>Необходимые</b><small>Запоминают ваш выбор. Отключить нельзя</small></span></label>
+    <label for="ck-an"><input type="checkbox" id="ck-an"><span><b>Аналитические</b><small>Яндекс Метрика, статистика посещений</small></span></label>
+  </div>
+  <div class="ck-b">
+    <button class="btn btn-line" type="button" id="ck-all">Принять все</button>
+    <button class="btn btn-line" type="button" id="ck-min">Только необходимые</button>
+    <button class="btn btn-main" type="button" id="ck-save" hidden>Сохранить выбор</button>
+    <button class="lnk" type="button" id="ck-cfg" aria-expanded="false" aria-controls="ck-set">Настроить</button>
+  </div>
+</div>
+
+
+
+<script>
+{
+/* Настройки сайта. bookingEndpoint: адрес обработчика заявок на сервере в России (POST, JSON).
+   metrikaId: номер счётчика Яндекс Метрики. Пока поля пустые, заявки не отправляются, а Метрика не загружается. */
+const CONFIG = { bookingEndpoint: '', metrikaId: '' };
+const PHONE = '+7 (495) 000-00-00';
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+$('#yr').textContent = String(new Date().getFullYear());
+
+/* окна: запись и документы, открываются друг поверх друга */
+const stack = [];
+const openDoc = id => {
+  const d = id && document.getElementById(id);
+  if (!d || !d.classList.contains('doc')) return false;
+  if (stack.some(x => x.d === d)) return true;
+  stack.push({ d, back: document.activeElement });
+  d.style.zIndex = String(50 + stack.length);
+  d.classList.add('open');
+  document.documentElement.classList.add('lock');
+  d.scrollTop = 0;
+  const x = $('.doc-x', d); if (x) x.focus();
+  return true;
+};
+const closeDoc = () => {
+  const top = stack.pop();
+  if (!top) return;
+  top.d.classList.remove('open');
+  if (!stack.length) document.documentElement.classList.remove('lock');
+  if (location.hash === '#' + top.d.id) { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} }
+  if (top.back && top.back.focus) top.back.focus();
+};
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#"]');
+  if (!a) return;
+  if (openDoc(a.getAttribute('href').slice(1))) { e.preventDefault(); return; }
+  while (stack.length) closeDoc();
+});
+$$('.doc-x').forEach(b => b.addEventListener('click', closeDoc));
+$('#booking').addEventListener('click', e => { if (e.target.id === 'booking') closeDoc(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDoc(); });
+window.addEventListener('hashchange', () => openDoc(location.hash.slice(1)));
+if (location.hash) openDoc(location.hash.slice(1));
+
+/* куки */
+const KEY = 'kromka-consent-v1';
+const ck = $('#ck'), set = $('#ck-set'), an = $('#ck-an'), cfg = $('#ck-cfg'), save = $('#ck-save');
+const readC = () => { try { const v = JSON.parse(localStorage.getItem(KEY)); if (v && Date.now() - v.ts < 365 * 864e5) return v; } catch (e) {} return null; };
+const loadMetrika = () => {
+  if (!CONFIG.metrikaId || window.ym) return;
+  /* сюда вставляется официальный код счётчика Яндекс Метрики: он загрузится только после согласия */
+};
+const showSet = on => { set.hidden = !on; save.hidden = !on; cfg.hidden = on; cfg.setAttribute('aria-expanded', String(on)); };
+const store = analytics => {
+  const v = { necessary: true, analytics: !!analytics, ts: Date.now() };
+  try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {}
+  ck.hidden = true; showSet(false);
+  if (v.analytics) loadMetrika();
+};
+const showBanner = withSet => { const v = readC(); an.checked = !!(v && v.analytics); showSet(!!withSet); ck.hidden = false; };
+$('#ck-all').addEventListener('click', () => store(true));
+$('#ck-min').addEventListener('click', () => store(false));
+cfg.addEventListener('click', () => showSet(set.hidden));
+save.addEventListener('click', () => store(an.checked));
+$('#ck-open').addEventListener('click', () => { showBanner(true); an.focus(); });
+const saved = readC();
+if (saved) { if (saved.analytics) loadMetrika(); } else showBanner(false);
+
+/* форма записи */
+const f = $('#form'), svc = $('#f-svc'), master = $('#f-master'), date = $('#f-date'), time = $('#f-time'), phone = $('#f-phone'), status = $('#f-status'), send = $('#f-send');
+svc.insertAdjacentHTML('beforeend', $$('#price [data-s]').map(x => `<option>${x.dataset.s}</option>`).join(''));
+master.insertAdjacentHTML('beforeend', $$('.m[data-name]').map(m => `<option>${m.dataset.name}</option>`).join(''));
+const pad = n => String(n).padStart(2, '0');
+const ymd = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const today = new Date();
+date.min = ymd(today);
+date.max = ymd(new Date(today.getFullYear(), today.getMonth(), today.getDate() + 30));
+const slots = [];
+for (let m = 600; m <= 1260; m += 30) slots.push(`${pad(Math.floor(m / 60))}:${pad(m % 60)}`);
+const fillSlots = () => {
+  const keep = time.value, now = new Date(), isToday = date.value === ymd(now);
+  const limit = now.getHours() * 60 + now.getMinutes() + 30;
+  time.innerHTML = '<option value="">Выберите</option>' + slots.map(s => {
+    const [h, mi] = s.split(':').map(Number);
+    const off = isToday && h * 60 + mi < limit;
+    return `<option${off ? ' disabled' : ''}${s === keep && !off ? ' selected' : ''}>${s}</option>`;
+  }).join('');
+};
+fillSlots();
+date.addEventListener('change', fillSlots);
+const fmt = v => {
+  let d = v.replace(/\D/g, '');
+  if (!d) return '';
+  if (d[0] === '8') d = '7' + d.slice(1);
+  if (d[0] !== '7') d = '7' + d;
+  d = d.slice(0, 11);
+  let s = '+7';
+  if (d.length > 1) s += ' (' + d.slice(1, 4);
+  if (d.length > 4) s += ') ' + d.slice(4, 7);
+  if (d.length > 7) s += '-' + d.slice(7, 9);
+  if (d.length > 9) s += '-' + d.slice(9, 11);
+  return s;
+};
+phone.addEventListener('input', () => { phone.value = fmt(phone.value); });
+const err = (input, id, msg) => { $('#' + id).textContent = msg; input.setAttribute('aria-invalid', msg ? 'true' : 'false'); return !msg; };
+const say = (kind, text) => { status.dataset.k = kind; status.textContent = text; status.hidden = false; };
+$$('[data-pick]').forEach(b => b.addEventListener('click', () => { master.value = b.dataset.pick; openDoc('booking'); }));
+f.addEventListener('submit', async e => {
+  e.preventDefault();
+  status.hidden = true;
+  const name = $('#f-name').value.trim(), digits = phone.value.replace(/\D/g, ''), ok = $('#f-ok');
+  const checks = [
+    err($('#f-name'), 'e-name', name.length < 2 ? 'Напишите, как к вам обращаться' : ''),
+    err(phone, 'e-phone', digits.length !== 11 ? 'Укажите номер полностью: 10 цифр после +7' : ''),
+    err(date, 'e-date', !date.value ? 'Выберите день' : (date.value < date.min ? 'Этот день уже прошёл' : '')),
+    err(time, 'e-time', !time.value ? 'Выберите время' : ''),
+    err(ok, 'e-ok', !ok.checked ? 'Без согласия мы не можем принять заявку. Записаться можно и по телефону.' : '')
+  ];
+  if (checks.includes(false)) { const bad = $('[aria-invalid=true]', f); if (bad) bad.focus(); return; }
+  const data = {
+    name, phone: '+' + digits, service: svc.value, master: master.value, date: date.value, time: time.value,
+    consent: { accepted: true, document: 'Согласие на обработку персональных данных, редакция от 29.11.2026', at: new Date().toISOString(), page: location.href }
+  };
+  if (!CONFIG.bookingEndpoint) {
+    say('demo', `Форма пока не подключена к серверу, заявка не отправлена. Запишитесь по телефону: ${PHONE}.`);
+    return;
+  }
+  send.disabled = true; send.textContent = 'Отправляем…';
+  try {
+    const r = await fetch(CONFIG.bookingEndpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+    if (!r.ok) throw new Error(String(r.status));
+    say('ok', 'Заявка принята. Администратор перезвонит, чтобы подтвердить запись.');
+    f.reset(); fillSlots();
+  } catch (x) {
+    say('err', `Заявка не отправилась. Проверьте интернет и попробуйте ещё раз или позвоните: ${PHONE}.`);
+  } finally { send.disabled = false; send.textContent = 'Записаться'; }
+});
+}
+</script>
+<script>
+{
+  const hero = document.querySelector('.hero');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* надпись ровно по кругу */
+  const fit = () => {
+    const t = document.getElementById('ring-text');
+    if (!t || !t.getComputedTextLength) return;
+    t.style.letterSpacing = '0px';
+    const n = t.textContent.length, len = t.getComputedTextLength(), c = 2 * Math.PI * 160;
+    if (len > 0 && n > 0) t.style.letterSpacing = Math.max(0, (c - len) / n) + 'px';
+  };
+  (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(fit);
+  /* наклон медальона за мышкой, только на компьютере */
+  const tilt = document.getElementById('tilt');
+  if (!still && matchMedia('(pointer: fine)').matches && tilt) {
+    let rx = 0, ry = 0, raf = 0;
+    hero.addEventListener('pointermove', e => {
+      const r = hero.getBoundingClientRect();
+      ry = ((e.clientX - r.left) / r.width - .5) * 16;
+      rx = -((e.clientY - r.top) / r.height - .5) * 12;
+      if (!raf) raf = requestAnimationFrame(() => { raf = 0; tilt.style.setProperty('--rx', rx.toFixed(2) + 'deg'); tilt.style.setProperty('--ry', ry.toFixed(2) + 'deg'); });
+    });
+    hero.addEventListener('pointerleave', () => { tilt.style.setProperty('--rx', '0deg'); tilt.style.setProperty('--ry', '0deg'); });
+  }
+  /* пылинки в луче света */
+  const cv = hero.querySelector('.dust'), ctx = cv.getContext && cv.getContext('2d');
+  let W = 0, H = 0, run = false, last = 0;
+  const P = [];
+  const size = () => {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = hero.clientWidth; H = hero.clientHeight;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  };
+  const seed = () => {
+    P.length = 0;
+    const n = Math.round(Math.min(90, W / 14));
+    for (let i = 0; i < n; i++) P.push({ x: W / 2 + (Math.random() - .5) * W * .7, y: Math.random() * H, r: Math.random() * 1.3 + .4, vy: -(Math.random() * 14 + 6), vx: (Math.random() - .5) * 6, a: Math.random() * .45 + .15, t: Math.random() * 6.28 });
+  };
+  const frame = ts => {
+    if (!run) return;
+    const dt = Math.min(.05, (ts - (last || ts)) / 1000); last = ts;
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = '#f2e2b4';
+    for (const p of P) {
+      p.x += p.vx * dt; p.y += p.vy * dt; p.t += dt * 1.6;
+      if (p.y < -6) { p.y = H + 6; p.x = W / 2 + (Math.random() - .5) * W * .7; }
+      const k = (p.x - W / 2) / (W * .28), beam = Math.exp(-k * k);
+      ctx.globalAlpha = p.a * beam * (.65 + .35 * Math.sin(p.t));
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.283); ctx.fill();
+    }
+    requestAnimationFrame(frame);
+  };
+  const start = () => { if (run || still || !ctx) return; run = true; last = 0; requestAnimationFrame(frame); };
+  const stop = () => { run = false; };
+  if (ctx && !still) {
+    size(); seed();
+    const ro = new ResizeObserver(() => { size(); seed(); }); ro.observe(hero);
+    const io = new IntersectionObserver(es => { const on = es[0].isIntersecting && !document.hidden; hero.classList.toggle('off', !on); on ? start() : stop(); });
+    io.observe(hero);
+    document.addEventListener('visibilitychange', () => { if (document.hidden) { stop(); hero.classList.add('off'); } else { hero.classList.remove('off'); start(); } });
+  }
+}
+</script>
+</body>
+</html>
