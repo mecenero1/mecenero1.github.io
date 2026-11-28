@@ -1,0 +1,1843 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Обществознание ЕГЭ-2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study: brisk, clear, a notebook that quizzes you back
+   IDEA a student's exam notebook: ultramarine cover, outline plans marked with yellow highlighter, answer cells like the ЕГЭ blank
+   PICTURE the open plan card; on other tabs a flashcard, an answer sheet, a supply-and-demand chart on graph paper
+   COLOUR white paper, ultramarine #2436d1 cover band, highlighter #ffe14d, red pencil #d9322a for mistakes
+   TYPE Onest 800 for titles, Onest 400/500 for text
+   LAYOUT laptop: blue band with stats, tab row, topic list 320px beside the card; phone: band, scrolling tabs, card, list below */
+:root{color-scheme:light;--bg:#fff;--ink:#13151d;--mut:#596073;--line:#e2e5ee;--soft:#f2f4fb;--card:#fff;--blue:#2436d1;--band:#2436d1;--hl:#ffe14d;--red:#d9322a;--ok:#138048;--okbg:#e3f6ea;--redbg:#fde7e5;--onb:#dfe3ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#10121a;--ink:#eceef7;--mut:#a4abbe;--line:#2a2f40;--soft:#191c28;--card:#151824;--blue:#8593ff;--band:#1b2696;--hl:#6e5e12;--red:#ff7a70;--ok:#4fd18d;--okbg:#123224;--redbg:#3a1716;--onb:#cdd3ff}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#10121a;--ink:#eceef7;--mut:#a4abbe;--line:#2a2f40;--soft:#191c28;--card:#151824;--blue:#8593ff;--band:#1b2696;--hl:#6e5e12;--red:#ff7a70;--ok:#4fd18d;--okbg:#123224;--redbg:#3a1716;--onb:#cdd3ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Onest,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,4vw,env(safe-area-inset-left,0px));padding-right:max(16px,4vw,env(safe-area-inset-right,0px))}
+.top{background:var(--band);color:#fff;padding:clamp(22px,4vw,44px) 0 clamp(20px,3vw,34px)}
+.hd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:end}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.04;letter-spacing:-.02em;font-weight:800;margin:0 0 12px;text-wrap:balance}
+.lead{margin:0;max-width:56ch;color:var(--onb)}
+.stats{display:grid;grid-template-columns:repeat(3,auto);gap:8px 32px}
+.stats div{display:grid;align-content:end}
+.stats b{font-size:clamp(28px,3.6vw,40px);font-weight:800;line-height:1;white-space:nowrap;letter-spacing:-.02em}
+.stats small{font-size:.5em;font-weight:500;opacity:.75}
+.stats span{font-size:13px;color:var(--onb);margin-top:6px;line-height:1.3}
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabrow{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.tabrow::-webkit-scrollbar{display:none}
+.tabrow a{flex:none;display:flex;align-items:center;min-height:52px;padding:0 14px;color:var(--mut);text-decoration:none;font-weight:500;border-bottom:3px solid transparent}
+.tabrow a:hover{color:var(--ink)}
+.tabrow a.on{color:var(--ink);border-bottom-color:var(--blue);font-weight:700}
+.tabrow a:focus-visible{outline:2px solid var(--blue);outline-offset:-4px}
+.view{padding-block:24px 56px}
+.pgrid{display:grid;grid-template-columns:300px minmax(0,1fr);grid-template-areas:"list main";gap:32px;align-items:start}
+.pmain{grid-area:main}
+.plist{grid-area:list;position:sticky;top:68px;max-height:calc(100vh - 84px);overflow:auto;padding:2px 4px 2px 2px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:32px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,32px)}
+.pc-top{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.sec{font-size:13px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--soft);color:var(--blue)}
+.cnt,.meta{font-size:13px;color:var(--mut)}
+h2{font-size:clamp(24px,3.2vw,34px);line-height:1.1;letter-spacing:-.015em;margin:0 0 18px;font-weight:800;text-wrap:balance}
+h2.q,h2.pw{font-size:clamp(20px,2.4vw,26px);line-height:1.25}
+h3{font-size:19px;margin:0 0 8px}
+.seg{display:inline-flex;flex-wrap:wrap;background:var(--soft);border-radius:12px;padding:4px;gap:4px;margin-bottom:18px}
+.seg button{border:0;background:none;font:inherit;font-weight:500;color:var(--mut);padding:8px 14px;border-radius:9px;min-height:40px;cursor:pointer}
+.seg button.on{background:var(--card);color:var(--ink);font-weight:700;box-shadow:0 1px 3px rgba(0,0,0,.14)}
+.seg button:focus-visible{outline:2px solid var(--blue)}
+.legend{font-size:14px;color:var(--mut);margin:0 0 14px}
+mark{background:linear-gradient(transparent 8%,var(--hl) 8%,var(--hl) 90%,transparent 90%);color:inherit;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.plan{list-style:none;margin:0;padding:0;counter-reset:pt}
+.plan>li{counter-increment:pt;position:relative;padding:14px 0 14px 46px;border-top:1px solid var(--line)}
+.plan>li:first-child{border-top:0;padding-top:4px}
+.plan>li::before{content:counter(pt) ".";position:absolute;left:0;top:10px;width:36px;text-align:right;font-size:26px;font-weight:800;color:var(--blue);line-height:1}
+.plan>li:first-child::before{top:0}
+.ph{font-weight:700;font-size:18px;line-height:1.35}
+.sub{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px}
+.sub li{padding-left:24px;text-indent:-24px}
+.sub b{display:inline-block;width:24px;text-indent:0;color:var(--mut);font-weight:500}
+.rc>button{all:unset;box-sizing:border-box;display:block;width:100%;cursor:pointer;border-radius:10px}
+.rc>button:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.cover{display:block;border:2px dashed var(--line);border-radius:10px;padding:9px 14px;color:var(--mut);font-weight:500}
+.rc>button:hover .cover{border-color:var(--blue);color:var(--ink)}
+.btn{font:inherit;font-weight:700;min-height:44px;padding:9px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;text-align:center}
+.btn:hover{border-color:var(--blue)}
+.btn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.btn:disabled{cursor:default}
+.btn.pri{background:var(--blue);border-color:var(--blue);color:var(--bg)}
+.btn.pri:disabled{opacity:.45}
+.btn.ok.on,.btn.good{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.btn.rep.on,.btn.bad{background:var(--redbg);border-color:var(--red);color:var(--red)}
+.btn.ic{width:44px;padding:0;font-size:22px;line-height:1}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.two>*{flex:1 1 140px}
+.pact{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.pact .sp{flex:1 1 0}
+input[type=search]{width:100%;font:inherit;font-size:16px;padding:11px 14px;min-height:46px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+input[type=search]:focus,textarea:focus{outline:2px solid var(--blue);outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.chip{font:inherit;font-size:14px;font-weight:500;padding:6px 12px;min-height:40px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.pi{display:grid;grid-template-columns:12px minmax(0,1fr);gap:0 10px;width:100%;text-align:left;font:inherit;padding:9px 10px;border:0;border-radius:10px;background:none;color:var(--ink);cursor:pointer;align-items:center}
+.pi:hover,.pi.on{background:var(--soft)}
+.pi:focus-visible{outline:2px solid var(--blue)}
+.pi span{font-weight:500;line-height:1.3}
+.pi small{grid-column:2;color:var(--mut);font-size:13px}
+.dot{width:11px;height:11px;border-radius:50%;border:2px solid var(--line);align-self:start;margin-top:5px}
+.dot.k{background:var(--blue);border-color:var(--blue)}
+.dot.a{background:var(--red);border-color:var(--red)}
+.empty{color:var(--mut);padding:8px 10px}
+textarea{width:100%;font:inherit;font-size:16px;line-height:1.5;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--soft);color:var(--ink);resize:vertical;min-height:220px}
+.res{margin-top:16px;padding:14px 18px;border-radius:12px;background:var(--soft)}
+.res p{margin:6px 0}
+.rl{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.rl li{padding-left:24px;position:relative}
+.rl li::before{position:absolute;left:0;font-weight:800}
+.rl .g::before{content:"✓";color:var(--ok)}
+.rl .b::before{content:"!";color:var(--red);left:5px}
+.model{margin-top:20px;padding-top:18px;border-top:2px solid var(--line)}
+.chk{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.chk input,.tog input{width:20px;height:20px;margin:3px 0 0;flex:none;accent-color:var(--blue)}
+.tog{display:flex;gap:10px;align-items:flex-start;cursor:pointer;margin:6px 0 14px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.side{display:grid;gap:16px}
+.side .card{padding:20px}
+.flash{all:unset;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:14px;width:100%;min-height:320px;padding:clamp(22px,4vw,44px);border-radius:20px;background:var(--band);color:#fff;cursor:pointer}
+.flash:focus-visible{outline:3px solid var(--hl);outline-offset:3px}
+.flash .sec{align-self:flex-start;background:rgba(255,255,255,.16);color:#fff}
+.flash .term{font-size:clamp(28px,4.6vw,46px);font-weight:800;line-height:1.08;letter-spacing:-.02em;overflow-wrap:anywhere}
+.flash .hint{color:var(--onb);font-size:15px}
+.flash .def{font-size:clamp(17px,2vw,21px);line-height:1.5}
+.flash.back{background:repeating-linear-gradient(var(--card) 0 33px,var(--line) 33px 34px);color:var(--ink);border:2px solid var(--blue)}
+.flash.back .sec{background:var(--soft);color:var(--blue)}
+.flash.back .term{font-size:clamp(22px,3vw,30px);color:var(--blue)}
+.bar{height:10px;border-radius:99px;background:var(--soft);overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%;background:var(--blue);border-radius:99px}
+details summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+dl{margin:10px 0 0;display:grid;gap:10px;max-height:460px;overflow:auto}
+dt{font-weight:700}
+dd{margin:0;color:var(--mut);font-size:15px}
+.st{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.sti{all:unset;box-sizing:border-box;display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start;width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;cursor:pointer;line-height:1.45}
+.sti:hover{border-color:var(--blue)}
+.sti:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.sti b{display:grid;place-items:center;width:32px;height:32px;border:2px solid var(--line);border-radius:6px;font-weight:800}
+.sti.on{border-color:var(--ink)}
+.sti.on b{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sti.good{background:var(--okbg);border-color:var(--ok)}
+.sti.bad{background:var(--redbg);border-color:var(--red)}
+.sti.miss{border:2px dashed var(--ok)}
+.sti em{display:block;font-style:normal;font-size:13px;font-weight:700;margin-top:4px}
+.sti.good em,.sti.miss em{color:var(--ok)}
+.sti.bad em{color:var(--red)}
+.ans{display:flex;align-items:center;gap:10px 14px;margin-top:20px;flex-wrap:wrap;font-weight:700}
+.cells{display:flex;padding-left:2px}
+.cells i{display:grid;place-items:center;width:38px;height:44px;border:2px solid var(--ink);margin-left:-2px;font-style:normal;font-weight:800;font-size:22px}
+.score{padding:6px 12px;border-radius:99px;font-size:14px;white-space:nowrap}
+.s2{background:var(--okbg);color:var(--ok)}
+.s1{background:var(--soft);color:var(--ink)}
+.s0{background:var(--redbg);color:var(--red)}
+.ggrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-areas:"sit fig" "ques fig";gap:20px 32px;align-items:start}
+.gsit{grid-area:sit}
+.gfig{grid-area:fig;position:sticky;top:68px}
+.gques{grid-area:ques}
+.mk{font-size:15px;color:var(--mut);margin:0 0 4px;font-weight:500}
+.ft{font-size:clamp(21px,2.6vw,28px);font-weight:800;line-height:1.2;margin:0;letter-spacing:-.01em;text-wrap:balance}
+.fig{position:relative;min-height:360px;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:600 14px Onest,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+.gr{stroke:var(--line);stroke-width:1}
+.ax{stroke:var(--ink);stroke-width:1.6;fill:none}
+.axh{fill:var(--ink)}
+.cD{stroke:var(--blue);stroke-width:3.2;stroke-linecap:round}
+.cS{stroke:var(--red);stroke-width:3.2;stroke-linecap:round}
+.sh{stroke-dasharray:9 7}
+.gd{stroke:var(--mut);stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+.pt{fill:var(--ink)}
+.arw{stroke:var(--ink);stroke-width:2;fill:none}
+text.lD{fill:var(--blue)}
+text.lS{fill:var(--red)}
+text.m{fill:var(--mut);font-weight:500}
+.qg{margin-bottom:16px}
+.qg p{margin:0 0 8px;font-weight:700}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts .btn{flex:1 1 150px;font-weight:500}
+.opts .btn.on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);font-weight:700}
+.tip{font-size:15px}
+.tip ol,.tip ul{margin:8px 0 0;padding-left:20px}
+.tip li{margin-bottom:4px}
+.bodies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
+.bodies .btn{min-height:58px;font-size:16px}
+.mn{display:grid;gap:12px;margin:0;padding:0;list-style:none;font-size:15px}
+.mn b{display:block;color:var(--blue)}
+.cheat h4{margin:14px 0 4px;font-size:15px}
+.cheat ul{margin:0;padding-left:18px;font-size:14px;color:var(--mut)}
+.egrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 32px;align-items:start}
+.facts{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0 0 16px}
+.facts div b{display:block;font-size:clamp(28px,3.4vw,38px);font-weight:800;line-height:1;color:var(--blue);letter-spacing:-.02em}
+.facts div span{font-size:13px;color:var(--mut)}
+.scroll{overflow-x:auto}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.tbl th{font-size:13px;color:var(--mut);font-weight:500}
+.tbl td.n{font-weight:800;color:var(--blue);white-space:nowrap;width:3.4em}
+.tbl td.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tbl tr.pt2 td{background:var(--soft);font-weight:700;font-size:14px}
+.egrid .card+.card{margin-top:0}
+.ecol{display:grid;gap:24px}
+.ecol p,.ecol li{font-size:15px}
+.ecol ul{padding-left:20px;margin:8px 0 0}
+footer{border-top:1px solid var(--line);padding-block:28px 40px;color:var(--mut);font-size:14px}
+footer p{margin:0 0 10px;max-width:80ch}
+footer a{color:var(--blue)}
+footer ul{margin:0;padding-left:18px}
+.exp h3{margin:22px 0 8px;font-size:17px}
+.exp h3:first-child{margin-top:0}
+.exp p{margin:0}
+.ex{margin:0;padding-left:22px;display:grid;gap:8px}
+.trap{margin-top:20px;padding:12px 16px;border-radius:12px;background:var(--redbg)}
+.trap b{color:var(--red)}
+dl.tl{max-height:none;overflow:visible;margin:0}
+.mopts{display:grid;gap:8px;margin-top:18px}
+.mopts .btn{text-align:left;font-weight:500;min-height:52px;padding:12px 16px;line-height:1.4}
+.werr{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:10px}
+.werr li{display:grid;gap:4px;padding:10px 14px;background:var(--soft);border-radius:10px;font-size:15px}
+.werr b{color:var(--ok)}
+.streak b{display:block;font-size:52px;font-weight:800;line-height:1;color:var(--blue);letter-spacing:-.02em}
+.streak span{font-weight:700}
+.mcats{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 14px;padding:12px 14px;background:var(--soft);border-radius:12px}
+.mcats span{display:flex;align-items:center;gap:8px;font-weight:500}
+.mcats b{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:6px;background:var(--ink);color:var(--bg);font-size:14px;flex:none}
+.mrows{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.mrow{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:12px}
+.mrow.good{background:var(--okbg);border-color:var(--ok)}
+.mrow.bad{background:var(--redbg);border-color:var(--red)}
+.mrow em{display:block;font-style:normal;font-size:13px;font-weight:700;color:var(--red);margin-top:2px}
+.ml{font-weight:800;color:var(--blue)}
+.mb{display:flex;gap:6px;flex-wrap:wrap}
+.mc{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:800;cursor:pointer}
+.mc:hover{border-color:var(--blue)}
+.mc:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.mc.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.mc:disabled{cursor:default}
+.ansgrid{border-collapse:collapse}
+.ansgrid th,.ansgrid td{border:2px solid var(--ink);width:38px;text-align:center;font-weight:800}
+.ansgrid th{font-size:14px;height:28px;color:var(--mut)}
+.ansgrid td{height:40px;font-size:20px}
+@media(max-width:899px){
+.pgrid,.duo{grid-template-columns:minmax(0,1fr);grid-template-areas:"main" "list"}
+.plist{position:static;max-height:none;overflow:visible}
+.ggrid{grid-template-columns:minmax(0,1fr);grid-template-areas:"sit" "fig" "ques"}
+.gfig{position:static}
+.egrid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:760px){.hd{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 16px}}
+@media(max-width:600px){
+.fig{min-height:300px}
+.lead{display:none}
+h1{margin:0}
+.stats{margin-top:4px}
+.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.seg button{padding:8px 2px;font-size:14px}
+.mrow{grid-template-columns:24px minmax(0,1fr)}
+.mb{grid-column:2}
+.seg button{white-space:nowrap}
+}
+@media(max-width:430px){
+.seg{grid-template-columns:repeat(2,minmax(0,1fr))}
+.plan>li{padding-left:36px}
+.plan>li::before{width:28px;font-size:22px}
+.ph{font-size:17px}
+.bodies{grid-template-columns:minmax(0,1fr)}
+.tbl{font-size:13px}
+.pact .sp{display:none}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap hd">
+    <div>
+      <h1>Обществознание ЕГЭ&#8209;2027</h1>
+      <p class="lead">Сложные планы для задания 24, термины, «верные суждения», графики спроса и предложения и полномочия органов власти. Прогресс сохраняется в этом браузере.</p>
+    </div>
+    <div class="stats" id="stats" aria-live="polite"></div>
+  </div>
+</header>
+<nav class="tabs" aria-label="Разделы">
+  <div class="wrap tabrow">
+    <a href="#plans" data-v="plans">Планы</a>
+    <a href="#mix" data-v="mix">Повторение</a>
+    <a href="#terms" data-v="terms">Термины</a>
+    <a href="#test" data-v="test">Верные суждения</a>
+    <a href="#match" data-v="match">Соответствие</a>
+    <a href="#graph" data-v="graph">Спрос и предложение</a>
+    <a href="#power" data-v="power">Органы власти</a>
+    <a href="#exam" data-v="exam">Об экзамене</a>
+  </div>
+</nav>
+<main class="wrap">
+  <section class="view" id="v-plans">
+    <div class="pgrid">
+      <div class="pmain" id="pmain"></div>
+      <aside class="plist" aria-label="Темы планов">
+        <label class="sr" for="pq">Поиск темы</label>
+        <input id="pq" type="search" placeholder="Найти тему, например «инфляция»" autocomplete="off">
+        <div class="chips" id="pchips"></div>
+        <div id="plist"></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="view" id="v-mix" hidden>
+    <div class="duo">
+      <div id="mcard"></div>
+      <aside class="side">
+        <div class="card" id="mside"></div>
+        <div class="card tip">
+          <h3>Как это работает</h3>
+          <p style="margin:0">10 вопросов вперемешку: термины, суждения, структура планов, органы власти, графики. Ошибки возвращаются в следующих тренировках, пока не ответишь верно. Одна тренировка в день — и серия растёт.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="view" id="v-terms" hidden>
+    <div class="duo">
+      <div id="tcard"></div>
+      <aside class="side">
+        <div class="card">
+          <h3>Колода</h3>
+          <div class="chips" id="tchips"></div>
+          <label class="tog"><input type="checkbox" id="tonly"> Только невыученные</label>
+          <div id="tprog"></div>
+        </div>
+        <div class="card">
+          <details>
+            <summary>Весь словарь</summary>
+            <label class="sr" for="gls">Поиск по словарю</label>
+            <input id="gls" type="search" placeholder="Поиск по словарю" autocomplete="off">
+            <dl id="gl"></dl>
+          </details>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="view" id="v-test" hidden>
+    <div class="duo">
+      <div id="qcard"></div>
+      <aside class="side">
+        <div class="card">
+          <h3>Раздел</h3>
+          <div class="chips" id="qchips"></div>
+          <p class="meta" id="qstat"></p>
+        </div>
+        <div class="card tip">
+          <h3>Как оценивают</h3>
+          <p style="margin:0">За такое задание дают 2 балла. Одна ошибка — лишняя или пропущенная цифра — 1 балл, две и больше — 0. Цифры в бланке пишут без пробелов и запятых.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="view" id="v-match" hidden>
+    <div class="duo">
+      <div id="xcard"></div>
+      <aside class="side">
+        <div class="card">
+          <h3>Раздел</h3>
+          <div class="chips" id="xchips"></div>
+          <p class="meta" id="xstat"></p>
+        </div>
+        <div class="card tip">
+          <h3>Как решать</h3>
+          <p style="margin:0">Сначала пойми признак каждой категории, потом проверяй каждую позицию отдельно — не по «ощущению» всего списка. Цифры в ответе могут повторяться. В бланк пишут только цифры в порядке букв.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="view" id="v-graph" hidden>
+    <div class="ggrid">
+      <div class="gsit card" id="gsit"></div>
+      <div class="gfig"><div class="fig"><svg id="gsvg" role="img" aria-label="График спроса и предложения"></svg></div></div>
+      <div class="gques">
+        <div class="card" id="gques"></div>
+        <div class="card tip" style="margin-top:20px">
+          <h3>Как писать ответ в задании 21</h3>
+          <ol>
+            <li>Назови, что изменилось и как: «спрос вырос», «предложение сократилось».</li>
+            <li>Назови фактор и объясни связь: почему он сдвигает именно эту кривую.</li>
+            <li>Скажи, что стало с равновесной ценой, а если спрашивают — и с количеством.</li>
+          </ol>
+          <p class="meta" style="margin:10px 0 0">По разборам демоверсии 2027 года в задании 21 требуют прямо указать характер изменения (рост или падение) и чётко описать фактор.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="v-power" hidden>
+    <div class="duo">
+      <div id="wcard"></div>
+      <aside class="side">
+        <div class="card">
+          <h3>Как различать</h3>
+          <ul class="mn">
+            <li><b>Президент</b>глава государства: выборы в Думу и референдум, подпись законов, гражданство, помилование, внешняя политика и армия</li>
+            <li><b>Правительство</b>исполнительная власть: бюджет и его исполнение, единая политика по отраслям, федеральная собственность, поддержка НКО и волонтёров</li>
+            <li><b>Совет Федерации</b>палата регионов: границы субъектов, военное и чрезвычайное положение, армия за рубежом, выборы и отрешение Президента, судьи КС и ВС</li>
+            <li><b>Государственная Дума</b>кадры и доверие: премьер и министры, глава ЦБ, Уполномоченный по правам человека, отчёты Правительства, амнистия, принятие законов</li>
+          </ul>
+        </div>
+        <div class="card cheat">
+          <details>
+            <summary>Шпаргалка: все полномочия</summary>
+            <div id="cheat"></div>
+          </details>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="view" id="v-exam" hidden>
+    <div class="egrid">
+      <div class="card">
+        <h2>Как устроен экзамен</h2>
+        <div class="facts">
+          <div><b>25</b><span>заданий</span></div>
+          <div><b>58</b><span>первичных баллов</span></div>
+          <div><b>3 ч 30 мин</b><span>на работу</span></div>
+        </div>
+        <p style="margin:0 0 16px">Структура, число заданий и баллы в 2027 году не изменились. По разборам демоверсии уточнено задание 21, а в условиях стало больше ситуаций из современной российской жизни: волонтёрство, социальная политика.</p>
+        <div class="scroll">
+          <table class="tbl">
+            <thead><tr><th>№</th><th>Что проверяет</th><th>Уровень</th><th style="text-align:right">Балл</th></tr></thead>
+            <tbody id="etbl"></tbody>
+          </table>
+        </div>
+        <p class="meta" style="margin:12px 0 0">Б — базовый, П — повышенный, В — высокий уровень. Разделы и баллы — по методическим материалам ФИПИ.</p>
+      </div>
+      <div class="ecol">
+        <div class="card">
+          <h3>Задание 24 — сложный план, до 4 баллов</h3>
+          <p>План должен содержать не менее трёх пунктов, которые раскрывают тему по существу. Каждый из них детализируется минимум тремя подпунктами; два подпункта допустимы, только если по науке других вариантов нет.</p>
+          <ul>
+            <li>24.1 — раскрыта ли тема по существу: есть ли нужные пункты.</li>
+            <li>24.2 — корректны ли формулировки пунктов и подпунктов.</li>
+          </ul>
+          <p><b>Частые ошибки</b>, по данным ФИПИ: общие пункты без связи с темой, пункты без подпунктов, нелогичный порядок, речевые штампы.</p>
+        </div>
+        <div class="card">
+          <h3>Задание 25 — до 6 баллов</h3>
+          <p>Составное задание по той же теме, что и план, из трёх частей:</p>
+          <ul>
+            <li>обоснование — несколько связанных предложений с причинно-следственными связями, без ошибок;</li>
+            <li>ответ на вопрос — нужное число объектов, ни одного неверного;</li>
+            <li>примеры — конкретные ситуации к каждому названному объекту, часто из реалий современной России.</li>
+          </ul>
+          <p>Нумеруй части ответа как в условии и не приводи больше элементов, чем просят: ошибки в лишних тоже снижают балл.</p>
+        </div>
+        <div class="card">
+          <h3>Как тренироваться на этом сайте</h3>
+          <ul>
+            <li>Новая тема: «Разбор» — суть и примеры, потом «Читать» план, потом «Вспомнить» его по памяти.</li>
+            <li>Каждый день — «Повторение»: 10 вопросов, ошибки вернутся сами.</li>
+            <li>Отработав тему, реши «верные суждения» и «соответствие» по тому же разделу.</li>
+            <li>Перед экзаменом — «Свой план» на случайных темах.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Планы, термины и задания написаны для повторения по кодификатору ЕГЭ и не являются официальными материалами ФИПИ. Жёлтые «ключевые» пункты — ориентир составителя: точный перечень обязательных пунктов эксперты получают вместе с критериями.</p>
+    <p>Официальные источники:</p>
+    <ul>
+      <li><a href="https://fipi.ru/ege/demoversii-specifikacii-kodifikatory">ФИПИ — демоверсии, спецификации, кодификаторы ЕГЭ</a></li>
+      <li><a href="https://fipi.ru/ege/otkrytyy-bank-zadaniy-ege">ФИПИ — открытый банк заданий ЕГЭ</a></li>
+      <li><a href="https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2025/ob_mr_2025.pdf">ФИПИ — методические рекомендации по обществознанию (2025)</a></li>
+      <li><a href="https://doc.fipi.ru/navigator-podgotovki/navigator-ege/2024/ob-tren.pdf">ФИПИ — тренировочные задания к заданию 24</a></li>
+    </ul>
+  </div>
+</footer>
+<script>
+{
+const PLAN_TXT=`
+ch|Общество как динамическая система
+Понятие общества|в широком смысле — обособившаяся от природы часть материального мира, включающая способы взаимодействия людей и формы их объединения;в узком смысле — круг людей, объединённых общими интересами и деятельностью;конкретная страна или этап исторического развития
+*Признаки общества как системы|целостность и единство элементов;наличие подсистем — сфер общественной жизни;взаимосвязь и взаимовлияние элементов;способность к самоорганизации и развитию
+*Основные сферы общества и их взаимосвязь|экономическая — производство, распределение, обмен и потребление благ;социальная — отношения между социальными группами;политическая — отношения по поводу власти;духовная — создание и освоение духовных ценностей
+*Формы общественного развития|эволюция — постепенные изменения;революция — коренной быстрый переворот;реформа — преобразование, проводимое властью;прогресс и регресс как направления развития
+Социальные институты как элементы общества|семья;государство;образование;религия
+
+ch|Деятельность как способ существования людей
+Понятие деятельности|форма активности, направленная на целесообразное изменение мира и самого человека;отличие от поведения животных — сознательность и целеполагание;преобразующий и продуктивный характер
+*Структура деятельности|субъект и объект;мотив и цель;средства и действия;результат
+*Мотивы деятельности|потребности (биологические, социальные, идеальные);интересы;убеждения и идеалы;ценностные ориентации и социальные установки
+*Многообразие видов деятельности|материальная и духовная;творческая и репродуктивная;созидательная и разрушительная;игра, учение, труд и общение
+Деятельность и творчество|творчество как создание качественно нового;роль интуиции и воображения;творческая деятельность в науке и искусстве
+
+ch|Истина и её критерии
+Понятие истины|соответствие знания объекту познания;объективность как свойство истины;истина как процесс
+*Виды истины|абсолютная — полное, исчерпывающее знание, не опровергаемое в дальнейшем;относительная — неполное, приблизительное знание;научная и житейская (обыденная) истина
+*Критерии истины|практика;логическая непротиворечивость;соответствие фундаментальным законам науки;опора на ранее установленные истины
+*Практика и её роль в познании|понятие практики — материальная деятельность людей;виды практики: материальное производство, научный эксперимент, социальные преобразования;практика — основа, цель и движущая сила познания;практика как критерий истины
+Истина и заблуждение|заблуждение — несоответствие знания предмету, принимаемое за истину;ложь — сознательное искажение;источники заблуждений
+
+ch|Научное познание
+*Особенности научного познания|объективность;систематичность и доказательность;специальный язык и понятийный аппарат;воспроизводимость результатов
+*Эмпирический уровень познания|наблюдение;эксперимент;измерение;описание и сравнение
+*Теоретический уровень познания|выдвижение гипотез;идеализация и формализация;построение теорий;формулирование законов
+Формы научного знания|научный факт;проблема;гипотеза;теория и закон
+
+ch|Мировоззрение, его виды и формы
+Понятие мировоззрения|система взглядов человека на мир и своё место в нём;единство знаний, ценностей и убеждений;основа жизненной позиции
+*Структура мировоззрения|знания;ценности и идеалы;убеждения;практические программы поведения
+*Типы мировоззрения|обыденное (житейское);религиозное;научное;философское
+*Формы освоения мира в мировоззрении|мироощущение — эмоционально-чувственная форма;мировосприятие — образная форма;миропонимание — познавательно-интеллектуальная форма
+Роль мировоззрения в жизни человека|ориентир в деятельности;основа постановки целей;определение ценностей и выбора
+
+ch|Мораль и её роль в жизни общества
+Понятие морали|система норм и принципов поведения на основе представлений о добре и зле;форма духовной культуры;регулятор отношений людей
+*Особенности моральных норм|не закрепляются официально;обеспечиваются общественным мнением и совестью;распространяются на все сферы жизни;складываются стихийно
+*Основные категории морали|добро и зло;долг и совесть;честь и достоинство;справедливость
+*Функции морали|регулятивная;оценочная;воспитательная;познавательная
+Мораль и право|сходство: обе — социальные нормы;различие в форме выражения;различие в способах обеспечения
+
+ch|Наука как социальный институт
+Понятие науки|система знаний о мире;деятельность по получению нового знания;социальный институт
+*Функции науки|познавательная и объяснительная;прогностическая;культурно-мировоззренческая;производственная — наука как производительная сила;социальная
+*Классификация наук|естественные;общественные и гуманитарные;технические;фундаментальные и прикладные
+*Этика учёного|ответственность за последствия открытий;честность, недопустимость плагиата и фальсификации;свобода научного поиска;приоритет гуманистических ценностей
+Научные учреждения в России|Российская академия наук;научно-исследовательские институты;университеты;наукограды
+
+ch|Образование как социальный институт
+Понятие образования|процесс и результат обучения и воспитания;социальный институт;право человека
+*Функции образования|передача знаний и трансляция культуры;социализация личности;экономическая — подготовка кадров;социальная мобильность
+*Уровни общего образования в РФ|дошкольное;начальное общее;основное общее (обязательное);среднее общее
+*Тенденции развития образования|гуманизация и гуманитаризация;информатизация и цифровизация;непрерывность — образование через всю жизнь;демократизация и доступность
+Конституционные гарантии права на образование|общедоступность и бесплатность дошкольного, основного общего и среднего профессионального образования в государственных и муниципальных организациях;бесплатное высшее образование на конкурсной основе;обязательность основного общего образования
+
+ch|Религия как форма культуры
+Понятие религии|мировоззрение, основанное на вере в сверхъестественное;соответствующее поведение и культ;форма духовной культуры
+*Элементы религии|религиозное сознание и вероучение;культ — обряды и ритуалы;религиозные организации;религиозные нормы
+*Функции религии|мировоззренческая;компенсаторная;регулятивная;интегрирующая;культуротранслирующая
+*Мировые религии|буддизм;христианство;ислам
+Свобода совести в РФ|Россия — светское государство;никакая религия не может быть государственной или обязательной;религиозные объединения отделены от государства и равны перед законом;право исповедовать любую религию или не исповедовать никакой
+
+ch|Социализация личности
+Понятие социализации|процесс усвоения индивидом знаний, норм и ценностей общества;путь становления личности;процесс, продолжающийся всю жизнь
+*Виды социализации|первичная — в детстве и семье;вторичная — в школе, вузе, на работе;ресоциализация — усвоение новых ценностей взамен прежних;десоциализация — отказ от прежних норм
+*Агенты социализации|семья;школа и учителя;сверстники;СМИ и интернет;трудовой коллектив
+*Механизмы социализации|подражание;идентификация;обучение;социальный контроль — поощрения и наказания;самовоспитание
+Результаты социализации|формирование личности;освоение социальных ролей;приобщение к культуре
+
+ec|Рыночный механизм ценообразования
+Понятие рынка|система отношений между продавцами и покупателями;элементы рынка — спрос, предложение, цена, конкуренция;функции рынка: информационная, посредническая, регулирующая, санирующая
+*Спрос и его факторы|понятие спроса;закон спроса — обратная зависимость величины спроса от цены;неценовые факторы: доходы, цены на товары-заменители и дополняющие товары;вкусы, мода, ожидания, число покупателей
+*Предложение и его факторы|понятие предложения;закон предложения — прямая зависимость величины предложения от цены;неценовые факторы: цены на ресурсы, технологии;налоги и субсидии, число продавцов
+*Рыночное равновесие|равновесная цена и равновесное количество;дефицит при цене ниже равновесной;избыток при цене выше равновесной;функции цены: информационная, стимулирующая, распределительная
+
+ec|Конкуренция и типы рыночных структур
+Понятие конкуренции|соперничество участников рынка за лучшие условия производства и сбыта;конкуренция продавцов и конкуренция покупателей;механизм саморегулирования рынка
+*Виды конкуренции|ценовая и неценовая;добросовестная и недобросовестная;внутриотраслевая и межотраслевая
+*Типы рыночных структур|совершенная конкуренция;монополистическая конкуренция;олигополия;монополия
+*Роль конкуренции в экономике|стимулирует снижение издержек;повышает качество товаров;ускоряет внедрение инноваций;вытесняет неэффективных производителей
+Антимонопольная политика государства|деятельность Федеральной антимонопольной службы;запрет картельных сговоров и злоупотребления доминирующим положением;контроль за слияниями;регулирование естественных монополий
+
+ec|Банковская система Российской Федерации
+Понятие банковской системы|совокупность банков и кредитных организаций страны;двухуровневое устройство: Банк России и коммерческие банки;небанковские кредитные организации
+*Функции Центрального банка (Банка России)|монопольная эмиссия наличных денег;защита и обеспечение устойчивости рубля;банк банков: лицензирование, надзор, кредитор последней инстанции;управление золотовалютными резервами;регулирование финансового рынка
+*Операции коммерческих банков|приём вкладов (депозитов);выдача кредитов;расчётно-кассовое обслуживание;валютные операции
+*Инструменты денежно-кредитной политики|ключевая ставка;нормативы обязательных резервов;операции на открытом рынке
+Защита прав клиентов банков|система страхования вкладов;защита от финансового мошенничества;обращение к финансовому уполномоченному
+
+ec|Инфляция и её социально-экономические последствия
+Понятие инфляции|устойчивое повышение общего уровня цен;обесценивание денег;измерение — индекс потребительских цен
+*Виды инфляции|по темпам: ползучая, галопирующая, гиперинфляция;по причинам: инфляция спроса и инфляция издержек;по форме проявления: открытая и подавленная;ожидаемая и неожиданная
+*Причины инфляции|рост денежной массы, не обеспеченный товарами;рост издержек производства;дефицит государственного бюджета, покрываемый эмиссией;инфляционные ожидания
+*Последствия инфляции|снижение реальных доходов, особенно у людей с фиксированными доходами;обесценивание сбережений;перераспределение доходов от кредиторов к должникам;рост неопределённости и социальной напряжённости
+Антиинфляционная политика|повышение ключевой ставки;сокращение бюджетного дефицита;таргетирование инфляции;развитие конкуренции
+
+ec|Налоги и налоговая система РФ
+Понятие налога|обязательный индивидуально безвозмездный платёж;взимается с организаций и физических лиц;источник доходов бюджета
+*Функции налогов|фискальная;регулирующая (стимулирующая и сдерживающая);социальная (перераспределительная);контрольная
+*Виды налогов|прямые и косвенные;федеральные, региональные и местные;пропорциональные, прогрессивные и регрессивные
+*Принципы налогообложения|всеобщность и равенство;справедливость;определённость;удобство и экономичность взимания
+Права и обязанности налогоплательщиков|конституционная обязанность платить законно установленные налоги;законы, ухудшающие положение налогоплательщиков, обратной силы не имеют;право на налоговые вычеты и льготы;обязанность представлять декларации
+
+ec|Экономические функции государства
+Причины государственного вмешательства («провалы рынка»)|внешние эффекты;общественные блага;монополизация;неравенство доходов;циклические колебания
+*Экономические функции государства|правовое обеспечение рынка и защита собственности;защита конкуренции;перераспределение доходов;производство общественных благ;стабилизация экономики
+*Методы государственного регулирования|административные: лицензирование, стандарты, квоты;экономические: налоги, субсидии, госзаказ;правовые: законодательство о рынке
+*Бюджетно-налоговая (фискальная) политика|государственный бюджет: доходы и расходы;дефицит и профицит бюджета;стимулирующая и сдерживающая политика;государственный долг
+Денежно-кредитная политика|проводится Банком России;ключевая ставка;нормативы обязательных резервов;операции на открытом рынке
+
+ec|Экономический рост и развитие
+Понятие экономического роста|увеличение реального ВВП;рост ВВП на душу населения;отличие роста от экономического развития
+*Типы экономического роста|экстенсивный — за счёт вовлечения дополнительных ресурсов;интенсивный — за счёт новых технологий и роста производительности труда;сочетание типов роста в современной экономике
+*Факторы экономического роста|природные ресурсы;трудовые ресурсы и человеческий капитал;инвестиции в капитал;научно-технический прогресс;институциональные условия
+*Экономический цикл|подъём;пик;спад (рецессия);дно (депрессия);антициклическая политика государства
+Показатели экономического развития|ВВП на душу населения;индекс человеческого развития;структура экономики;уровень и качество жизни
+
+ec|Рынок труда и безработица
+Особенности рынка труда|товар — услуги труда;цена труда — заработная плата;неотделимость труда от работника;правовое регулирование трудовых отношений
+*Спрос и предложение на рынке труда|спрос на труд предъявляют работодатели, он производен от спроса на продукцию;предложение труда формируют работники;факторы: уровень заработной платы, демография, производительность труда;роль профсоюзов
+*Виды безработицы|фрикционная;структурная;циклическая;сезонная;естественный уровень безработицы
+*Последствия безработицы|недопроизводство ВВП;утрата квалификации;снижение доходов и уровня жизни;рост социальной напряжённости
+Государственная политика занятости|службы занятости и пособия по безработице;переобучение и профориентация;создание новых рабочих мест;общественные работы
+
+ec|Предпринимательская деятельность
+Понятие предпринимательства|самостоятельная деятельность, осуществляемая на свой риск;направлена на систематическое получение прибыли;осуществляется зарегистрированными лицами
+*Признаки и функции предпринимательства|самостоятельность и инициативность;рисковый характер;инновационная функция;организация факторов производства
+*Организационно-правовые формы|индивидуальный предприниматель;хозяйственные товарищества: полное и на вере;хозяйственные общества: ООО и АО;производственные кооперативы;государственные и муниципальные унитарные предприятия
+*Источники финансирования бизнеса|внутренние: прибыль и амортизация;банковский кредит и лизинг;выпуск акций и облигаций;государственные субсидии и гранты
+Поддержка малого бизнеса|специальные налоговые режимы, в том числе налог на профессиональный доход;льготное кредитование;центры поддержки предпринимателей
+
+ec|Ценные бумаги и фондовый рынок
+Понятие ценной бумаги|документ или запись, удостоверяющие имущественные права;обращаемость;доходность и риск
+*Виды ценных бумаг|акция — право на дивиденды, участие в управлении и часть имущества при ликвидации;облигация — долговая бумага с правом на номинал и процент;вексель;чек;депозитный и сберегательный сертификаты
+*Участники фондового рынка|эмитенты;инвесторы;профессиональные участники: брокеры, дилеры, депозитарии;фондовая биржа;регулятор — Банк России
+*Функции фондового рынка|привлечение временно свободных денежных средств;перераспределение капитала между отраслями;формирование рыночной оценки компаний;страхование рисков
+Принципы разумного инвестирования|соотношение доходности, риска и ликвидности;диверсификация вложений;защита от финансовых пирамид
+
+so|Социальная стратификация и мобильность
+Понятие социальной стратификации|дифференциация общества на иерархически расположенные слои;страта — слой людей со сходными признаками;социальное неравенство как основа стратификации
+*Критерии стратификации|доход;власть;образование;престиж профессии
+Исторические типы стратификации|рабство;кастовая система;сословная система;классовая система
+*Виды социальной мобильности|горизонтальная и вертикальная;восходящая и нисходящая;индивидуальная и групповая;межпоколенная и внутрипоколенная
+*Каналы («лифты») вертикальной мобильности|образование;армия;церковь;брак и семья;политические партии;собственность и бизнес
+
+so|Семья как социальный институт и малая группа
+Понятие семьи|малая группа, основанная на браке или кровном родстве;общность быта и взаимная ответственность;социальный институт
+*Функции семьи|репродуктивная;воспитательная;хозяйственно-бытовая и экономическая;эмоциональная и рекреационная;статусная
+*Типы семей|нуклеарная и расширенная;традиционная (патриархальная) и партнёрская;бездетная, малодетная, многодетная;моногамная и полигамная
+*Тенденции развития семьи|преобладание нуклеарных партнёрских семей;снижение рождаемости;рост числа разводов;более поздний возраст вступления в брак
+Государственная поддержка семьи в РФ|защита семьи, материнства, отцовства и детства как конституционный принцип;материнский (семейный) капитал;единое пособие на детей;льготная семейная ипотека
+
+so|Социальный контроль и девиантное поведение
+Понятие социального контроля|механизм поддержания общественного порядка;регулирование поведения через нормы и санкции;внешний контроль и самоконтроль
+*Элементы социального контроля|социальные нормы;позитивные и негативные санкции;формальные и неформальные санкции;самоконтроль
+*Формы девиантного поведения|позитивные отклонения: новаторство, героизм, творчество;преступность (делинквентное поведение);алкоголизм и наркомания;асоциальное поведение
+*Причины девиации|биологические теории;психологические теории;аномия — ослабление норм в обществе;теория стигматизации («навешивания ярлыков»)
+Профилактика девиантного поведения|воспитание и образование;социальная поддержка;организация досуга;правовые меры
+
+so|Этнические общности и межнациональные отношения
+Понятие этноса|исторически сложившаяся устойчивая общность людей;общие язык, культура, самосознание;этническая идентичность
+*Формы этнических общностей|род;племя;народность;нация
+*Тенденции развития межнациональных отношений|межэтническая интеграция;межэтническая дифференциация;ассимиляция;мультикультурализм и диалог культур
+*Принципы национальной политики РФ|равенство прав и свобод независимо от национальности;запрет пропаганды национального превосходства;право на родной язык;русский язык — государственный язык РФ;защита прав коренных малочисленных народов
+Причины межнациональных конфликтов|социально-экономические;территориальные;культурно-языковые;исторические
+
+so|Молодёжь как социальная группа
+Понятие молодёжи|социально-демографическая группа, выделяемая по возрасту;в РФ — граждане от 14 до 35 лет;переходный период от детства к взрослости
+*Особенности молодёжи как группы|маргинальность (переходное положение);высокая социальная мобильность;освоение новых ролей;формирование ценностей
+*Проблемы молодёжи|трудоустройство без опыта работы;жилищная проблема;риск девиантного поведения;подверженность внешнему влиянию
+*Государственная молодёжная политика|поддержка образования и талантливой молодёжи;содействие трудоустройству и предпринимательству;жилищные программы для молодых семей;развитие добровольчества (волонтёрства)
+Молодёжная субкультура|понятие субкультуры;функции молодёжной субкультуры;контркультура
+
+so|Социальный конфликт
+Понятие социального конфликта|столкновение противоположных интересов, целей, позиций;субъекты конфликта;предмет и объект конфликта
+*Причины конфликтов|дефицит ресурсов и благ;различие ценностей;борьба за власть и статус;несовместимость интересов
+*Стадии конфликта|предконфликтная ситуация;инцидент;эскалация;разрешение;постконфликтная стадия
+*Способы разрешения конфликтов|компромисс;переговоры;посредничество (медиация);арбитраж;принуждение
+Функции конфликта|позитивные: разрядка напряжённости, выявление проблем;негативные: разрушение связей, стресс;сплочение группы перед внешней угрозой
+
+so|Социальная политика государства
+Понятие социальной политики|деятельность государства по регулированию социальных отношений;цель — повышение благосостояния граждан;субъекты: государство, работодатели, НКО
+*Направления социальной политики|поддержка семьи, материнства и детства;социальное обеспечение пожилых и людей с инвалидностью;политика занятости;здравоохранение и образование;жилищная политика
+*Формы социальной поддержки|пенсии;пособия;субсидии и льготы;социальные услуги;социальный контракт
+*Конституционные основы социальной политики в РФ|Россия — социальное государство;МРОТ не ниже прожиточного минимума трудоспособного населения;индексация пенсий не реже раза в год;адресная социальная поддержка и обязательное социальное страхование
+Роль гражданского общества|социально ориентированные НКО;волонтёрство;благотворительность
+
+po|Политическая власть
+Понятие власти|способность и возможность воздействовать на поведение людей;субъект и объект власти;политическая власть — власть по поводу общих дел общества
+*Ресурсы власти|сила и принуждение;экономические ресурсы;знание и информация;авторитет;закон
+*Виды власти|по сферам: экономическая, политическая, духовная;государственная и негосударственная;законодательная, исполнительная, судебная
+*Типы легитимности (по М. Веберу)|традиционная;харизматическая;рационально-легальная
+Функции политической власти|интеграция общества;управление и регулирование;мобилизация ресурсов;защита общества
+
+po|Форма государства
+Понятие формы государства|способ организации и осуществления государственной власти;элементы: форма правления, форма устройства, политический режим;зависимость формы от исторических и культурных условий
+*Форма правления|абсолютная монархия;ограниченная монархия: дуалистическая и парламентская;президентская республика;парламентская республика;смешанная республика
+*Форма государственного устройства|унитарное государство;федерация;конфедерация — союз государств
+*Политический режим|демократический;авторитарный;тоталитарный
+Форма Российского государства по Конституции|республиканская форма правления;федеративное устройство;демократическое правовое государство
+
+po|Демократия: признаки и формы
+Понятие демократии|власть народа;политический режим, при котором народ — источник власти;демократия как ценность
+*Признаки демократии|народный суверенитет;выборность органов власти;разделение властей;политический плюрализм и многопартийность;гарантии прав и свобод человека
+*Формы демократии|прямая (непосредственная): выборы, референдум, сходы граждан;представительная: парламент, представительные органы местного самоуправления;сочетание прямой и представительной демократии
+*Достоинства и проблемы демократии|учёт интересов большинства при защите прав меньшинства;контроль общества над властью;сложность и длительность принятия решений;угроза популизма и абсентеизма
+Демократия в Конституции РФ|многонациональный народ — носитель суверенитета и единственный источник власти;референдум и свободные выборы — высшее непосредственное выражение власти народа;идеологическое и политическое многообразие
+
+po|Политические партии и партийные системы
+Понятие политической партии|объединение единомышленников;стремление к завоеванию и осуществлению власти;программа и идеология
+*Признаки партии|организационная структура;программа;стремление к власти;опора на поддержку граждан
+*Функции партий|представительство интересов социальных групп;политическая социализация граждан;рекрутирование политической элиты;участие в выборах;выработка политического курса
+*Типология партий|по идеологии: либеральные, консервативные, социал-демократические, коммунистические;по организации: кадровые и массовые;по отношению к власти: правящие и оппозиционные;по месту в спектре: левые, правые, центристские
+Партийные системы|однопартийная;двухпартийная;многопартийная
+
+po|Избирательная система
+Понятие избирательной системы|в широком смысле — порядок организации и проведения выборов;в узком смысле — способ определения результатов голосования;избирательное право — активное и пассивное
+*Типы избирательных систем|мажоритарная (абсолютного и относительного большинства);пропорциональная;смешанная
+*Принципы демократических выборов|всеобщее;равное;прямое;тайное голосование;свободное участие
+*Стадии избирательного процесса|назначение выборов;образование округов и участков, составление списков избирателей;выдвижение и регистрация кандидатов;предвыборная агитация;голосование, подсчёт голосов и определение результатов
+Выборы в РФ|активное избирательное право — с 18 лет;выборы депутатов Государственной Думы по смешанной системе;выборы Президента по мажоритарной системе абсолютного большинства
+
+po|Гражданское общество
+Понятие гражданского общества|совокупность негосударственных отношений и институтов;самоорганизация граждан;выражение интересов граждан
+*Признаки гражданского общества|независимость от государства;развитая сеть добровольных объединений;свободные и ответственные граждане;плюрализм интересов и мнений
+*Институты гражданского общества|некоммерческие организации;профсоюзы;СМИ;религиозные организации;волонтёрские объединения
+*Функции гражданского общества|выражение и защита интересов граждан;общественный контроль над властью;социализация и гражданское воспитание;решение общих проблем силами граждан
+Гражданское общество и правовое государство|верховенство закона;разделение властей;взаимная ответственность государства и личности
+
+po|Политическая культура
+Понятие политической культуры|совокупность политических знаний, ценностей и образцов поведения;часть общей культуры;формируется в процессе политической социализации
+*Структура политической культуры|политические знания;ценности и ориентации;образцы политического поведения;политические символы
+*Типы политической культуры (Г. Алмонд и С. Верба)|патриархальная;подданническая;активистская (культура участия);гражданская — смешанный тип
+*Функции политической культуры|познавательная;интегративная;коммуникативная;нормативно-регулятивная;воспитательная
+Формы политического участия|участие в выборах и референдумах;членство в партиях и движениях;обращения в органы власти
+
+po|Президент Российской Федерации
+Статус Президента|глава государства;гарант Конституции, прав и свобод человека и гражданина;определяет основные направления внутренней и внешней политики
+*Порядок избрания|всеобщие равные прямые выборы при тайном голосовании;срок полномочий — 6 лет, не более двух сроков;требования: не моложе 35 лет, постоянное проживание в РФ не менее 25 лет;отсутствие иностранного гражданства или вида на жительство
+*Полномочия во внутренней политике|назначает Председателя Правительства после утверждения кандидатуры Государственной Думой;осуществляет общее руководство Правительством;назначает выборы в Государственную Думу и референдум;подписывает и обнародует федеральные законы;формирует Государственный Совет и Совет Безопасности
+*Внешнеполитические и оборонные полномочия|руководит внешней политикой;ведёт переговоры и подписывает международные договоры;Верховный Главнокомандующий Вооружёнными Силами;утверждает военную доктрину
+Иные полномочия|решает вопросы гражданства и политического убежища;награждает государственными наградами;осуществляет помилование
+
+la|Право в системе социальных норм
+Понятие права|система общеобязательных формально определённых норм;устанавливается или санкционируется государством;обеспечивается государственным принуждением
+*Признаки права|общеобязательность;нормативность;формальная определённость;системность;обеспеченность силой государства
+*Источники права|нормативный правовой акт;правовой обычай;судебный прецедент;нормативный договор
+*Функции права|регулятивная;охранительная;воспитательная;информационная
+Право и мораль|общее: регулируют поведение людей;различия по происхождению и форме выражения;различия по способу обеспечения
+
+la|Правонарушение и юридическая ответственность
+Понятие правонарушения|виновное противоправное деяние;совершается деликтоспособным лицом;причиняет вред обществу
+*Признаки правонарушения|деяние — действие или бездействие;противоправность;виновность;общественная вредность (опасность)
+*Состав правонарушения|объект;объективная сторона;субъект;субъективная сторона
+*Виды правонарушений и юридической ответственности|преступления — уголовная ответственность;административные правонарушения — административная ответственность;дисциплинарные проступки — дисциплинарная ответственность;гражданские правонарушения — гражданско-правовая ответственность;материальная ответственность
+Принципы юридической ответственности|законность;справедливость;неотвратимость;ответственность только за виновное деяние;недопустимость повторной ответственности за одно правонарушение
+
+la|Субъекты гражданского права
+Понятие гражданского права|отрасль права, регулирующая имущественные и личные неимущественные отношения;основной источник — Гражданский кодекс РФ;метод — юридическое равенство сторон
+*Физические лица: правоспособность и дееспособность|правоспособность — с рождения до смерти;дееспособность малолетних (6–14 лет): мелкие бытовые сделки;частичная дееспособность (14–18 лет): распоряжение заработком, стипендией, вклады;полная дееспособность — с 18 лет, эмансипация и вступление в брак до 18 лет
+*Юридические лица|признаки: обособленное имущество, самостоятельная ответственность, выступление от своего имени;коммерческие и некоммерческие организации;государственная регистрация, реорганизация и ликвидация
+*Объекты гражданских прав|вещи и иное имущество;работы и услуги;результаты интеллектуальной деятельности;нематериальные блага;цифровые права
+Способы защиты гражданских прав|признание права;восстановление положения, существовавшего до нарушения;возмещение убытков;компенсация морального вреда
+
+la|Трудовые правоотношения
+Понятие трудового права|отрасль, регулирующая отношения работника и работодателя;основной источник — Трудовой кодекс РФ;принципы — свобода труда, запрет принудительного труда и дискриминации
+*Трудовой договор|соглашение работника и работодателя;обязательные условия: место работы, трудовая функция, дата начала, оплата;бессрочный и срочный (до пяти лет);испытательный срок
+*Права и обязанности работника|своевременная и полная оплата труда;отдых, в том числе ежегодный оплачиваемый отпуск;соблюдение трудовой дисциплины;бережное отношение к имуществу работодателя
+*Особенности труда несовершеннолетних|возраст заключения договора: с 16 лет, с 15 — лёгкий труд, с 14 — с согласия родителя;сокращённое рабочее время;запрет тяжёлых и вредных работ, ночных и сверхурочных;ежегодный отпуск 31 календарный день, без испытательного срока
+Прекращение трудового договора|по соглашению сторон;по инициативе работника;по инициативе работодателя;истечение срока договора
+
+la|Права и свободы человека и гражданина в РФ
+Понятие прав человека|естественные и неотчуждаемые права;принадлежат каждому от рождения;признание, соблюдение и защита прав — обязанность государства
+*Классификация прав и свобод|личные: право на жизнь, свободу, неприкосновенность;политические: избирать и быть избранным, собираться мирно, обращаться в органы власти;социально-экономические: право на труд, отдых, собственность, социальное обеспечение;культурные: право на образование, свобода творчества
+*Механизмы защиты прав|судебная защита;Уполномоченный по правам человека;прокуратура;Конституционный Суд;адвокатура и общественные организации
+*Конституционные обязанности|соблюдать Конституцию и законы;платить законно установленные налоги;сохранять природу и окружающую среду;защищать Отечество;заботиться о сохранении исторического и культурного наследия
+Ограничение прав и свобод|только федеральным законом;в целях защиты основ конституционного строя, нравственности, здоровья, прав других лиц, обороны и безопасности;в условиях чрезвычайного положения
+
+la|Основы конституционного строя РФ
+Понятие конституционного строя|основополагающие принципы организации общества и государства;закреплены в главе 1 Конституции;пересматриваются только в особом порядке
+*Политические основы|демократическое федеративное правовое государство;республиканская форма правления;разделение властей;политический плюрализм и многопартийность
+*Экономические основы|единство экономического пространства;свободное перемещение товаров, услуг и финансовых средств;поддержка конкуренции и свобода экономической деятельности;равная защита частной, государственной, муниципальной и иных форм собственности
+*Социальные и духовные основы|человек, его права и свободы — высшая ценность;социальное государство;светское государство;идеологическое многообразие
+Конституция — основной закон|высшая юридическая сила и прямое действие;особый порядок изменения;главы 1, 2 и 9 не могут быть пересмотрены Федеральным Собранием
+
+la|Гражданский процесс
+Понятие гражданского процесса|порядок рассмотрения и разрешения гражданских дел;регулируется Гражданским процессуальным кодексом РФ;цель — защита нарушенных или оспариваемых прав
+*Принципы гражданского процесса|состязательность и равноправие сторон;диспозитивность;гласность;независимость судей
+*Участники гражданского процесса|суд;истец и ответчик;третьи лица;прокурор;свидетели, эксперты, переводчики, представители
+*Стадии гражданского процесса|возбуждение дела — подача искового заявления;подготовка дела к судебному разбирательству;судебное разбирательство и вынесение решения;обжалование решения;исполнение решения
+Виды производства|исковое;приказное;особое;упрощённое
+
+la|Уголовное право и уголовная ответственность
+Понятие уголовного права|отрасль, определяющая, какие деяния являются преступлениями;устанавливает наказания;единственный источник — Уголовный кодекс РФ
+*Признаки преступления|общественная опасность;противоправность;виновность;наказуемость
+*Обстоятельства, исключающие преступность деяния|необходимая оборона;крайняя необходимость;причинение вреда при задержании лица, совершившего преступление;физическое или психическое принуждение;обоснованный риск;исполнение приказа или распоряжения
+*Уголовная ответственность несовершеннолетних|общий возраст — 16 лет, за отдельные преступления — 14 лет;наказания: штраф, обязательные и исправительные работы, ограничение свободы, лишение свободы и др.;лишение свободы — не более 10 лет;принудительные меры воспитательного воздействия
+Категории преступлений и формы вины|небольшой и средней тяжести, тяжкие и особо тяжкие;умысел: прямой и косвенный;неосторожность: легкомыслие и небрежность
+
+la|Брак и семья в праве РФ
+Семейное право|регулирует личные неимущественные и имущественные отношения в семье;основной источник — Семейный кодекс РФ;принципы: добровольность брака, равенство супругов, приоритет защиты прав детей
+*Условия и порядок заключения брака|взаимное добровольное согласие мужчины и женщины;брачный возраст — 18 лет, при уважительных причинах может быть снижен до 16;государственная регистрация в органах ЗАГС;обстоятельства, препятствующие заключению брака
+*Права и обязанности супругов|личные: выбор фамилии, рода занятий, места жительства;законный режим имущества — совместная собственность;договорный режим — брачный договор;взаимное содержание
+*Права ребёнка|жить и воспитываться в семье;общаться с родителями и родственниками;выражать своё мнение (с 10 лет его учёт обязателен);на защиту прав и законных интересов;на получение содержания
+Прекращение брака|смерть супруга;расторжение в органах ЗАГС;расторжение в суде
+`;
+
+const TERM_TXT=`
+ch|Общество|в широком смысле — обособившаяся от природы, но тесно связанная с ней часть материального мира, включающая способы взаимодействия людей и формы их объединения
+ch|Социальный институт|исторически сложившаяся устойчивая форма организации совместной деятельности людей, удовлетворяющая важные потребности общества (семья, государство, образование, религия)
+ch|Прогресс|направление развития от низшего к высшему, от менее совершенного к более совершенному
+ch|Регресс|направление развития от высшего к низшему, возврат к отжившим формам
+ch|Эволюция|постепенные, медленные изменения в обществе
+ch|Революция|коренной, качественный, относительно быстрый переворот в жизни общества
+ch|Реформа|преобразование какой-либо стороны общественной жизни, проводимое по инициативе власти
+ch|Глобализация|процесс превращения мира в единую систему, усиление взаимосвязи и взаимозависимости стран и народов
+ch|Индивид|единичный представитель человеческого рода
+ch|Индивидуальность|неповторимое своеобразие человека, совокупность его уникальных черт
+ch|Личность|человек как носитель социально значимых качеств, сформированных в обществе и проявляющихся в деятельности
+ch|Деятельность|форма активности человека, направленная на целесообразное изменение окружающего мира и самого себя
+ch|Мотив|побуждение к деятельности, связанное с удовлетворением потребностей; то, ради чего совершается деятельность
+ch|Потребность|осознаваемая и переживаемая человеком нужда в том, что необходимо для поддержания его жизни и развития
+ch|Познание|процесс получения знаний об окружающем мире и о самом себе
+ch|Истина|знание, соответствующее своему предмету, отражающее его так, как он существует сам по себе
+ch|Абсолютная истина|полное, исчерпывающее знание о предмете, которое не может быть опровергнуто в дальнейшем
+ch|Относительная истина|неполное, приблизительное знание, соответствующее определённому уровню развития познания
+ch|Мировоззрение|система взглядов человека на мир в целом и своё место в нём
+ch|Культура|совокупность материальных и духовных ценностей, созданных человечеством, а также способов их создания и передачи
+ch|Массовая культура|общедоступная культура, рассчитанная на широкую аудиторию, тиражируемая и коммерческая
+ch|Элитарная культура|культура, рассчитанная на узкий круг подготовленных ценителей, сложная для восприятия
+ch|Народная культура|культура, создаваемая, как правило, анонимными авторами без профессиональной подготовки (фольклор)
+ch|Контркультура|субкультура, отвергающая господствующие в обществе ценности и нормы
+ch|Мораль|система норм и принципов, регулирующих поведение людей на основе представлений о добре и зле
+ch|Совесть|способность человека осуществлять нравственный самоконтроль и оценивать свои поступки
+ch|Наука|сфера деятельности, направленная на получение, систематизацию и проверку объективных знаний о мире
+ch|Религия|мировоззрение и поведение, основанные на вере в сверхъестественное, а также соответствующий культ
+ch|Искусство|форма духовной культуры, отражающая действительность в художественных образах
+ch|Образование|процесс и результат освоения знаний, умений и ценностей; социальный институт обучения и воспитания
+ch|Социализация|процесс усвоения индивидом знаний, норм и ценностей, позволяющих ему функционировать в обществе
+ch|Свобода|возможность человека действовать в соответствии со своими интересами и целями, осуществляя выбор
+ch|Ответственность|обязанность и готовность человека отвечать за последствия своих действий
+ec|Экономика|1) хозяйство — система производства, распределения, обмена и потребления благ; 2) наука о хозяйстве и выборе в условиях ограниченности ресурсов
+ec|Факторы производства|ресурсы, необходимые для производства: труд, земля, капитал, предпринимательские способности, информация
+ec|Альтернативная стоимость|ценность лучшей из альтернатив, от которой пришлось отказаться при выборе
+ec|Спрос|желание и возможность покупателя приобрести товар по определённой цене в определённый период
+ec|Закон спроса|при прочих равных условиях с ростом цены величина спроса уменьшается, а со снижением цены — увеличивается
+ec|Предложение|желание и возможность продавца продать товар по определённой цене в определённый период
+ec|Рыночное равновесие|ситуация, при которой величина спроса равна величине предложения
+ec|Конкуренция|соперничество участников рынка за лучшие условия производства и сбыта товаров
+ec|Монополия|рыночная структура, при которой на рынке действует один продавец уникального товара
+ec|Олигополия|рыночная структура, при которой на рынке доминируют несколько крупных фирм
+ec|Постоянные издержки|затраты, не зависящие от объёма производства: аренда, оклады управленцев, амортизация
+ec|Переменные издержки|затраты, зависящие от объёма производства: сырьё, материалы, сдельная оплата труда, энергия для оборудования
+ec|Бухгалтерская прибыль|выручка минус явные (бухгалтерские) издержки
+ec|Экономическая прибыль|выручка минус явные и неявные (альтернативные) издержки
+ec|Деньги|особый товар, всеобщий эквивалент; функции: мера стоимости, средство обращения, средство платежа, средство накопления, мировые деньги
+ec|Инфляция|устойчивое повышение общего уровня цен, сопровождающееся обесцениванием денег
+ec|Дефляция|устойчивое снижение общего уровня цен
+ec|ВВП|рыночная стоимость всех конечных товаров и услуг, произведённых на территории страны за год
+ec|Экономический рост|увеличение реального ВВП (в том числе на душу населения) за определённый период
+ec|Экономический цикл|периодические колебания деловой активности: подъём, пик, спад, дно
+ec|Налог|обязательный индивидуально безвозмездный платёж, взимаемый государством с организаций и физических лиц
+ec|Прямые налоги|налоги на доходы и имущество, которые платит сам налогоплательщик (НДФЛ, налог на прибыль)
+ec|Косвенные налоги|налоги, включаемые в цену товара и в итоге оплачиваемые покупателем (НДС, акцизы)
+ec|Государственный бюджет|план доходов и расходов государства на определённый период
+ec|Бюджетный дефицит|превышение расходов бюджета над его доходами
+ec|Безработица|ситуация, при которой часть экономически активного населения не может найти работу
+ec|Ключевая ставка|процентная ставка Банка России по основным операциям с банками; главный инструмент денежно-кредитной политики
+ec|Акция|ценная бумага, дающая право на часть прибыли (дивиденд), участие в управлении и часть имущества при ликвидации общества
+ec|Облигация|долговая ценная бумага, дающая право на получение её номинальной стоимости и процента
+ec|Протекционизм|политика защиты внутреннего рынка от иностранной конкуренции
+ec|Фритредерство|политика свободной торговли, минимального вмешательства государства во внешнюю торговлю
+ec|Предпринимательство|самостоятельная, осуществляемая на свой риск деятельность, направленная на систематическое получение прибыли
+so|Социальная стратификация|дифференциация общества на иерархически расположенные слои (страты)
+so|Социальная мобильность|перемещение индивида или группы в социальном пространстве, смена социального положения
+so|Социальный статус|положение человека в обществе, связанное с определёнными правами и обязанностями
+so|Предписанный статус|статус, полученный от рождения или независимо от усилий: пол, национальность, возраст
+so|Достигаемый статус|статус, полученный благодаря собственным усилиям: профессия, должность, образование
+so|Социальная роль|модель поведения, ожидаемая от человека с определённым статусом
+so|Маргинал|человек, утративший прежний социальный статус и не адаптировавшийся к новой среде
+so|Семья|малая группа, основанная на браке или кровном родстве, члены которой связаны общностью быта и взаимной ответственностью
+so|Нуклеарная семья|семья из родителей и их детей, то есть двух поколений
+so|Этнос|исторически сложившаяся устойчивая общность людей с общими языком, культурой и самосознанием
+so|Нация|высшая форма этнической общности с общими территорией, экономической жизнью, культурой и самосознанием; в политическом смысле — сообщество граждан государства
+so|Толерантность|терпимость к чужому образу жизни, поведению, обычаям, мнениям и идеям
+so|Девиантное поведение|поведение, отклоняющееся от принятых в обществе норм
+so|Социальный контроль|механизм поддержания общественного порядка с помощью норм и санкций
+so|Социальные санкции|реакция общества или группы на поведение: поощрения (позитивные) и наказания (негативные)
+so|Социальный конфликт|столкновение противоположных интересов, целей, взглядов социальных субъектов
+so|Молодёжь|социально-демографическая группа; в РФ по закону — граждане в возрасте от 14 до 35 лет
+so|Социальная политика|деятельность государства по регулированию социальных отношений и повышению благосостояния граждан
+po|Власть|способность и возможность воздействовать на поведение людей
+po|Легитимность|признание населением законности и правомерности власти
+po|Государство|особая организация публичной власти, обладающая суверенитетом, аппаратом управления и принуждения
+po|Суверенитет|верховенство государственной власти внутри страны и её независимость во внешних делах
+po|Политический режим|совокупность методов и способов осуществления государственной власти
+po|Демократия|политический режим, при котором источником власти признаётся народ
+po|Тоталитаризм|политический режим всеобъемлющего контроля государства над всеми сферами жизни общества
+po|Авторитаризм|режим сосредоточения власти у одного лица или группы при сохранении автономии частной жизни
+po|Федерация|форма государственного устройства, при которой части государства (субъекты) обладают определённой политической самостоятельностью
+po|Унитарное государство|единое государство, части которого — административно-территориальные единицы без признаков государственности
+po|Политическая партия|организованная группа единомышленников, стремящаяся к завоеванию и осуществлению власти
+po|Мажоритарная система|избирательная система, при которой побеждает кандидат, набравший большинство голосов
+po|Пропорциональная система|избирательная система, при которой мандаты распределяются между партиями пропорционально полученным голосам
+po|Референдум|всенародное голосование по наиболее важным вопросам государственного значения
+po|Абсентеизм|уклонение избирателей от участия в голосовании
+po|Гражданское общество|совокупность негосударственных отношений и институтов, выражающих интересы граждан
+po|Правовое государство|государство, в котором обеспечены верховенство закона, разделение властей и гарантии прав человека
+po|Политическая элита|немногочисленная группа, занимающая руководящие позиции и непосредственно участвующая в принятии политических решений
+po|Местное самоуправление|самостоятельное решение населением вопросов местного значения; в РФ органы МСУ входят в единую систему публичной власти
+la|Право|система общеобязательных формально определённых норм, установленных или санкционированных государством и обеспеченных его принуждением
+la|Норма права|общеобязательное правило поведения, установленное или санкционированное государством
+la|Гипотеза, диспозиция, санкция|элементы нормы права: условия её действия, само правило поведения, последствия нарушения
+la|Правоотношение|общественное отношение, урегулированное нормами права, участники которого имеют права и обязанности
+la|Правоспособность|способность иметь гражданские права и нести обязанности; возникает с рождения
+la|Дееспособность|способность своими действиями приобретать и осуществлять права и создавать для себя обязанности
+la|Эмансипация|объявление несовершеннолетнего, достигшего 16 лет и работающего по трудовому договору или занимающегося предпринимательством с согласия родителей, полностью дееспособным
+la|Правонарушение|виновное противоправное деяние деликтоспособного лица, причиняющее вред обществу
+la|Преступление|виновно совершённое общественно опасное деяние, запрещённое Уголовным кодексом под угрозой наказания
+la|Юридическая ответственность|обязанность лица претерпевать неблагоприятные последствия совершённого правонарушения
+la|Презумпция невиновности|обвиняемый считается невиновным, пока его вина не доказана в установленном законом порядке и не установлена вступившим в силу приговором суда
+la|Конституция|основной закон государства, обладающий высшей юридической силой
+la|Гражданство|устойчивая правовая связь лица с государством, выражающаяся во взаимных правах и обязанностях
+la|Юридическое лицо|организация, которая имеет обособленное имущество, отвечает им по своим обязательствам и выступает от своего имени
+la|Право собственности|право владения, пользования и распоряжения имуществом
+la|Исковая давность|срок для защиты права по иску лица, право которого нарушено; общий срок — три года
+la|Трудовой договор|соглашение между работодателем и работником об их взаимных правах и обязанностях
+la|Брачный договор|соглашение супругов или лиц, вступающих в брак, определяющее их имущественные права и обязанности
+la|Административное правонарушение|противоправное виновное действие или бездействие, за которое КоАП РФ или законом субъекта РФ установлена ответственность
+la|Дисциплинарное взыскание|мера ответственности за нарушение трудовой дисциплины: замечание, выговор, увольнение
+la|Наследование|переход имущества умершего к другим лицам по завещанию или по закону
+`;
+
+const TEST_TXT=`
+ch|об обществе
++В широком смысле общество — обособившаяся от природы часть материального мира, включающая способы взаимодействия людей и формы их объединения.
+-Общество является статичной системой, элементы которой не изменяются со временем.
++Социальные институты являются элементами общества как системы.
+-Экономическая сфера общества не связана с политической и духовной сферами.
++Реформа — преобразование какой-либо стороны общественной жизни, проводимое, как правило, по инициативе власти.
+
+ch|об истине
++Одним из критериев истины является практика.
+-Абсолютная истина — это неполное, приблизительное знание о предмете.
++Объективность истины означает, что её содержание не зависит от воли и желаний познающего субъекта.
+-Относительная истина представляет собой исчерпывающее знание, которое не может быть опровергнуто.
++Заблуждение — несоответствие знания предмету, принимаемое за истину.
+
+ch|о деятельности человека
++Деятельность человека, в отличие от поведения животных, носит сознательный и целенаправленный характер.
++Мотив деятельности — побуждение к ней, связанное с удовлетворением потребностей.
+-Результат деятельности всегда полностью совпадает с поставленной целью.
++Игра, учение и труд относятся к основным видам деятельности.
+-Средства не являются элементом структуры деятельности.
+
+ch|о научном познании
++Научное знание отличается систематичностью и доказательностью.
+-Эксперимент относится к методам теоретического уровня познания.
++Прогностическая функция науки проявляется в предвидении развития явлений и процессов.
++Гипотеза — научное предположение, требующее проверки и обоснования.
+-Научное познание не нуждается в специальном языке и понятийном аппарате.
+
+ch|о морали
+-Моральные нормы обеспечиваются силой государственного принуждения.
++Совесть — способность человека осуществлять нравственный самоконтроль.
++Мораль регулирует поведение людей с позиций добра и зла.
++Нормы морали, как правило, складываются стихийно.
+-Моральные нормы обязательно закрепляются в официальных документах.
+
+ch|об образовании
++Основное общее образование в Российской Федерации обязательно.
+-Гуманитаризация образования означает увеличение доли технических дисциплин в обучении.
++Образование выполняет функцию социализации личности.
++Принцип непрерывности образования предполагает обучение на протяжении всей жизни.
+-В РФ каждый вправе получить бесплатное высшее образование без конкурса.
+
+ch|о религии
++К мировым религиям относятся буддизм, христианство и ислам.
++Российская Федерация является светским государством.
++Компенсаторная функция религии проявляется в утешении, снятии психологического напряжения.
+-В Российской Федерации одна из религий может быть установлена в качестве государственной.
+-Культ — система представлений о происхождении мира и человека.
+
+ch|о социализации
+-Социализация человека завершается с окончанием школы.
++Семья выступает агентом первичной социализации.
++Ресоциализация — усвоение новых ценностей и норм взамен прежних, недостаточно усвоенных или устаревших.
++Агентами вторичной социализации могут выступать трудовой коллектив, армия, вуз.
+-Социализация касается только детей и подростков.
+
+ch|о культуре
++Массовая культура рассчитана на широкую аудиторию и носит коммерческий характер.
+-Элитарная культура отличается простотой и общедоступностью.
++Народная культура создаётся, как правило, анонимными авторами.
++Культура включает материальные и духовные ценности.
+-Любая субкультура отвергает господствующие ценности общества.
+
+ec|о спросе
++При прочих равных условиях рост цены товара приводит к снижению величины спроса на него.
++Рост доходов потребителей обычно увеличивает спрос на нормальные товары.
+-Снижение цены товара-заменителя увеличивает спрос на данный товар.
+-Изменение цены самого товара приводит к сдвигу кривой спроса.
++Ожидания покупателей относятся к неценовым факторам спроса.
+
+ec|о конкуренции
++В условиях совершенной конкуренции на рынке действует множество продавцов однородного товара.
+-Олигополия — рынок, на котором действует единственный продавец.
++Неценовая конкуренция связана с повышением качества, рекламой, улучшением сервиса.
++Конкуренция стимулирует внедрение новых технологий.
+-В условиях монополии барьеры входа на рынок отсутствуют.
+
+ec|об издержках и прибыли фирмы
++Арендная плата за помещение относится к постоянным издержкам.
++Затраты на сырьё относятся к переменным издержкам.
+-Постоянные издержки изменяются пропорционально объёму выпуска.
++Экономическая прибыль учитывает неявные (альтернативные) издержки.
+-Бухгалтерская прибыль всегда меньше экономической.
+
+ec|об инфляции
++Инфляция — устойчивый рост общего уровня цен.
+-От инфляции выигрывают люди с фиксированными доходами.
++Инфляция издержек может быть вызвана ростом цен на сырьё и энергоносители.
++При неожиданной инфляции выигрывают должники, а кредиторы проигрывают.
+-Повышение ключевой ставки Банком России направлено на ускорение инфляции.
+
+ec|о налогах
++Налог на добавленную стоимость является косвенным налогом.
+-Налог на доходы физических лиц относится к местным налогам.
++Фискальная функция налогов заключается в обеспечении государства финансовыми ресурсами.
+-Акцизы относятся к прямым налогам.
++Транспортный налог относится к региональным налогам.
+
+ec|о банковской системе
++Банк России обладает монопольным правом эмиссии наличных денег.
+-Коммерческие банки устанавливают ключевую ставку.
++Привлечение вкладов — одна из операций коммерческих банков.
+-Повышение нормативов обязательных резервов увеличивает денежную массу в экономике.
++Снижение ключевой ставки, как правило, удешевляет кредиты.
+
+ec|об экономическом росте
++ВВП учитывает только конечные товары и услуги.
+-Интенсивный рост основан на увеличении количества используемых ресурсов.
++Спад (рецессия) — одна из фаз экономического цикла.
++Реальный ВВП рассчитывается с учётом изменения уровня цен.
+-Промежуточная продукция включается в ВВП.
+
+ec|о безработице
++Структурная безработица связана с изменениями в структуре экономики и спроса на профессии.
++Фрикционная безработица связана с поиском новой работы, переездом.
+-Циклическая безработица входит в естественный уровень безработицы.
+-Безработными считаются все неработающие граждане, включая пенсионеров.
++Сезонная безработица характерна, например, для сельского хозяйства и туризма.
+
+ec|о ценных бумагах
++Владелец акции имеет право на получение дивидендов.
+-Облигация даёт её владельцу право на участие в управлении акционерным обществом.
++Облигация является долговой ценной бумагой.
++Брокер — профессиональный участник рынка ценных бумаг.
+-Банк России не участвует в регулировании рынка ценных бумаг.
+
+ec|о факторах производства и факторных доходах
++Доходом от фактора «земля» является рента.
++Доходом от фактора «капитал» является процент.
+-Заработная плата — доход от предпринимательских способностей.
++Информация может рассматриваться как фактор производства.
+-Альтернативная стоимость — это сумма всех упущенных возможностей.
+
+so|о социальной стратификации
++Критериями стратификации являются доход, власть, образование, престиж.
+-Кастовая система характеризуется высокой вертикальной мобильностью.
++Переход учителя из одной школы в другую на ту же должность — пример горизонтальной мобильности.
++Образование — один из каналов вертикальной мобильности.
+-Сословная система является открытой системой стратификации.
+
+so|о социальных статусах и ролях
++Пол и национальность — примеры предписанных статусов.
+-Профессия является примером предписанного статуса.
++Ролевой конфликт возникает при столкновении требований разных социальных ролей.
++Социальная роль — ожидаемое поведение, связанное с определённым статусом.
+-Человек в каждый момент времени обладает только одним социальным статусом.
+
+so|о семье
++Нуклеарная семья состоит из родителей и их детей.
++Партнёрская семья характеризуется равным распределением обязанностей между супругами.
+-Воспитательная функция семьи связана прежде всего с рождением детей.
+-Для современного общества характерен рост доли многопоколенных семей.
++Семья выступает и как малая группа, и как социальный институт.
+
+so|о социальном контроле и девиантном поведении
++Девиантное поведение может быть как позитивным, так и негативным.
+-Неформальными негативными санкциями являются штраф и лишение свободы.
++Похвала друзей — пример неформальной позитивной санкции.
++Делинквентным называют противоправное поведение.
+-Социальный контроль осуществляется исключительно государством.
+
+so|об этносах и межнациональных отношениях
++Нация — наиболее развитая форма этнической общности.
++Государственным языком Российской Федерации на всей её территории является русский язык.
+-Межэтническая интеграция — стремление народов к обособлению.
++Пропаганда национального превосходства в РФ запрещена.
+-Объём прав граждан РФ зависит от их национальности.
+
+so|о социальном конфликте
++Инцидент — повод для перехода конфликта в открытую стадию.
++Компромисс предполагает взаимные уступки сторон.
+-Социальные конфликты выполняют только негативные функции.
++Медиация предполагает участие нейтрального посредника.
+-Эскалация — стадия завершения конфликта.
+
+so|о социальной политике в РФ
++Российская Федерация — социальное государство.
++Пенсии в РФ индексируются не реже одного раза в год.
+-Минимальный размер оплаты труда в РФ может быть ниже прожиточного минимума трудоспособного населения.
++Материнский (семейный) капитал — мера государственной поддержки семей с детьми.
+-Адресная социальная поддержка предоставляется всем гражданам независимо от их нуждаемости.
+
+po|о политической власти
++Легитимность власти означает её признание населением.
++Харизматический тип легитимности основан на вере в исключительные качества лидера.
+-Традиционная легитимность основана на законе и рациональных процедурах.
++Ресурсами власти могут выступать богатство, знание, сила.
+-Отношения власти существуют только в политической сфере.
+
+po|о форме государства
++Форма правления характеризует организацию высших органов государственной власти.
++Федерация — одна из форм государственно-территориального устройства.
+-Конфедерация — единое государство с централизованным управлением.
++В парламентской республике правительство формируется парламентом и ответственно перед ним.
+-Абсолютная монархия предполагает ограничение власти монарха конституцией.
+
+po|о политических режимах
++Политический плюрализм — признак демократического режима.
++Тоталитарный режим характеризуется стремлением государства контролировать все сферы жизни общества.
+-Для авторитарного режима обязательна единая официальная идеология, пронизывающая все сферы жизни.
++Референдум — форма непосредственной демократии.
+-Реальное разделение властей характерно для тоталитарного режима.
+
+po|о политических партиях
++Политическая партия стремится к завоеванию и осуществлению власти.
+-Кадровые партии отличаются многочисленным фиксированным членством.
++Партии выполняют функцию представительства интересов социальных групп.
+-Оппозиционные партии формируют правительство и определяют государственный курс.
++По идеологии партии делят на либеральные, консервативные, социал-демократические и другие.
+
+po|об избирательных системах
++При мажоритарной системе побеждает кандидат, набравший большинство голосов.
++При пропорциональной системе избиратели голосуют за списки кандидатов от партий.
+-Активное избирательное право в РФ возникает с 21 года.
++Тайное голосование — принцип демократических выборов.
+-Предвыборная агитация — заключительная стадия избирательного процесса.
+
+po|о гражданском обществе и правовом государстве
++Институтами гражданского общества являются НКО, профсоюзы, независимые СМИ.
+-Гражданское общество полностью контролируется государством.
++Верховенство закона — признак правового государства.
++Разделение властей — принцип правового государства.
+-Волонтёрские организации не относятся к институтам гражданского общества.
+
+po|о Президенте РФ
++Президент РФ избирается на шесть лет.
++Президент РФ является Верховным Главнокомандующим Вооружёнными Силами.
+-Президентом РФ может быть избран гражданин не моложе 30 лет.
++Президент РФ назначает референдум.
+-Президент РФ принимает федеральные законы.
+
+po|о Федеральном Собрании РФ
++Федеральное Собрание состоит из двух палат — Совета Федерации и Государственной Думы.
++Государственная Дума состоит из 450 депутатов.
+-Федеральные законы принимаются Советом Федерации.
++Объявление амнистии относится к ведению Государственной Думы.
+-Депутатом Государственной Думы может быть избран гражданин, достигший 18 лет.
+
+la|о праве
++Право обеспечивается возможностью государственного принуждения.
++Нормативный правовой акт — основной источник права в РФ.
+-Санкция — часть правовой нормы, указывающая на условия её действия.
++Нормам права присуща формальная определённость.
+-Судебный прецедент — основной источник права в РФ.
+
+la|о правонарушениях и юридической ответственности
++Правонарушение — всегда виновное деяние.
++Субъективная сторона правонарушения включает вину, мотив и цель.
+-Дисциплинарная ответственность наступает за совершение преступлений.
++Административная ответственность в РФ наступает, по общему правилу, с 16 лет.
+-Неотвратимость не является принципом юридической ответственности.
+
+la|о гражданской правоспособности и дееспособности
++Правоспособность гражданина возникает в момент рождения.
++Гражданская дееспособность в полном объёме возникает, по общему правилу, с 18 лет.
++Несовершеннолетний в возрасте от 14 до 18 лет вправе самостоятельно распоряжаться своим заработком и стипендией.
+-Малолетние в возрасте от 6 до 14 лет вправе самостоятельно совершать любые сделки.
+-Эмансипация возможна с 14 лет.
+
+la|о трудовых правоотношениях
++Трудовой договор по общему правилу заключается с лицами, достигшими 16 лет.
++Для работников младше 18 лет испытательный срок не устанавливается.
+-Работников младше 18 лет можно привлекать к сверхурочной работе.
++Ежегодный основной оплачиваемый отпуск составляет не менее 28 календарных дней.
+-Срочный трудовой договор может быть заключён на срок до десяти лет.
+
+la|о семейных правоотношениях
++Брак в РФ регистрируется в органах записи актов гражданского состояния.
++Брачный возраст в РФ по общему правилу — 18 лет.
+-Брачный договор может регулировать личные неимущественные отношения супругов.
++Имущество, нажитое супругами во время брака, по общему правилу является их совместной собственностью.
+-Учёт мнения ребёнка в семейных делах обязателен только после достижения им 16 лет.
+
+la|об уголовной ответственности
++Общий возраст уголовной ответственности — 16 лет.
++Необходимая оборона — обстоятельство, исключающее преступность деяния.
+-Неосторожность — одна из форм умысла.
++Несовершеннолетнему лишение свободы не может быть назначено на срок свыше 10 лет.
+-Преступлением признаётся любой поступок, осуждаемый моралью.
+
+la|о Конституции РФ
++Конституция РФ имеет высшую юридическую силу и прямое действие.
+-Положения глав 1, 2 и 9 Конституции могут быть пересмотрены Федеральным Собранием.
++Человек, его права и свободы являются высшей ценностью.
+-В РФ может быть установлена государственная идеология.
++В РФ равным образом признаются и защищаются частная, государственная, муниципальная и иные формы собственности.
+
+la|о судопроизводстве
++В гражданском процессе сторонами являются истец и ответчик.
++Принцип состязательности предполагает, что стороны сами доказывают обстоятельства, на которые ссылаются.
+-Решение суда первой инстанции не может быть обжаловано.
+-Презумпция невиновности означает, что обвиняемый обязан доказывать свою невиновность.
+-Обвинительный приговор по уголовному делу выносит прокурор.
+`;
+
+const GR_TXT=`
+Рынок легковых автомобилей|Доходы населения заметно выросли|D+|при росте доходов покупатели готовы купить больше автомобилей при каждой цене
+Рынок бензина|Подорожала нефть|S-|нефть — сырьё для бензина, издержки производителей растут, и при каждой цене они готовы продать меньше
+Рынок мороженого|Наступило необычно жаркое лето|D+|в жару люди хотят покупать больше мороженого при каждой цене
+Рынок кофе|Неурожай в странах-производителях кофе|S-|сырья стало меньше, поэтому производители предлагают меньше кофе при каждой цене
+Рынок сливочного масла|Сильно подешевел маргарин|D-|маргарин — товар-заменитель, часть покупателей переходит на него
+Рынок принтеров|Резко подорожали картриджи|D-|картриджи — дополняющий товар, пользоваться принтером стало дороже
+Рынок смартфонов|Внедрена технология сборки, снижающая издержки|S+|новые технологии удешевляют производство, и продавцы готовы предложить больше при каждой цене
+Рынок сахара|Государство ввело субсидии производителям сахара|S+|субсидии снижают издержки и делают производство выгоднее
+Рынок сигарет|Повышены акцизы на табачную продукцию|S-|акциз увеличивает издержки продавцов
+Рынок электросамокатов|Электросамокаты вошли в моду у школьников и студентов|D+|изменились вкусы и предпочтения покупателей
+Рынок жилья в новостройках|Снизились ставки по ипотечным кредитам|D+|ипотека стала доступнее, и больше семей могут купить квартиру
+Рынок мебели|В регионе открылось несколько новых мебельных фабрик|S+|выросло число продавцов на рынке
+Рынок бытовой техники|Покупатели ожидают скорого роста цен|D+|люди стремятся купить технику до подорожания
+Рынок молока|Подорожали корма для скота|S-|растут издержки производства молока
+Рынок зарубежных туристических путёвок|Реальные доходы населения снизились|D-|у людей остаётся меньше денег на путешествия
+Рынок хлеба|Повышена заработная плата работников хлебозаводов|S-|рост оплаты труда увеличивает издержки производства
+Рынок пособий для подготовки к ЕГЭ|Выросло число выпускников, выбирающих экзамен|D+|увеличилось число покупателей
+Рынок сладких газированных напитков|Прошла широкая кампания о вреде избытка сахара|D-|предпочтения покупателей сместились в пользу здорового питания
+Рынок зерна|Благоприятная погода и рекордный урожай|S+|производители могут предложить больше зерна при каждой цене
+Рынок онлайн-курсов|Подешевел мобильный интернет|D+|интернет — дополняющий товар, учиться онлайн стало дешевле
+Рынок рыбы|Государство сократило квоты на вылов|S-|рыбаки могут выловить и продать меньше рыбы
+Рынок услуг такси|Подешевело топливо для автомобилей|S+|снизились издержки перевозчиков
+`;
+
+const PW_TXT=`
+P|Назначает выборы в Государственную Думу|ст. 84
+P|Назначает референдум|ст. 84
+P|Подписывает и обнародует федеральные законы|ст. 84
+P|Формирует и возглавляет Совет Безопасности|ст. 83
+P|Формирует Государственный Совет|ст. 83
+P|Утверждает военную доктрину|ст. 83
+P|Является Верховным Главнокомандующим Вооружёнными Силами|ст. 87
+P|Осуществляет помилование|ст. 89
+P|Решает вопросы гражданства и предоставления политического убежища|ст. 89
+P|Осуществляет общее руководство Правительством|ст. 83
+P|Назначает Председателя Правительства после утверждения его кандидатуры Государственной Думой|ст. 83
+P|Ведёт переговоры и подписывает международные договоры|ст. 86
+G|Разрабатывает и представляет Государственной Думе федеральный бюджет и обеспечивает его исполнение|ст. 114
+G|Обеспечивает проведение единой финансовой, кредитной и денежной политики|ст. 114
+G|Осуществляет управление федеральной собственностью|ст. 114
+G|Обеспечивает проведение единой государственной политики в области культуры, науки, образования и здравоохранения|ст. 114
+G|Осуществляет меры по поддержке добровольческой (волонтёрской) деятельности|ст. 114
+G|Осуществляет меры по поддержке институтов гражданского общества, в том числе некоммерческих организаций|ст. 114
+G|Осуществляет меры по обеспечению обороны страны, государственной безопасности и реализации внешней политики|ст. 114
+G|Осуществляет меры по обеспечению законности, прав и свобод граждан, охране собственности и общественного порядка, борьбе с преступностью|ст. 114
+G|Обеспечивает проведение единой государственной политики в области охраны окружающей среды|ст. 114
+F|Утверждает изменение границ между субъектами РФ|ст. 102
+F|Утверждает указ Президента о введении военного положения|ст. 102
+F|Утверждает указ Президента о введении чрезвычайного положения|ст. 102
+F|Решает вопрос о возможности использования Вооружённых Сил за пределами территории РФ|ст. 102
+F|Назначает выборы Президента РФ|ст. 102
+F|Отрешает Президента от должности|ст. 102
+F|Назначает на должность судей Конституционного Суда и Верховного Суда по представлению Президента|ст. 102
+F|Проводит консультации по предложенным Президентом кандидатурам на должность Генерального прокурора|ст. 102
+F|Одобряет федеральные законы, принятые Государственной Думой|ст. 105
+D|Утверждает по представлению Президента кандидатуру Председателя Правительства|ст. 103
+D|Утверждает кандидатуры заместителей Председателя Правительства и федеральных министров, кроме тех, кого Президент назначает после консультаций с Советом Федерации|ст. 103
+D|Решает вопрос о доверии Правительству|ст. 103
+D|Заслушивает ежегодные отчёты Правительства о результатах его деятельности|ст. 103
+D|Назначает на должность и освобождает от должности Председателя Центрального банка|ст. 103
+D|Назначает на должность и освобождает от должности Уполномоченного по правам человека|ст. 103
+D|Объявляет амнистию|ст. 103
+D|Выдвигает обвинение против Президента для отрешения его от должности|ст. 103
+D|Принимает федеральные законы|ст. 105
+`;
+
+const EXP_TXT=`
+Общество как динамическая система|Общество — сложная система: его сферы и институты связаны, и изменение в одной сфере отзывается в других. Общество постоянно меняется — постепенно (эволюция), через преобразования власти (реформы) или резко (революция).|Цифровизация экономики привела к появлению онлайн-обучения и новых профессий — связь экономической, духовной и социальной сфер;Государство ввело новые образовательные стандарты — пример реформы;Рост цен на жильё повлиял на решения молодых семей о рождении детей — экономика влияет на социальную сферу|Реформа не всегда означает прогресс: она может оказаться и неудачной. Революция бывает не только политической, но и научно-технической.
+Деятельность как способ существования людей|Деятельность отличается от поведения животных сознательной целью и преобразованием мира. Её структура: субъект, мотив, цель, средства, действия, результат.|Студентка Лена пишет курсовую: субъект — Лена, цель — защитить работу, средства — книги и ноутбук, результат — оценка;Волонтёры убирают берег реки — практическая созидательная деятельность;Композитор пишет симфонию — творческая духовная деятельность|Мотив и цель — разное: мотив отвечает на вопрос «почему», цель — «к какому результату стремлюсь».
+Истина и её критерии|Истина — соответствие знания действительности. По содержанию любая истина объективна, но обычно относительна: знание уточняется. Главный критерий истины — практика.|Представление о Земле как о шаре позже уточнилось: форма Земли — геоид. Относительная истина уточняется;Новое лекарство проходит клинические испытания — практика как критерий истины;Утверждение «Пушкин родился в 1799 году» — абсолютная истина о конкретном факте|«Объективная» не противоположна «относительной»: истина может быть одновременно объективной и относительной.
+Научное познание|Наука даёт проверяемое, доказательное знание. Эмпирический уровень собирает факты (наблюдение, эксперимент, измерение), теоретический объясняет их (гипотезы, теории, законы).|Биолог наблюдает за перелётными птицами и фиксирует результаты — эмпирический уровень;Физик выдвигает гипотезу и строит математическую модель — теоретический уровень;Социолог опрашивает тысячу человек о доверии к СМИ — эмпирический метод|Эксперимент — метод эмпирического уровня, а моделирование и идеализация — теоретического.
+Мировоззрение, его виды и формы|Мировоззрение — система взглядов на мир и своё место в нём. Оно соединяет знания, ценности и убеждения и бывает обыденным, религиозным, научным и философским.|Бабушка уверена, что «утро вечера мудренее», опираясь на жизненный опыт — обыденное мировоззрение;Верующий объясняет происходящее волей Бога и соблюдает пост — религиозное мировоззрение;Астроном объясняет происхождение Вселенной на основе данных наблюдений — научное мировоззрение|Мировоззрение — это не только знания: без ценностей и убеждений оно не складывается.
+Мораль и её роль в жизни общества|Мораль регулирует поведение через представления о добре и зле. Её нормы не закреплены государством и держатся на общественном мнении и совести.|Школьник вернул найденный кошелёк хозяину, хотя никто этого не видел, — действует совесть;Одноклассники осудили ученика, списавшего контрольную, — общественное мнение как санкция;Врач в выходной помогает пациенту, считая это своим долгом — категория долга|Норма может быть одновременно моральной и правовой (запрет кражи). Различаются они способом обеспечения.
+Наука как социальный институт|Наука — не только знания, но и организованная деятельность учёных: академии, институты, университеты, своя этика. Она объясняет мир, прогнозирует и всё сильнее влияет на производство.|Российская академия наук координирует фундаментальные исследования — наука как институт;Сейсмологи оценивают вероятность землетрясений — прогностическая функция;Учёные разрабатывают отечественные лекарства — производственная и социальная функции науки|Экономика, право и социология — общественные науки, а не гуманитарные в узком смысле и не технические.
+Образование как социальный институт|Образование передаёт знания и культуру, социализирует, готовит кадры и служит социальным лифтом. В РФ основное общее образование обязательно.|Выпускница из небольшого посёлка поступила в вуз на бюджет и стала врачом — образование как социальный лифт;Инженер в 45 лет проходит курсы по анализу данных — непрерывное образование;Школы перешли на электронные дневники и цифровые платформы — информатизация образования|Гуманизация — внимание к личности ученика. Гуманитаризация — рост роли гуманитарных предметов. Не путай.
+Религия как форма культуры|Религия — мировоззрение, основанное на вере в сверхъестественное, со своими обрядами, нормами и организациями. РФ — светское государство: религиозные объединения отделены от государства и равны перед законом.|Православные празднуют Пасху, мусульмане — Курбан-байрам: обряды как элемент культа;Человек после утраты близкого находит утешение в вере — компенсаторная функция;Буддизм традиционно распространён в Калмыкии, Бурятии и Тыве — мировая религия в России|Светское государство не запрещает религию: оно не устанавливает государственной или обязательной религии.
+Социализация личности|Социализация — освоение норм, ценностей и ролей общества. Первичная проходит в семье, вторичная — в школе, вузе, на работе. Она продолжается всю жизнь.|Мама учит трёхлетнего сына здороваться и благодарить — первичная социализация;Новый сотрудник осваивает правила компании — вторичная социализация;Военнослужащий после увольнения в запас привыкает к гражданской жизни — ресоциализация|Социализация не заканчивается с совершеннолетием — она идёт всю жизнь.
+Рыночный механизм ценообразования|Цена устанавливается там, где величина спроса равна величине предложения. Неценовые факторы сдвигают кривые, а изменение цены самого товара — лишь движение вдоль кривой.|Летом растёт спрос на билеты к морю, и они дорожают;После рекордного урожая подешевело зерно — рост предложения снизил цену;Магазин назначил цену ниже равновесной — у полок очереди, возник дефицит|«Товар подорожал, поэтому спрос упал» — неверно: снижается величина спроса, а сам спрос (кривая) не меняется.
+Конкуренция и типы рыночных структур|Конкуренция — соперничество за покупателя. Она снижает издержки и цены, повышает качество, ускоряет инновации. Рыночные структуры различаются числом продавцов и барьерами входа.|Две сети кофеен в одном районе соревнуются программами лояльности — неценовая конкуренция;На рынке сотовой связи работают несколько крупных операторов — олигополия;Городской водоканал — единственный поставщик воды — естественная монополия|Монополистическая конкуренция — это много фирм с разными (дифференцированными) товарами, а не монополия.
+Банковская система Российской Федерации|Система двухуровневая: Банк России выпускает наличные, надзирает за банками и задаёт ключевую ставку, коммерческие банки принимают вклады и выдают кредиты.|Банк России повышает ключевую ставку, чтобы сдержать инфляцию, и кредиты дорожают;Семья открыла вклад и получает проценты — операция коммерческого банка;Банк России отозвал лицензию у банка, нарушавшего закон, — надзорная функция|Ключевую ставку устанавливает только Банк России — не коммерческие банки и не Правительство.
+Инфляция и её социально-экономические последствия|Инфляция — устойчивый рост общего уровня цен. Она «съедает» сбережения и фиксированные доходы, но облегчает выплату долгов заёмщикам.|Пенсионер за год смог купить на ту же сумму меньше продуктов — падение реальных доходов;Подорожание топлива повысило цены на перевозки и товары — инфляция издержек;Заёмщик с фиксированной ставкой возвращает кредит обесценившимися деньгами — выигрыш должника|Подорожание одного товара — ещё не инфляция: важен общий уровень цен.
+Налоги и налоговая система РФ|Налоги наполняют бюджет и позволяют государству регулировать экономику и перераспределять доходы. Прямые налоги платит сам налогоплательщик, косвенные включены в цену товара.|Работник получает зарплату за вычетом НДФЛ — прямой федеральный налог;Покупатель оплачивает НДС в цене товара — косвенный налог;Владелец автомобиля платит транспортный налог — региональный налог|Акцизы — косвенный налог. Земельный налог и налог на имущество физических лиц — местные.
+Экономические функции государства|Рынок решает не всё: он не производит общественные блага, допускает монополии и сильное неравенство. Государство исправляет «провалы рынка» законами, налогами и расходами бюджета.|Государство строит дороги и содержит армию — производство общественных благ;Семьи с детьми получают пособия — перераспределение доходов;Предприятие штрафуют за загрязнение реки — регулирование внешних эффектов|Денежно-кредитную политику проводит Банк России, бюджетно-налоговую — Правительство и парламент.
+Экономический рост и развитие|Экономический рост — увеличение реального ВВП. Экстенсивный рост идёт за счёт дополнительных ресурсов, интенсивный — за счёт технологий и производительности. Экономика развивается циклами.|Агрохолдинг распахал новые земли — экстенсивный фактор роста;Завод внедрил роботизированную линию и выпускает больше с тем же числом работников — интенсивный фактор;Во время спада предприятия сокращают производство и персонал — фаза экономического цикла|Рост номинального ВВП может быть следствием инфляции, поэтому рост измеряют реальным ВВП.
+Рынок труда и безработица|На рынке труда работники предлагают услуги труда, а его цена — заработная плата. Безработица бывает фрикционной, структурной, циклической и сезонной.|Выпускник три месяца ищет работу по специальности — фрикционная безработица;Кассиры теряют работу из-за касс самообслуживания — структурная безработица;Экскурсовод на летнем курорте зимой остаётся без работы — сезонная безработица|Пенсионеры, студенты очной формы и домохозяйки, не ищущие работу, безработными не считаются.
+Предпринимательская деятельность|Предприниматель самостоятельно и на свой риск организует дело ради систематического получения прибыли. Бизнес ведут индивидуальные предприниматели и организации разных форм.|Мастер маникюра стала самозанятой и платит налог на профессиональный доход;Трое друзей учредили ООО по разработке мобильных игр;Фермер взял льготный кредит на покупку техники — внешний источник финансирования|Самозанятость — это налоговый режим, а не организационно-правовая форма.
+Ценные бумаги и фондовый рынок|Фондовый рынок направляет свободные деньги инвесторов в бизнес и в государственные проекты. Акция делает владельцем доли компании, облигация — её кредитором.|Инвестор купил акции компании и получил дивиденды по итогам года;Регион выпустил облигации, чтобы построить мост, — заимствование через долговые бумаги;Брокер по поручению клиента покупает бумаги на бирже — профессиональный участник рынка|Держатель облигации не участвует в управлении компанией — это право владельца акций.
+Социальная стратификация и мобильность|Общество неоднородно: слои различаются доходом, властью, образованием и престижем. Переход между слоями — социальная мобильность, её каналы называют социальными лифтами.|Сын рабочего окончил вуз и стал главным инженером — восходящая мобильность через образование;Бизнесмен разорился и стал наёмным работником — нисходящая мобильность;Учительница перешла в другую школу на ту же должность — горизонтальная мобильность|Переезд или смена работы без изменения статуса — горизонтальная, а не вертикальная мобильность.
+Семья как социальный институт и малая группа|Семья — и малая группа, и социальный институт. Она обеспечивает рождение и воспитание детей, ведение хозяйства, эмоциональную поддержку. Государство защищает семью, материнство, отцовство и детство.|Супруги вместе ведут бюджет и делят домашние обязанности — партнёрская семья;Родители водят ребёнка в музеи и обсуждают прочитанное — воспитательная функция;Семья с тремя детьми направила материнский капитал на покупку жилья — государственная поддержка|Рождение детей — репродуктивная функция, а не воспитательная.
+Социальный контроль и девиантное поведение|Общество поддерживает порядок нормами и санкциями — поощрениями и наказаниями. Отклонения от норм (девиации) бывают и негативными, и позитивными.|Сотрудника наградили почётной грамотой за лучший проект — формальная позитивная санкция;Друзья перестали общаться с тем, кто их обманул, — неформальная негативная санкция;Изобретатель годами отстаивает идею, которую все считали безумной, — позитивная девиация|Штраф и выговор — формальные санкции, насмешка и осуждение — неформальные.
+Этнические общности и межнациональные отношения|Этнос объединяет людей общими языком, культурой и самосознанием. Межнациональные отношения развиваются через интеграцию и дифференциацию. В РФ права граждан не зависят от национальности.|В школах республик изучают и русский, и родной язык — сочетание государственного и родного языков;В городе проходит фестиваль культур народов России — диалог культур;Закон запрещает возбуждение национальной розни — правовая защита межнациональных отношений|Интеграция — сближение народов, дифференциация — стремление к обособлению. Не перепутай.
+Молодёжь как социальная группа|Молодёжь (в РФ — 14–35 лет) находится в переходном положении: осваивает профессию, семейные и гражданские роли. Государство поддерживает её через образование, трудоустройство, жильё и волонтёрство.|Студентка участвует в волонтёрском проекте и находит единомышленников — социализация через добровольчество;Молодая семья получает господдержку при покупке жилья;Подростки ходят в театр по «Пушкинской карте» — поддержка культурного развития молодёжи|Маргинальность молодёжи — промежуточное положение между детством и взрослостью, а не асоциальность.
+Социальный конфликт|Конфликт возникает из-за несовместимых интересов и ценностей, борьбы за ресурсы и статус. Он проходит стадии от скрытого противоречия до разрешения и может приносить пользу.|Жильцы и застройщик спорят из-за вырубки сквера — начало открытого конфликта;Работники и администрация завода договорились о повышении зарплаты — компромисс;Соседи урегулировали спор с помощью медиатора — посредничество|Инцидент — повод конфликта, а не его причина.
+Социальная политика государства|Социальная политика — забота государства о благосостоянии граждан: пенсии, пособия, льготы, услуги, занятость. То, что РФ — социальное государство, закреплено в Конституции.|Семья с низким доходом заключила социальный контракт и получила деньги на открытие своего дела;Пенсии ежегодно индексируются;Человеку с инвалидностью бесплатно предоставлено техническое средство реабилитации|Адресная помощь предоставляется с учётом нуждаемости, а не всем подряд.
+Политическая власть|Власть — способность влиять на поведение людей. Она опирается на ресурсы (сила, богатство, знание, авторитет, закон) и прочна, когда признаётся легитимной.|Граждане поддерживают власть, избранную на выборах по закону, — рационально-легальная легитимность;Наследный монарх правит в силу обычая — традиционная легитимность;Лидер движения увлекает людей личными качествами — харизматическая легитимность|Легальность — соответствие закону, легитимность — признание населением. Это разные понятия.
+Форма государства|Форма государства складывается из трёх элементов: форма правления (кто стоит во главе и как формируется власть), форма устройства (как организована территория) и политический режим (методы власти).|В Великобритании монарх царствует, но не правит — парламентская монархия;Россия состоит из субъектов с собственными органами власти — федерация;В Германии правительство формируется парламентом — парламентская республика|Федерация — форма устройства, а не форма правления. Республика — форма правления.
+Демократия: признаки и формы|При демократии источник власти — народ. Её признаки: выборность, разделение властей, многопартийность, гарантии прав и свобод. Народ правит напрямую или через представителей.|Жители страны голосуют на референдуме по важному вопросу — прямая демократия;Депутаты городской думы утверждают бюджет города — представительная демократия;В выборах участвуют партии с разными программами — политический плюрализм|Абсентеизм — неучастие в выборах — это проблема демократии, а не её признак.
+Политические партии и партийные системы|Партия объединяет единомышленников, чтобы получить власть и реализовать свою программу. Партии выражают интересы групп, участвуют в выборах и готовят политиков.|Партия выдвигает список кандидатов на выборах в Госдуму — участие в выборах;Партия проводит школу молодых политиков — рекрутирование элиты;Партия, не входящая в правительство, критикует его курс — оппозиционная партия|Общественное движение, в отличие от партии, не обязательно стремится к власти.
+Избирательная система|Избирательная система определяет, как голоса превращаются в мандаты. При мажоритарной побеждает кандидат большинства, при пропорциональной места делят партии по доле голосов, смешанная сочетает обе.|В одномандатном округе избран кандидат, набравший больше всех голосов, — мажоритарная система;Партия получила 30% голосов и примерно такую же долю мест по спискам — пропорциональная система;Госдума избирается наполовину по партийным спискам, наполовину по округам — смешанная система|Активное избирательное право — избирать (с 18 лет), пассивное — быть избранным (депутатом Госдумы — с 21 года).
+Гражданское общество|Гражданское общество — сфера самоорганизации граждан вне государства: НКО, профсоюзы, СМИ, волонтёры. Оно выражает интересы людей и контролирует власть.|Жители создали товарищество собственников жилья и сами решают вопросы дома;Волонтёры поискового отряда ищут пропавших людей;Профсоюз добился улучшения условий труда на заводе|Государственные органы, например министерства, — не институты гражданского общества.
+Политическая культура|Политическая культура — знания, ценности и привычные образцы политического поведения граждан. От неё зависит, насколько люди активны и как относятся к власти.|Житель отдалённой деревни не интересуется политикой и не знает, кто его депутат, — патриархальный тип;Гражданин исполняет решения власти, но не участвует в выборах — подданнический тип;Студентка изучает программы кандидатов и идёт голосовать — активистский тип|Гражданская культура — смешанный тип, а не «самый активный».
+Президент Российской Федерации|Президент — глава государства и гарант Конституции. Избирается на 6 лет и не более двух сроков. Определяет основные направления политики, руководит внешней политикой, командует Вооружёнными Силами.|Президент подписал федеральный закон, одобренный Советом Федерации;Президент обратился к Федеральному Собранию с ежегодным посланием;Президент помиловал осуждённого|Федеральные законы принимает Госдума, одобряет Совет Федерации, а Президент подписывает и обнародует.
+Право в системе социальных норм|Право — система общеобязательных норм, установленных государством и обеспеченных его принуждением. От других социальных норм его отличает формальная определённость.|Водитель остановился на красный сигнал светофора — соблюдение нормы права;За нарушение правил парковки назначен штраф — государственное принуждение;Федеральный закон официально опубликован и вступил в силу — нормативный правовой акт|Гипотеза — условия, диспозиция — само правило, санкция — последствия нарушения.
+Правонарушение и юридическая ответственность|Правонарушение — виновное противоправное деяние. Это может быть преступление, административное, дисциплинарное или гражданское правонарушение, и за каждое — своя ответственность.|Водитель превысил скорость — административное правонарушение, штраф;Сотрудник систематически опаздывает — дисциплинарный проступок, выговор;Покупатель не оплатил поставленный товар — гражданское правонарушение|Правонарушение возможно и в форме бездействия, например неисполнения обязанности.
+Субъекты гражданского права|Участники гражданских отношений — граждане и юридические лица. Правоспособность есть у всех с рождения, а дееспособность расширяется с возрастом.|Десятилетний школьник купил в магазине ручку — мелкая бытовая сделка малолетнего;Шестнадцатилетняя студентка сама распоряжается стипендией — частичная дееспособность;Компания заключила договор поставки от своего имени — юридическое лицо|Правоспособность не зависит от возраста. От возраста зависит дееспособность.
+Трудовые правоотношения|Трудовые отношения возникают на основе трудового договора. Трудовой кодекс защищает работника: гарантирует оплату, отдых, безопасность и особые условия для несовершеннолетних.|Пятнадцатилетний школьник летом подрабатывает курьером несколько часов в день с согласия родителей — лёгкий труд несовершеннолетнего;Сотрудник ушёл в ежегодный оплачиваемый отпуск на 28 дней;Работник уволился по собственному желанию, предупредив работодателя за две недели|Испытательный срок не устанавливается для работников младше 18 лет.
+Права и свободы человека и гражданина в РФ|Права человека принадлежат каждому от рождения, государство обязано их признавать и защищать. Они делятся на личные, политические, социально-экономические и культурные. Ограничить их можно только федеральным законом.|Гражданка обратилась с жалобой к Уполномоченному по правам человека;Жители провели согласованный митинг — право собираться мирно;Работник обратился в суд из-за невыплаты зарплаты — судебная защита|Политические права (избирать, быть избранным) принадлежат гражданам, а личные — каждому человеку.
+Основы конституционного строя РФ|Глава 1 Конституции закрепляет фундамент государства: демократия, федерализм, правовое и социальное государство, светскость, разделение властей, многообразие форм собственности.|Законодательная, исполнительная и судебная власти самостоятельны — разделение властей;Частный магазин и муниципальное предприятие защищаются законом одинаково — равная защита форм собственности;В стране действуют партии с разными программами — политический плюрализм|Главы 1, 2 и 9 Федеральное Собрание пересмотреть не может. Поправки 2020 года вносились в другие главы.
+Гражданский процесс|Гражданский процесс — порядок рассмотрения в суде споров о правах. Стороны — истец и ответчик — равноправны и сами доказывают свою позицию.|Покупатель подал иск к магазину о возврате денег за неисправный телефон — возбуждение дела;Суд выслушал стороны и вынес решение в пользу покупателя — судебное разбирательство;Магазин обжаловал решение в апелляционном порядке|В гражданском процессе участвует ответчик, а обвиняемый — в уголовном.
+Уголовное право и уголовная ответственность|Уголовное право определяет, что является преступлением и какое за него наказание. Преступление общественно опасно, противоправно, виновно и наказуемо. Ответственность — с 16 лет, за отдельные преступления — с 14.|Пятнадцатилетний подросток совершил кражу — за кражу ответственность наступает с 14 лет;Прохожий защитил человека от нападения и причинил вред нападавшему — необходимая оборона;Водитель по небрежности сбил пешехода — преступление по неосторожности|Неосторожность — самостоятельная форма вины, а не разновидность умысла.
+Брак и семья в праве РФ|Брак — добровольный союз мужчины и женщины, зарегистрированный в органах ЗАГС. Семейный кодекс регулирует права и обязанности супругов, родителей и детей.|Супруги заключили брачный договор, по которому квартира остаётся собственностью жены;Пара без общих несовершеннолетних детей развелась в ЗАГСе по взаимному согласию;Суд при определении места жительства ребёнка учёл мнение двенадцатилетней дочери|Брачный договор регулирует только имущественные отношения — личные отношения супругов он определять не может.
+`;
+
+const MATCH_TXT=`
+ch|примерами и видами деятельности|материальная (практическая);духовная
+1|Рабочие возводят жилой дом
+2|Писатель работает над романом
+1|Фермер собирает урожай
+2|Учёный разрабатывает новую теорию
+1|Волонтёры восстанавливают старинную усадьбу
+
+ch|методами и уровнями научного познания|эмпирический;теоретический
+1|наблюдение
+2|выдвижение гипотезы
+1|измерение
+2|идеализация
+1|эксперимент
+
+ch|примерами и типами мировоззрения|обыденное;религиозное;научное
+1|«Ветер к дождю — так всегда было», — вывод из личного опыта
+3|Объяснение грозы электрическими разрядами в атмосфере
+2|Вера в то, что мир сотворён Богом
+3|Вывод, сделанный на основе многолетних экспериментов
+1|Поговорка «Тише едешь — дальше будешь» как жизненное правило
+
+ch|примерами и формами культуры|массовая;элитарная;народная
+1|Популярный сериал, рассчитанный на миллионы зрителей
+2|Экспериментальная симфония для узкого круга ценителей
+3|Частушки, авторы которых неизвестны
+1|Песня, которая звучит на всех радиостанциях
+3|Хороводы и обрядовые песни
+
+ch|агентами и видами социализации|первичная;вторичная
+1|родители
+2|трудовой коллектив
+1|бабушка и дедушка
+2|армия
+2|вуз
+
+ch|примерами и формами общественных изменений|реформа;революция
+1|Отмена крепостного права указом императора
+2|События октября 1917 года — свержение власти и смена строя
+2|Промышленный переворот — переход от ручного труда к машинному
+1|Изменение системы пенсионного обеспечения законом
+1|Изменение правил приёма в вузы постановлением правительства
+
+ec|примерами и факторами производства|труд;земля;капитал
+1|работа программиста
+2|нефтяное месторождение
+3|станки и оборудование цеха
+2|участок под строительство склада
+3|грузовые автомобили компании
+
+ec|примерами и видами издержек|постоянные;переменные
+1|арендная плата за офис
+2|оплата сырья
+1|оклад бухгалтера
+2|сдельная зарплата рабочих
+2|затраты на упаковку продукции
+
+ec|налогами и уровнями налоговой системы|федеральный;региональный;местный
+1|налог на добавленную стоимость
+2|транспортный налог
+3|земельный налог
+1|налог на доходы физических лиц
+3|налог на имущество физических лиц
+
+ec|примерами и видами безработицы|фрикционная;структурная;циклическая
+1|Выпускник вуза ищет первую работу по специальности
+2|Телефонистки потеряли работу из-за автоматизации связи
+3|Во время экономического кризиса завод сократил половину рабочих
+1|Инженер уволился, чтобы найти работу с лучшими условиями
+2|Профессия чертёжника стала невостребованной из-за компьютерных программ
+
+ec|примерами и функциями денег|мера стоимости;средство обращения;средство накопления
+1|На ценнике указано: «Чайник — 2500 рублей»
+2|Покупатель расплатился за продукты на кассе
+3|Семья откладывает деньги на отпуск
+1|Эксперт оценил стоимость квартиры
+3|Студент копит деньги на ноутбук
+
+ec|примерами и рыночными структурами|совершенная конкуренция;олигополия;монополия
+1|Множество фермеров продают одинаковый картофель на оптовом рынке
+2|Несколько крупных производителей автомобилей контролируют рынок страны
+3|Единственная компания поставляет газ в регион
+2|Рынок сотовой связи с тремя-четырьмя операторами
+3|Единственная железная дорога, соединяющая два города
+
+ec|мерами и видами экономической политики|денежно-кредитная;бюджетно-налоговая
+1|повышение ключевой ставки
+2|снижение ставки налога на прибыль
+2|увеличение государственных расходов на строительство дорог
+1|изменение нормативов обязательных резервов банков
+2|введение налогового вычета для семей с детьми
+
+so|примерами и видами социальных статусов|предписанный;достигаемый
+1|мужчина
+2|доктор наук
+1|бурят по национальности
+2|чемпион России по плаванию
+2|депутат городской думы
+
+so|примерами и видами социальной мобильности|вертикальная;горизонтальная
+1|Рядовой сотрудник стал руководителем отдела
+2|Учительница перешла в другую школу на ту же должность
+1|Предприниматель разорился и стал наёмным работником
+2|Инженер перешёл на другой завод с той же должностью и зарплатой
+1|Выпускник техникума стал владельцем крупной компании
+
+so|примерами и видами социальных санкций|формальная позитивная;формальная негативная;неформальная позитивная;неформальная негативная
+1|награждение медалью
+4|осуждающие взгляды соседей
+2|выговор от директора
+3|аплодисменты зрителей
+2|штраф за безбилетный проезд
+
+so|примерами и функциями семьи|репродуктивная;воспитательная;хозяйственно-бытовая
+1|рождение второго ребёнка
+2|родители учат детей уважать старших
+3|супруги вместе делают ремонт в квартире
+3|семья закупает продукты на неделю
+2|отец объясняет сыну правила дорожного движения
+
+po|признаками и формами правления|монархия;республика
+2|выборность главы государства
+1|наследственный характер власти главы государства
+2|ограниченный срок полномочий главы государства
+1|пожизненное правление главы государства
+2|ответственность главы государства в случаях, предусмотренных законом
+
+po|признаками и политическими режимами|демократический;тоталитарный
+1|политический плюрализм
+2|единая обязательная идеология
+2|полный контроль государства над СМИ
+1|реальное разделение властей
+2|массовые репрессии против инакомыслящих
+
+po|признаками и видами избирательных систем|мажоритарная;пропорциональная
+1|голосование за конкретного кандидата в одномандатном округе
+2|мандаты распределяются между партиями по доле голосов
+2|голосование за партийные списки
+1|побеждает кандидат, набравший большинство голосов
+2|для партий установлен процентный барьер
+
+po|полномочиями и органами власти РФ|Президент РФ;Совет Федерации;Государственная Дума
+3|объявление амнистии
+1|осуществление помилования
+2|утверждение изменения границ между субъектами РФ
+3|назначение на должность Председателя Центрального банка
+2|назначение выборов Президента РФ
+
+po|примерами и формами демократии|прямая (непосредственная);представительная
+1|референдум
+2|принятие закона парламентом
+1|сход граждан в небольшом посёлке
+2|утверждение бюджета городской думой
+1|выборы Президента РФ
+
+la|примерами и видами юридической ответственности|уголовная;административная;дисциплинарная;гражданско-правовая
+2|штраф за переход улицы на красный свет
+3|выговор за опоздание на работу
+1|лишение свободы за разбой
+4|возмещение ущерба за затопленную квартиру соседей
+2|административный арест за мелкое хулиганство
+
+la|правами и свободами и их группами|личные;политические;социально-экономические
+1|право на неприкосновенность частной жизни
+2|право избирать и быть избранным
+3|право на социальное обеспечение по возрасту
+1|свобода передвижения
+3|право частной собственности
+
+la|примерами и отраслями права|гражданское;трудовое;административное;семейное
+1|заключение договора купли-продажи автомобиля
+2|оформление ежегодного оплачиваемого отпуска
+3|привлечение к ответственности за нарушение правил дорожного движения
+4|установление отцовства
+1|наследование квартиры по завещанию
+
+la|лицами и объёмом их гражданской дееспособности|полная;частичная (14–18 лет);частичная малолетних (6–14 лет)
+2|подросток 15 лет
+1|17-летний предприниматель, объявленный полностью дееспособным
+3|ученик 9 лет
+1|гражданка 25 лет
+1|17-летняя девушка, вступившая в брак
+
+la|особенностями и видами судопроизводства|гражданское;уголовное
+1|сторонами являются истец и ответчик
+2|участвуют обвиняемый и потерпевший
+2|государственное обвинение поддерживает прокурор
+1|рассматривается спор о разделе имущества супругов
+2|суд выносит приговор
+`;
+
+const EXAM=[
+['','Часть 1 — краткий ответ, 28 баллов','',''],
+['1','Человек и общество: родовые и видовые понятия','Б','1'],
+['2','Человек и общество: понятия и связи (верные суждения)','П','2'],
+['3','Человек и общество: классификация, соответствие','Б','1'],
+['4','Человек и общество: анализ социальной информации','П','2'],
+['5','Экономика: понятия и связи (верные суждения)','П','2'],
+['6','Экономика: классификация, соответствие','Б','2'],
+['7','Экономика: анализ социальной информации','П','2'],
+['8','Социальная сфера: понятия и связи','Б','2'],
+['9','Социальная сфера: данные диаграммы','Б','1'],
+['10','Политика: понятия и связи (верные суждения)','П','2'],
+['11','Политика: анализ социальной информации','П','2'],
+['12','Право: основы конституционного строя, права и свободы','Б','1'],
+['13','Политика: федеративное устройство, органы власти','Б','2'],
+['14','Право: понятия и связи (верные суждения)','П','2'],
+['15','Право: классификация, соответствие','Б','2'],
+['16','Право: анализ социальной информации','П','2'],
+['','Часть 2 — развёрнутый ответ, 30 баллов','',''],
+['17–20','Составное задание к тексту: найти информацию, объяснить, привести примеры, аргументировать','Б, Б, В, В','2+2+3+3'],
+['21','Анализ графика спроса и предложения','Б','3'],
+['22','Задача: применение знаний в предложенной ситуации','Б','4'],
+['23','Задание по Конституции РФ','Б','3'],
+['24','Сложный план по заданной теме','В','4'],
+['25','Обоснование, ответ на вопрос и примеры по той же теме','В','6']
+];
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const rnd=(n,ex)=>{if(n<=1)return 0;let r;do{r=Math.floor(Math.random()*n)}while(r===ex);return r};
+const RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+const LET='абвгдежзик';
+const SEC={ch:'Человек и общество',ec:'Экономика',so:'Социальная сфера',po:'Политика',la:'Право'};
+const BODY={P:'Президент',G:'Правительство',F:'Совет Федерации',D:'Государственная Дума'};
+const BGEN={P:'Президента',G:'Правительства',F:'Совета Федерации',D:'Государственной Думы'};
+
+const PLANS=PLAN_TXT.trim().split(/\n\s*\n/).map(b=>{const ls=b.trim().split('\n');const [s,t]=ls[0].split('|');const p=[],k=[];ls.slice(1).forEach((l,i)=>{const key=l[0]==='*';if(key)l=l.slice(1);const [h,sub]=l.split('|');if(key)k.push(i);p.push([h.trim(),sub.split(';').map(x=>x.trim())])});return {s:s.trim(),t:t.trim(),p,k}});
+const TERMS=TERM_TXT.trim().split('\n').map(l=>{const [s,t,d]=l.split('|');return {s:s.trim(),t:t.trim(),d:d.trim()}});
+const TESTS=TEST_TXT.trim().split(/\n\s*\n/).map(b=>{const ls=b.trim().split('\n');const [s,q]=ls[0].split('|');return {s:s.trim(),q:q.trim(),a:ls.slice(1).map(l=>({t:l.slice(1).trim(),ok:l[0]==='+'}))}});
+const GR=GR_TXT.trim().split('\n').map(l=>{const [m,f,c,e]=l.split('|');return {m,f,c:c[0],d:c[1]==='+'?1:-1,e}});
+const PW=PW_TXT.trim().split('\n').map(l=>{const [b,t,a]=l.split('|');return {b,t,a}});
+const EXP={};EXP_TXT.trim().split('\n').forEach(l=>{const [t,s,e,x]=l.split('|');EXP[t.trim()]={s:s.trim(),e:e.split(';').map(v=>v.trim()),l:x.trim()}});
+const MATCH=MATCH_TXT.trim().split(/\n\s*\n/).map(b=>{const ls=b.trim().split('\n');const [s,q,c]=ls[0].split('|');return {s:s.trim(),q:q.trim(),c:c.split(';').map(v=>v.trim()),it:ls.slice(1).map(l=>{const [n,t]=l.split('|');return {n:+n,t:t.trim()}})}});
+
+let st={plans:{},cards:{},drafts:{},miss:{},days:[],score:{test:[0,0],graph:[0,0],power:[0,0],match:[0,0],mix:[0,0]}};
+const load=d=>{if(d&&typeof d==='object'){['plans','cards','drafts','miss'].forEach(k=>{if(d[k]&&typeof d[k]==='object'&&!Array.isArray(d[k]))st[k]=d[k]});if(Array.isArray(d.days))st.days=d.days.filter(x=>typeof x==='string');if(d.score)Object.keys(st.score).forEach(k=>{if(Array.isArray(d.score[k]))st.score[k]=d.score[k]})}};
+try{const r=localStorage.getItem('obsh-ege-2027');if(r)load(JSON.parse(r))}catch(e){}
+const save=()=>{try{localStorage.setItem('obsh-ege-2027',JSON.stringify(st))}catch(e){}renderStats()};
+
+function renderStats(){
+  const kp=PLANS.filter(p=>st.plans[p.t]==='k').length;
+  const kt=TERMS.filter(t=>st.cards[t.t]===1).length;
+  const sc=Object.values(st.score),done=sc.reduce((a,x)=>a+x[1],0),ok=sc.reduce((a,x)=>a+x[0],0);
+  $('#stats').innerHTML=`<div><b>${kp}<small>/${PLANS.length}</small></b><span>планов знаю</span></div><div><b>${kt}<small>/${TERMS.length}</small></b><span>терминов знаю</span></div><div><b>${done?Math.round(ok/done*100)+'%':'—'}</b><span>${done?'верно из '+done+' заданий':'заданий пока нет'}</span></div>`;
+}
+const chips=(el,val,extra)=>{const opts=[['all','Все'],...Object.entries(SEC),...(extra||[])];el.innerHTML=opts.map(([k,v])=>`<button class="chip${k===val?' on':''}" data-f="${k}" aria-pressed="${k===val}">${v}</button>`).join('')};
+const narrow=()=>window.innerWidth<900;
+const toTop=el=>{if(narrow())el.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})};
+
+/* ---------- Планы ---------- */
+let pf='all',pq='',cur=0,mode='read',rev=[],showM=false;
+const pIds=()=>PLANS.map((_,i)=>i).filter(i=>{const p=PLANS[i];if(pf==='rep')return st.plans[p.t]==='a'&&(!pq||p.t.toLowerCase().includes(pq));if(pf!=='all'&&p.s!==pf)return false;return !pq||p.t.toLowerCase().includes(pq)});
+const subs=a=>`<ol class="sub">${a.map((x,j)=>`<li><b>${LET[j]})</b>${x}</li>`).join('')}</ol>`;
+const ttl=(x,key)=>`<span class="ph">${key?`<mark>${x[0]}</mark>`:x[0]}</span>`;
+function pList(){
+  chips($('#pchips'),pf,[['rep','На повтор']]);
+  const ids=pIds();
+  $('#plist').innerHTML=ids.length?ids.map(i=>{const p=PLANS[i],s=st.plans[p.t]||'';return `<button class="pi${i===cur?' on':''}" data-i="${i}"><i class="dot ${s}"></i><span>${p.t}</span><small>${SEC[p.s]}${s==='k'?' · знаю':s==='a'?' · на повтор':''}</small></button>`}).join(''):`<p class="empty">${pf==='rep'?'Тем на повтор пока нет. Отмечай их кнопкой «На повтор».':'Ничего не нашлось — попробуй другое слово.'}</p>`;
+}
+function modelHTML(p){
+  return `<div class="model"><h3>Образец и самопроверка</h3><p class="legend">Отметь ключевые пункты, которые есть в твоём плане, пусть и другими словами.</p><ol class="plan">${p.p.map((x,i)=>{const key=p.k.includes(i);return `<li>${key?`<label class="chk"><input type="checkbox" data-c="${i}">${ttl(x,1)}</label>`:ttl(x,0)}${subs(x[1])}</li>`}).join('')}</ol><p class="legend" id="ccount" style="margin-top:12px">Совпало ключевых пунктов: 0 из ${p.k.length}</p></div>`;
+}
+function pPlan(){
+  const p=PLANS[cur],s=st.plans[p.t]||'';let b='';
+  if(mode==='read'){
+    b=`<p class="legend"><mark>Жёлтым</mark> выделены пункты, без которых тема не раскрыта по существу.</p><ol class="plan">${p.p.map((x,i)=>`<li>${ttl(x,p.k.includes(i))}${subs(x[1])}</li>`).join('')}</ol>`;
+  }else if(mode==='exp'){
+    const x=EXP[p.t],rel=relTerms(p);
+    b=x?`<div class="exp"><h3>Суть темы</h3><p>${x.s}</p><h3>Примеры — пригодятся для задания 25</h3><ol class="ex">${x.e.map(v=>`<li>${v}</li>`).join('')}</ol><div class="trap"><b>Ловушка.</b> ${x.l}</div>${rel.length?`<h3>Термины темы</h3><dl class="tl">${rel.map(t=>`<div><dt>${t.t}</dt><dd>${t.d}</dd></div>`).join('')}</dl>`:''}</div>`:'<p class="legend">Разбора для этой темы пока нет.</p>';
+  }else if(mode==='recall'){
+    const n=rev.filter(Boolean).length;
+    b=`<p class="legend">Сначала вспомни сам, потом открывай. Первое нажатие — пункт, второе — подпункты. Открыто ${n} из ${p.p.length}.</p><ol class="plan">${p.p.map((x,i)=>{const r=rev[i]||0,key=p.k.includes(i);return `<li class="rc"><button data-r="${i}" aria-expanded="${r===2}">${r?ttl(x,key):`<span class="cover">${key?'Ключевой пункт':'Дополнительный пункт'} — нажми, чтобы открыть</span>`}</button>${r===2?subs(x[1]):''}</li>`}).join('')}</ol>`;
+  }else{
+    b=`<p class="legend">Пиши как в бланке: пункты — «1.», «2.», подпункты — «а)», «б)». Черновик сохраняется сам.</p><label class="sr" for="draft">Твой план</label><textarea id="draft" rows="11" placeholder="1. …&#10;а) …&#10;б) …&#10;в) …&#10;2. …">${esc(st.drafts[p.t]||'')}</textarea><div class="row"><button class="btn pri" id="chk">Проверить структуру</button><button class="btn" id="showm">${showM?'Скрыть образец':'Сравнить с образцом'}</button></div><div id="wres"></div><div id="wmodel">${showM?modelHTML(p):''}</div>`;
+  }
+  $('#pmain').innerHTML=`<article class="card"><div class="pc-top"><span class="sec">${SEC[p.s]}</span><span class="cnt">Тема ${cur+1} из ${PLANS.length}</span></div><h2>«${p.t}»</h2><div class="seg" role="group" aria-label="Режим">${[['read','Читать'],['exp','Разбор'],['recall','Вспомнить'],['write','Свой план']].map(([k,v])=>`<button data-m="${k}" class="${mode===k?'on':''}" aria-pressed="${mode===k}">${v}</button>`).join('')}</div>${b}<div class="pact"><button class="btn ok${s==='k'?' on':''}" data-s="k" aria-pressed="${s==='k'}">Знаю</button><button class="btn rep${s==='a'?' on':''}" data-s="a" aria-pressed="${s==='a'}">На повтор</button><span class="sp"></span><button class="btn ic" data-nav="-1" aria-label="Предыдущая тема">‹</button><button class="btn" data-nav="0">Случайная тема</button><button class="btn ic" data-nav="1" aria-label="Следующая тема">›</button></div></article>`;
+}
+const relCache={};
+function relTerms(p){
+  if(relCache[p.t])return relCache[p.t];
+  const txt=' '+(p.t+' '+p.p.map(x=>x[0]+' '+x[1].join(' ')).join(' ')+' '+(EXP[p.t]?EXP[p.t].s:'')).toLowerCase().replace(/[^а-яёa-z0-9]+/g,' ');
+  const stem=w=>w.length>=6?w.slice(0,w.length-2):w.length===5?w.slice(0,4):w;
+  const r=TERMS.filter(t=>{const ws=t.t.toLowerCase().split(/[^а-яёa-z0-9]+/).filter(Boolean);if(ws.length>2)return false;const re=new RegExp(' '+ws.map(w=>stem(w)+'[а-яёa-z0-9]*').join(' '));return re.test(txt)&&(t.s===p.s||ws.length>1)});
+  return relCache[p.t]=r.slice(0,8);
+}
+function analyze(txt){
+  const pts=[];let c=null;
+  txt.split('\n').forEach(l=>{const t=l.trim();if(!t)return;
+    if(/^\d+\s*[.)]/.test(t)){c={h:t.replace(/^\d+\s*[.)]\s*/,''),n:0};pts.push(c)}
+    else if(/^([а-яёa-z]\s*[).](\s|$)|[-–—•*]\s?)/i.test(t)){if(c)c.n++}
+  });
+  return pts;
+}
+function wCheck(){
+  const t=$('#draft').value,pts=analyze(t);let h='';
+  if(!t.trim())h='<p>Сначала напиши план: хотя бы три пункта с подпунктами.</p>';
+  else if(!pts.length)h='<p>Не вижу пунктов. Начинай каждый пункт с цифры и точки — «1. …», а подпункты с буквы и скобки — «а) …».</p>';
+  else{
+    const full=pts.filter(x=>x.n>=3).length;
+    h=`<ul class="rl"><li class="${pts.length>=3?'g':'b'}">Пунктов: ${pts.length}${pts.length>=3?'':' — нужно не меньше трёх, раскрывающих тему по существу'}</li>${pts.map((x,i)=>`<li class="${x.n>=3?'g':'b'}">Пункт ${i+1}${x.h?` «${esc(x.h.length>60?x.h.slice(0,60)+'…':x.h)}»`:''}: подпунктов ${x.n}${x.n>=3?'':' — нужно минимум три'}</li>`).join('')}</ul><p>${full>=3?'Структура подходит. Теперь проверь содержание: нажми «Сравнить с образцом».':'Структуру нужно доработать: нужно минимум три пункта по существу, и в каждом — не меньше трёх подпунктов.'}</p>`;
+  }
+  $('#wres').innerHTML=`<div class="res">${h}</div>`;
+}
+function pGo(i){cur=i;rev=[];showM=false;pPlan();pList()}
+$('#pchips').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;pf=b.dataset.f;pList()});
+$('#pq').addEventListener('input',e=>{pq=e.target.value.trim().toLowerCase();pList()});
+$('#plist').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;pGo(+b.dataset.i);toTop($('#pmain'))});
+$('#pmain').addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;const p=PLANS[cur];
+  if(t.dataset.m){mode=t.dataset.m;rev=[];showM=false;pPlan();return}
+  if(t.dataset.r!==undefined){const i=+t.dataset.r;rev[i]=Math.min(2,(rev[i]||0)+1);pPlan();const nb=$(`#pmain [data-r="${i}"]`);if(nb)nb.focus();return}
+  if(t.dataset.s){st.plans[p.t]=st.plans[p.t]===t.dataset.s?undefined:t.dataset.s;if(!st.plans[p.t])delete st.plans[p.t];save();pPlan();pList();return}
+  if(t.dataset.nav!==undefined){const ids=pIds().length?pIds():PLANS.map((_,i)=>i);const d=+t.dataset.nav;let j=ids.indexOf(cur);
+    if(d===0){const c=ids.filter(x=>x!==cur);j=c.length?ids.indexOf(c[Math.floor(Math.random()*c.length)]):0}
+    else j=j<0?0:(j+d+ids.length)%ids.length;
+    pGo(ids[j]);return}
+  if(t.id==='chk'){wCheck();return}
+  if(t.id==='showm'){showM=!showM;$('#wmodel').innerHTML=showM?modelHTML(p):'';t.textContent=showM?'Скрыть образец':'Сравнить с образцом';return}
+});
+$('#pmain').addEventListener('input',e=>{if(e.target.id==='draft'){const p=PLANS[cur];const v=e.target.value;if(v.trim())st.drafts[p.t]=v;else delete st.drafts[p.t];try{localStorage.setItem('obsh-ege-2027',JSON.stringify(st))}catch(err){}}});
+$('#pmain').addEventListener('change',e=>{if(e.target.dataset.c!==undefined){const n=document.querySelectorAll('#pmain [data-c]:checked').length;$('#ccount').textContent=`Совпало ключевых пунктов: ${n} из ${PLANS[cur].k.length}`}});
+
+/* ---------- Термины ---------- */
+let tf='all',tOnly=false,deck=[],ti=0,flip=false;
+const known=()=>TERMS.filter(t=>st.cards[t.t]===1).length;
+function tDeck(){deck=shuffle(TERMS.map((_,i)=>i).filter(i=>(tf==='all'||TERMS[i].s===tf)&&(!tOnly||st.cards[TERMS[i].t]!==1)));deck.sort((a,b)=>(st.cards[TERMS[a].t]===1)-(st.cards[TERMS[b].t]===1));ti=0;flip=false;tCard();tSide()}
+function tCard(){
+  const el=$('#tcard');
+  if(!deck.length){el.innerHTML=`<div class="card"><h2>Здесь всё выучено</h2><p>Выбери другой раздел или выключи «Только невыученные».</p></div>`;return}
+  if(ti>=deck.length){el.innerHTML=`<div class="card"><h2>Круг пройден</h2><p>Знаю ${known()} из ${TERMS.length} терминов. Карточки, отмеченные «Не помню», в новом круге будут первыми.</p><div class="row"><button class="btn pri" id="tagain">Ещё круг</button></div></div>`;return}
+  const t=TERMS[deck[ti]];
+  el.innerHTML=`<button class="flash${flip?' back':''}" id="flash"><span class="sec">${SEC[t.s]}</span><span class="term">${t.t}</span>${flip?`<span class="def">${t.d}</span>`:`<span class="hint">Вспомни определение и нажми на карточку</span>`}</button><div class="row two"><button class="btn rep" data-k="0">Не помню</button><button class="btn ok" data-k="1">Знаю</button></div><p class="meta">Карточка ${ti+1} из ${deck.length}${st.cards[t.t]===1?' · уже отмечена как выученная':''}</p>`;
+}
+function tSide(){chips($('#tchips'),tf);const k=known();$('#tprog').innerHTML=`<div class="bar"><i style="width:${(k/TERMS.length*100).toFixed(1)}%"></i></div><p class="meta" style="margin:8px 0 0">Выучено ${k} из ${TERMS.length}</p>`}
+function gl(){const q=$('#gls').value.trim().toLowerCase();const r=TERMS.filter(t=>!q||t.t.toLowerCase().includes(q)||t.d.toLowerCase().includes(q));$('#gl').innerHTML=r.length?r.map(t=>`<div><dt>${t.t}</dt><dd>${t.d}</dd></div>`).join(''):'<p class="empty">Ничего не найдено.</p>'}
+$('#tchips').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;tf=b.dataset.f;tDeck()});
+$('#tonly').addEventListener('change',e=>{tOnly=e.target.checked;tDeck()});
+$('#gls').addEventListener('input',gl);
+$('#tcard').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.id==='flash'){flip=!flip;tCard();const f=$('#flash');if(f)f.focus();return}
+  if(b.id==='tagain'){tDeck();return}
+  if(b.dataset.k!==undefined){const id=deck[ti],t=TERMS[id];st.cards[t.t]=+b.dataset.k;if(b.dataset.k==='0'&&deck.indexOf(id,ti+1)<0)deck.push(id);save();ti++;flip=false;tCard();tSide()}
+});
+
+/* ---------- Верные суждения ---------- */
+let qf='all',qi=-1,ord=[],sel=new Set(),qDone=false,qSes=[0,0];
+const balls=n=>n===1?'балл':n===0?'баллов':'балла';
+function qNext(){const pool=TESTS.map((_,i)=>i).filter(i=>qf==='all'||TESTS[i].s===qf);let n=pool[Math.floor(Math.random()*pool.length)];if(pool.length>1)while(n===qi)n=pool[Math.floor(Math.random()*pool.length)];qi=n;ord=shuffle(TESTS[qi].a.map((_,j)=>j));sel=new Set();qDone=false;qRender()}
+function qRender(){
+  const q=TESTS[qi];const right=ord.map((j,n)=>q.a[j].ok?n+1:0).filter(Boolean);const mine=[...sel].map(n=>n+1).sort((a,b)=>a-b);
+  let err=0;if(qDone)ord.forEach((j,n)=>{if(q.a[j].ok!==sel.has(n))err++});const pts=err===0?2:err===1?1:0;
+  $('#qcard').innerHTML=`<article class="card"><div class="pc-top"><span class="sec">${SEC[q.s]}</span><span class="cnt">Формат первой части · 2 балла</span></div><h2 class="q">Выберите верные суждения ${q.q} и запишите цифры, под которыми они указаны.</h2><ol class="st">${ord.map((j,n)=>{const a=q.a[j],on=sel.has(n);let c='',note='';if(qDone){if(a.ok&&on){c=' good';note='верное суждение'}else if(a.ok){c=' miss';note='верное суждение — ты его пропустил'}else if(on){c=' bad';note='это суждение неверное'}}return `<li><button class="sti${on?' on':''}${c}" data-n="${n}" aria-pressed="${on}"${qDone?' disabled':''}><b>${n+1}</b><span>${a.t}${note?`<em>${note}</em>`:''}</span></button></li>`}).join('')}</ol><div class="ans"><span>Ответ:</span><div class="cells">${[0,1,2,3,4].map(c=>`<i>${mine[c]||''}</i>`).join('')}</div>${qDone?`<span class="score s${pts}">${pts} ${balls(pts)}${pts===2?' — всё верно':pts===1?' — одна ошибка':''}</span>`:''}</div>${qDone?`<p class="legend" style="margin:12px 0 0">Правильный ответ: <b>${right.join('')}</b></p>`:''}<div class="row"><button class="btn pri" id="qchk"${qDone?' hidden':''}>Проверить</button><button class="btn" id="qnext">${qDone?'Следующее задание':'Пропустить'}</button></div></article>`;
+  const s=st.score.test;$('#qstat').textContent=`За эту сессию: решено ${qSes[1]}, на 2 балла — ${qSes[0]}. Всего: ${s[1]}, без ошибок — ${s[0]}. В банке ${TESTS.length} заданий.`;
+}
+$('#qchips').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;qf=b.dataset.f;chips($('#qchips'),qf);qNext()});
+$('#qcard').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.n!==undefined&&!qDone){const n=+b.dataset.n;sel.has(n)?sel.delete(n):sel.add(n);qRender();const nb=$(`#qcard [data-n="${n}"]`);if(nb)nb.focus();return}
+  if(b.id==='qchk'){qDone=true;const q=TESTS[qi];let err=0;ord.forEach((j,n)=>{if(q.a[j].ok!==sel.has(n))err++});st.score.test[1]++;qSes[1]++;if(!err){st.score.test[0]++;qSes[0]++}save();qRender();return}
+  if(b.id==='qnext'){qNext();toTop($('#qcard'))}
+});
+
+/* ---------- Спрос и предложение ---------- */
+let gi=-1,gA={},gDone=false,gAnim=false;
+const gs=$('#gsvg');
+const gPrice=g=>g.c==='D'?g.d:-g.d;
+function gNext(){gi=rnd(GR.length,gi);gA={};gDone=false;gRender();drawG()}
+function gRender(){
+  const g=GR[gi],P=gPrice(g);
+  $('#gsit').innerHTML=`<p class="mk">${g.m}</p><p class="ft">${g.f}</p><p class="meta" style="margin:10px 0 0">Ситуация ${GR.indexOf(g)+1} из ${GR.length}. Как этот фактор изменит рынок?</p>`;
+  const Qs=[['c','1. Какая кривая сдвинется?',[['D','Спрос (D)'],['S','Предложение (S)']],g.c],['d','2. Как она изменится?',[['1','Вырастет — сдвиг вправо'],['-1','Сократится — сдвиг влево']],String(g.d)],['p','3. Что станет с равновесной ценой?',[['1','Вырастет'],['-1','Снизится']],String(P)]];
+  const all=Qs.every(q=>gA[q[0]]!==undefined),okAll=Qs.every(q=>gA[q[0]]===q[3]);
+  const name=g.c==='D'?'Спрос':'Предложение';
+  $('#gques').innerHTML=Qs.map(([k,lab,opts,right])=>`<div class="qg"><p>${lab}</p><div class="opts">${opts.map(([v,t])=>{let c='';if(gDone){if(v===right)c=' good';else if(gA[k]===v)c=' bad'}else if(gA[k]===v)c=' on';return `<button class="btn${c}" data-g="${k}" data-v="${v}" aria-pressed="${gA[k]===v}"${gDone?' disabled':''}>${t}</button>`}).join('')}</div></div>`).join('')+(gDone?`<div class="res"><p><b>${okAll?'Всё верно.':'Есть ошибка — смотри правильный ответ.'}</b></p><p>${name} ${g.d>0?'вырастет':'сократится'} (кривая ${g.c} сдвинется ${g.d>0?'вправо':'влево'}): ${g.e}. Равновесная цена ${P>0?'вырастет':'снизится'}, равновесное количество ${g.d>0?'вырастет':'сократится'}.</p></div>`:'')+`<div class="row"><button class="btn pri" id="gchk"${gDone?' hidden':''}${all?'':' disabled'}>Проверить</button><button class="btn" id="gnext">${gDone?'Следующая ситуация':'Другая ситуация'}</button></div>`;
+}
+function drawG(){
+  if(!gs||gi<0)return;const W=gs.clientWidth,H=gs.clientHeight;if(!W||!H)return;
+  const g=GR[gi],m={l:44,r:34,t:24,b:42},pw=W-m.l-m.r,ph=H-m.t-m.b,r=v=>Math.round(v*10)/10;
+  const X=q=>r(m.l+q/11.5*pw),Y=p=>r(H-m.b-p/10.5*ph);
+  const ln=(a,b,c,d,cl)=>`<line class="${cl}" x1="${X(a)}" y1="${Y(b)}" x2="${X(c)}" y2="${Y(d)}"/>`;
+  const tx=(x,y,t,cl,an)=>`<text x="${x}" y="${y}"${cl?` class="${cl}"`:''}${an?` text-anchor="${an}"`:''}>${t}</text>`;
+  const guide=(q,p)=>`<path class="gd" d="M${X(0)} ${Y(p)} H${X(q)} V${Y(0)}"/>`;
+  let s='<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="axh" d="M0 0L10 5L0 10z"/></marker></defs>';
+  for(let i=1;i<=11;i++)s+=ln(i,0,i,10.5,'gr');
+  for(let i=1;i<=10;i++)s+=ln(0,i,11.5,i,'gr');
+  s+=`<path class="ax" d="M${X(0)} ${Y(10.5)} V${Y(0)} H${X(11.5)}"/><path class="axh" d="M${X(0)-5} ${Y(10.5)+8} L${X(0)} ${Y(10.5)} L${X(0)+5} ${Y(10.5)+8}z"/><path class="axh" d="M${X(11.5)-8} ${Y(0)-5} L${X(11.5)} ${Y(0)} L${X(11.5)-8} ${Y(0)+5}z"/>`;
+  s+=tx(X(0)+10,Y(10.5)+12,'P — цена','m')+tx(X(11.5),Y(0)+34,'Q — количество','m','end');
+  s+=ln(1,9,9,1,'cD')+ln(1,1,9,9,'cS')+tx(X(9)+7,Y(1)+5,'D','lD')+tx(X(9)+7,Y(9)+5,'S','lS');
+  s+=guide(5,5)+tx(X(0)-8,Y(5)+5,'P₀','','end')+tx(X(5),Y(0)+20,'Q₀','','middle');
+  if(gDone){
+    const sh=2*g.d,isD=g.c==='D',q1=(10+sh)/2,p1=isD?q1:10-q1;
+    const nl=(isD?ln(1+sh,9,9+sh,1,'cD sh'):ln(1+sh,1,9+sh,9,'cS sh'))+(isD?tx(X(9+sh)+7,Y(1)+5,'D₁','lD'):tx(X(9+sh)+7,Y(9)+5,'S₁','lS'));
+    const dx=r(X(sh)-X(0));
+    s+=gAnim&&!RM?`<g>${nl}<animateTransform attributeName="transform" type="translate" from="${-dx} 0" to="0 0" dur="0.8s" fill="freeze"/></g>`:nl;
+    const ay=isD?7.5:7.5,aq=isD?2.5:7.5;
+    s+=`<line class="arw" x1="${X(aq+(sh>0?.35:-.35))}" y1="${Y(ay)}" x2="${X(aq+sh-(sh>0?.35:-.35))}" y2="${Y(ay)}" marker-end="url(#ah)"/>`;
+    s+=guide(q1,p1)+tx(X(0)-8,Y(p1)+5,'P₁','','end')+tx(X(q1),Y(0)+20,'Q₁','','middle')+`<circle class="pt" cx="${X(q1)}" cy="${Y(p1)}" r="5.5"/>`+tx(X(q1)+10,Y(p1)+5,'E₁');
+    gAnim=false;
+  }
+  s+=`<circle class="pt" cx="${X(5)}" cy="${Y(5)}" r="5.5"/>`+tx(X(5)+10,Y(5)+5,'E₀');
+  gs.innerHTML=s;
+}
+const gro=new ResizeObserver(drawG);gro.observe(gs);
+$('#gques').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.g&&!gDone){gA[b.dataset.g]=b.dataset.v;gRender();const nb=$(`#gques [data-g="${b.dataset.g}"][data-v="${b.dataset.v}"]`);if(nb)nb.focus();return}
+  if(b.id==='gchk'){const g=GR[gi];gDone=true;gAnim=true;const ok=gA.c===g.c&&gA.d===String(g.d)&&gA.p===String(gPrice(g));st.score.graph[1]++;if(ok)st.score.graph[0]++;save();gRender();drawG();if(narrow())$('.gfig').scrollIntoView({behavior:RM?'auto':'smooth',block:'center'});return}
+  if(b.id==='gnext'){gNext();toTop($('#gsit'))}
+});
+
+/* ---------- Органы власти ---------- */
+let wi=-1,wAns=null;
+function wNext(){wi=rnd(PW.length,wi);wAns=null;wRender()}
+function wRender(){
+  const w=PW[wi],s=st.score.power;
+  $('#wcard').innerHTML=`<article class="card"><div class="pc-top"><span class="sec">Конституция РФ</span><span class="cnt">Решено ${s[1]}, верно ${s[0]}</span></div><p class="legend">Чьё это полномочие по Конституции?</p><h2 class="pw">${w.t}</h2><div class="bodies">${Object.keys(BODY).map(k=>{let c='';if(wAns){if(k===w.b)c=' good';else if(k===wAns)c=' bad'}return `<button class="btn${c}" data-b="${k}"${wAns?' disabled':''}>${BODY[k]}</button>`}).join('')}</div>${wAns?`<div class="res"><p><b>${wAns===w.b?'Верно.':'Неверно.'}</b> Это полномочие ${BGEN[w.b]} — ${w.a} Конституции РФ.</p></div><div class="row"><button class="btn pri" id="wnext">Дальше</button></div>`:''}</article>`;
+}
+$('#wcard').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.b&&!wAns){wAns=b.dataset.b;st.score.power[1]++;if(wAns===PW[wi].b)st.score.power[0]++;save();wRender();const n=$('#wnext');if(n)n.focus();return}
+  if(b.id==='wnext'){wNext();const f=$('#wcard [data-b]');if(f)f.focus()}
+});
+$('#cheat').innerHTML=Object.keys(BODY).map(k=>`<h4>${BODY[k]}</h4><ul>${PW.filter(w=>w.b===k).map(w=>`<li>${w.t} (${w.a})</li>`).join('')}</ul>`).join('');
+
+/* ---------- Соответствие ---------- */
+let xf='all',xi=-1,xo=[],xa={},xDone=false;
+const AL='АБВГД';
+function xNext(){const pool=MATCH.map((_,i)=>i).filter(i=>xf==='all'||MATCH[i].s===xf);let n=pool[Math.floor(Math.random()*pool.length)];if(pool.length>1)while(n===xi)n=pool[Math.floor(Math.random()*pool.length)];xi=n;xo=shuffle(MATCH[xi].it.map((_,j)=>j));xa={};xDone=false;xRender()}
+function xRender(){
+  const m=MATCH[xi];let err=0;if(xDone)xo.forEach((j,n)=>{if(xa[n]!==m.it[j].n)err++});const pts=err===0?2:err===1?1:0;const all=xo.every((_,n)=>xa[n]);
+  $('#xcard').innerHTML=`<article class="card"><div class="pc-top"><span class="sec">${SEC[m.s]}</span><span class="cnt">Формат «соответствие» из первой части</span></div><h2 class="q">Установите соответствие между ${m.q}: к каждой позиции первого столбца подберите позицию из второго.</h2><div class="mcats">${m.c.map((c,i)=>`<span><b>${i+1}</b>${c}</span>`).join('')}</div><ol class="mrows">${xo.map((j,n)=>{const it=m.it[j],a=xa[n];const cls=xDone?(a===it.n?' good':' bad'):'';return `<li class="mrow${cls}"><span class="ml">${AL[n]})</span><span class="mt">${it.t}${xDone&&a!==it.n?`<em>правильно: ${it.n} — ${m.c[it.n-1]}</em>`:''}</span><span class="mb">${m.c.map((c,i)=>`<button class="mc${a===i+1?' on':''}" data-r="${n}" data-c="${i+1}" aria-pressed="${a===i+1}" aria-label="${AL[n]}: ${i+1} — ${c}"${xDone?' disabled':''}>${i+1}</button>`).join('')}</span></li>`}).join('')}</ol><div class="ans"><span>Ответ:</span><table class="ansgrid"><tr>${xo.map((_,n)=>`<th>${AL[n]}</th>`).join('')}</tr><tr>${xo.map((_,n)=>`<td>${xa[n]||''}</td>`).join('')}</tr></table>${xDone?`<span class="score s${pts}">${pts} ${balls(pts)}${pts===2?' — всё верно':pts===1?' — одна ошибка':''}</span>`:''}</div>${xDone?`<p class="legend" style="margin:12px 0 0">Правильный ответ: <b>${xo.map(j=>m.it[j].n).join('')}</b></p>`:''}<div class="row"><button class="btn pri" id="xchk"${xDone?' hidden':''}${all?'':' disabled'}>Проверить</button><button class="btn" id="xnext">${xDone?'Следующее задание':'Пропустить'}</button></div></article>`;
+  const s=st.score.match;$('#xstat').textContent=`Решено ${s[1]}, без ошибок ${s[0]}. В банке ${MATCH.length} заданий.`;
+}
+$('#xchips').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;xf=b.dataset.f;chips($('#xchips'),xf);xNext()});
+$('#xcard').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.r!==undefined&&!xDone){xa[+b.dataset.r]=+b.dataset.c;xRender();const nb=$(`#xcard [data-r="${b.dataset.r}"][data-c="${b.dataset.c}"]`);if(nb)nb.focus();return}
+  if(b.id==='xchk'){xDone=true;const m=MATCH[xi];let err=0;xo.forEach((j,n)=>{if(xa[n]!==m.it[j].n)err++});st.score.match[1]++;if(!err)st.score.match[0]++;save();xRender();return}
+  if(b.id==='xnext'){xNext();toTop($('#xcard'))}
+});
+
+/* ---------- Повторение ---------- */
+let mq=[],mi=0,mAns=null,mRes=[];
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const dkey=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>dkey(new Date());
+const dayWord=n=>{const a=n%10,b=n%100;return a===1&&b!==11?'день':a>=2&&a<=4&&(b<12||b>14)?'дня':'дней'};
+function streak(){const set=new Set(st.days);const d=new Date();if(!set.has(dkey(d)))d.setDate(d.getDate()-1);let n=0;while(set.has(dkey(d))){n++;d.setDate(d.getDate()-1)}return n}
+function qTerm(i){const t=TERMS[i];if(!t)return null;const others=shuffle(TERMS.map((_,j)=>j).filter(j=>j!==i&&TERMS[j].s===t.s)).slice(0,3);const o=shuffle([i,...others]);return {k:'t:'+i,lab:'Термин · '+SEC[t.s],q:`Какому понятию соответствует определение: «${t.d}»?`,o:o.map(j=>TERMS[j].t),r:o.indexOf(i),x:`${t.t} — ${t.d}.`}}
+function qStmt(i,j){const q=TESTS[i];if(!q||!q.a[j])return null;const a=q.a[j];return {k:'s:'+i+'.'+j,lab:'Суждение · '+SEC[q.s],q:`Верно ли суждение: «${a.t}»`,o:['Верно','Неверно'],r:a.ok?0:1,x:a.ok?'Это суждение верное.':'Это суждение неверное.'}}
+function qPow(i){const w=PW[i];if(!w)return null;const ks=Object.keys(BODY);return {k:'w:'+i,lab:'Органы власти',q:`Чьё это полномочие: «${w.t}»?`,o:ks.map(k=>BODY[k]),r:ks.indexOf(w.b),x:`Это полномочие ${BGEN[w.b]} (${w.a} Конституции РФ).`}}
+function qGr(i){const g=GR[i];if(!g)return null;return {k:'g:'+i,lab:'Спрос и предложение',q:`${g.m}. ${g.f}. Что произойдёт на рынке?`,o:['Спрос вырастет (D вправо)','Спрос сократится (D влево)','Предложение вырастет (S вправо)','Предложение сократится (S влево)'],r:(g.c==='D'?0:2)+(g.d>0?0:1),x:`${g.c==='D'?'Спрос':'Предложение'} ${g.d>0?'вырастет':'сократится'}: ${g.e}.`}}
+function qPlan(pi,k){const p=PLANS[pi];if(!p||!p.p[k])return null;const pt=p.p[k],right=pick(pt[1]);let pool=p.p.filter((_,i)=>i!==k).flatMap(x=>x[1]).filter(v=>!pt[1].includes(v));if(pool.length<3)pool=pool.concat(PLANS.filter(q=>q.s===p.s&&q!==p).flatMap(q=>q.p.flatMap(x=>x[1])));const o=shuffle([right,...shuffle([...new Set(pool)]).slice(0,3)]);return {k:'p:'+pi+'.'+k,lab:'План · '+SEC[p.s],q:`Тема «${p.t}». Какой подпункт раскрывает пункт «${pt[0]}»?`,o,r:o.indexOf(right),x:`Подпункты пункта «${pt[0]}»: ${pt[1].join('; ')}.`}}
+function byKey(k){const t=k[0],v=k.slice(2);if(t==='t')return qTerm(+v);if(t==='w')return qPow(+v);if(t==='g')return qGr(+v);const [a,b]=v.split('.').map(Number);if(t==='s')return qStmt(a,b);if(t==='p')return qPlan(a,b);return null}
+function rndQ(ty){
+  if(ty==='t'){const un=TERMS.map((_,i)=>i).filter(i=>st.cards[TERMS[i].t]!==1);return qTerm(pick(un.length?un:TERMS.map((_,i)=>i)))}
+  if(ty==='s'){const i=Math.floor(Math.random()*TESTS.length);return qStmt(i,Math.floor(Math.random()*TESTS[i].a.length))}
+  if(ty==='p'){const rep=PLANS.map((_,i)=>i).filter(i=>st.plans[PLANS[i].t]!=='k');const pi=pick(rep.length&&Math.random()<.7?rep:PLANS.map((_,i)=>i));return qPlan(pi,pick(PLANS[pi].k))}
+  if(ty==='w')return qPow(Math.floor(Math.random()*PW.length));
+  return qGr(Math.floor(Math.random()*GR.length));
+}
+function mBuild(onlyMiss){
+  const miss=shuffle(Object.keys(st.miss));const seen=new Set();let q=[];
+  const add=x=>{if(x&&!seen.has(x.k)){seen.add(x.k);q.push(x)}};
+  if(onlyMiss)miss.slice(0,10).forEach(k=>add(byKey(k)));
+  else{miss.slice(0,3).forEach(k=>add(byKey(k)));for(const ty of ['t','t','t','s','s','p','p','w','w','g']){if(q.length>=10)break;add(rndQ(ty))}let guard=0;while(q.length<10&&guard++<50)add(rndQ(pick(['t','s','p','w','g'])))}
+  mq=shuffle(q);mi=0;mAns=null;mRes=[];mRender();
+}
+function mSide(){
+  const s=streak(),done=st.days.includes(today()),nm=Object.keys(st.miss).length;
+  $('#mside').innerHTML=`<div class="streak"><b>${s}</b><span>${dayWord(s)} подряд</span></div><p class="meta" style="margin:8px 0 0">${done?'Сегодняшняя тренировка пройдена ✓':'Сегодня тренировки ещё не было'}</p><p class="meta" style="margin:4px 0 0">Ошибок на повтор: ${nm}</p>${nm?`<div class="row"><button class="btn" data-mx="miss">Повторить только ошибки</button></div>`:''}`;
+}
+function mRender(){
+  const el=$('#mcard');
+  if(!mq.length){el.innerHTML=`<div class="card"><h2>Ошибок на повтор нет</h2><p>Все ошибки исправлены. Начни обычную тренировку.</p><div class="row"><button class="btn pri" data-mx="new">Начать тренировку</button></div></div>`;mSide();return}
+  if(mi>=mq.length){
+    const ok=mRes.filter(Boolean).length,wrong=mq.filter((_,i)=>!mRes[i]),nm=Object.keys(st.miss).length,s=streak();
+    el.innerHTML=`<div class="card"><div class="pc-top"><span class="sec">Итог тренировки</span><span class="cnt">Серия: ${s} ${dayWord(s)}</span></div><h2>${ok} из ${mq.length}</h2><p>${ok===mq.length?'Без ошибок — отличная тренировка.':'Ошибки сохранены и вернутся в следующих тренировках.'}</p>${wrong.length?`<h3>Разбор ошибок</h3><ul class="werr">${wrong.map(q=>`<li><span>${q.q}</span><b>${q.o[q.r]}</b></li>`).join('')}</ul>`:''}<div class="row"><button class="btn pri" data-mx="new">Ещё 10 вопросов</button>${nm?`<button class="btn" data-mx="miss">Только ошибки (${nm})</button>`:''}</div></div>`;
+    mSide();return;
+  }
+  const q=mq[mi];
+  el.innerHTML=`<article class="card"><div class="pc-top"><span class="sec">${q.lab}</span><span class="cnt">Вопрос ${mi+1} из ${mq.length}</span></div><div class="bar" style="margin-bottom:18px"><i style="width:${(mi/mq.length*100).toFixed(0)}%"></i></div><h2 class="q">${q.q}</h2><div class="mopts">${q.o.map((o,i)=>{let c='';if(mAns!==null){if(i===q.r)c=' good';else if(i===mAns)c=' bad'}return `<button class="btn${c}" data-o="${i}"${mAns!==null?' disabled':''}>${o}</button>`}).join('')}</div>${mAns!==null?`<div class="res"><p><b>${mAns===q.r?'Верно.':'Неверно.'}</b> ${q.x}</p></div><div class="row"><button class="btn pri" data-mx="next">${mi+1<mq.length?'Дальше':'К итогам'}</button></div>`:''}</article>`;
+  mSide();
+}
+const mClick=e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.o!==undefined&&mAns===null&&mq[mi]){const q=mq[mi];mAns=+b.dataset.o;const ok=mAns===q.r;mRes[mi]=ok;st.score.mix[1]++;if(ok){st.score.mix[0]++;delete st.miss[q.k]}else st.miss[q.k]=1;
+    if(mi===mq.length-1){const t=today();if(!st.days.includes(t)){st.days.push(t);if(st.days.length>400)st.days=st.days.slice(-400)}}
+    save();mRender();const n=$('#mcard [data-mx="next"]');if(n)n.focus();return}
+  const x=b.dataset.mx;
+  if(x==='next'){mi++;mAns=null;mRender();toTop($('#mcard'));return}
+  if(x==='new'){mBuild(false);toTop($('#mcard'));return}
+  if(x==='miss'){mBuild(true);toTop($('#mcard'))}
+};
+$('#mcard').addEventListener('click',mClick);
+$('#mside').addEventListener('click',mClick);
+
+/* ---------- Об экзамене ---------- */
+$('#etbl').innerHTML=EXAM.map(r=>r[0]?`<tr><td class="n">${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td class="r">${r[3]}</td></tr>`:`<tr class="pt2"><td colspan="4">${r[1]}</td></tr>`).join('');
+
+/* ---------- Навигация ---------- */
+const VIEWS=['plans','mix','terms','test','match','graph','power','exam'],inited={};
+const INIT={plans:()=>{pList();pPlan()},mix:()=>{mBuild(false)},terms:()=>{tDeck();gl()},test:()=>{chips($('#qchips'),qf);qNext()},match:()=>{chips($('#xchips'),xf);xNext()},graph:()=>{gNext()},power:()=>{wNext()},exam:()=>{}};
+function go(){
+  const h=location.hash.slice(1),v=VIEWS.includes(h)?h:'plans';
+  VIEWS.forEach(x=>{$('#v-'+x).hidden=x!==v});
+  document.querySelectorAll('.tabrow a').forEach(a=>{const on=a.dataset.v===v;a.classList.toggle('on',on);if(on){a.setAttribute('aria-current','page');a.scrollIntoView({block:'nearest',inline:'nearest'})}else a.removeAttribute('aria-current')});
+  if(!inited[v]){inited[v]=1;INIT[v]()}
+  if(v==='graph')drawG();
+  const top=$('.top').offsetHeight;if(window.scrollY>top)window.scrollTo(0,top);
+}
+window.addEventListener('hashchange',go);
+const hot=window.claude&&window.claude.hot;
+if(hot&&hot.snapshot)hot.snapshot(()=>st);
+const boot=d=>{load(d);renderStats();go()};
+if(hot&&hot.ready)hot.ready(boot);else boot(hot&&hot.data||{});
+}
+</script>
+</body>
+</html>
