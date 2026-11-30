@@ -159,7 +159,9 @@ img{display:block;max-width:100%;height:auto}
 
   /* список работ */
   document.getElementById('count').textContent = list.length + ' ' + pl(list.length, ['проект', 'проекта', 'проектов']);
-  document.getElementById('list').innerHTML = list.map(w => {
+  /* работы с пометкой top: true идут в списке первыми, в том же порядке, что в works.js */
+  const shown = list.filter(w => w.top === true).concat(list.filter(w => w.top !== true));
+  document.getElementById('list').innerHTML = shown.map(w => {
     const id = safeId(w.id), url = safeUrl(w.url), host = url.replace(/^https?:\/\//, '').replace(/\/$/, '');
     return '<article class="work" id="w-' + id + '" aria-labelledby="t-' + id + '">' +
       '<a class="cover" href="' + esc(url) + '" target="_blank" rel="noopener" style="--c:' + safeColor(w.color) + '" aria-label="Открыть сайт ' + esc(w.name) + '">' +
