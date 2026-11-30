@@ -79,8 +79,8 @@ header{display:flex;align-items:center;justify-content:space-between;gap:16px;pa
 .mlist a:last-child{border:0}
 
 /* обложка */
-.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:end;height:clamp(560px,58vw,820px);background:linear-gradient(#EEEEEE,#E0E0E0);overflow:hidden}
-.hero img{height:clamp(560px,58vw,820px);width:auto;max-width:none}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:end;height:clamp(560px,58vw,820px);background:linear-gradient(#EEEEEE 0%,#EEEEEE 15%,#EDEDED 30%,#ECECEC 40%,#EBEBEB 50%,#EAEAEA 60%,#E9E9E9 70%,#E6E6E6 80%,#E5E5E5 90%,#E3E3E3 100%);overflow:hidden}
+.hero img{height:clamp(560px,58vw,820px);width:auto;max-width:none;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%)}
 .hero-l,.hero-r{padding:0 clamp(16px,3vw,48px) clamp(28px,4vw,56px);display:flex;flex-direction:column;gap:16px}
 .hero-l .serif{font-size:clamp(30px,3.4vw,48px);line-height:1.05}
 .hero-r{align-items:flex-end;text-align:right}
