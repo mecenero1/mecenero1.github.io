@@ -467,14 +467,16 @@ html{scroll-behavior:auto}
     <a class="btn sun pf-all rv" href="portfolio/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg>Все работы в&nbsp;портфолио</a>
   </div>
 </section>
-<script src="portfolio/works.js?v=20261130c"></script>
+<script src="portfolio/works.js?v=20261130d"></script>
 <script>
 (()=>{
   const box=document.getElementById('pfList');
-  const list=((typeof WORKS!=='undefined'&&Array.isArray(WORKS))?WORKS:[]).filter(w=>w.home!==false).slice(-4);
   const all=(typeof WORKS!=='undefined'&&Array.isArray(WORKS))?WORKS:[];
+  const main=all.find(w=>w.main===true&&w.home!==false);
+  const homeAll=all.filter(w=>w.home!==false&&w!==main);
+  const list=main?[main].concat(homeAll.slice(-3)):homeAll.slice(-4);
   const th=document.getElementById('pfThumbs'),cnt=document.getElementById('pfCount');
-  if(th){const t=all.filter(w=>w.home!==false).slice(-3),k=[[-30,-13],[0,0],[30,13]];
+  if(th){const t=main?(x=>{x.splice(1,0,main);return x})(homeAll.slice(-2)):homeAll.slice(-3),k=[[-30,-13],[0,0],[30,13]];
     th.innerHTML=t.map((w,i)=>'<img src="portfolio/img/'+String(w.id).replace(/[^a-z0-9_-]/gi,'')+'-phone.webp'+(w.v?'?v='+String(w.v).replace(/[^0-9a-z]/gi,''):'')+'" alt="" width="560" height="1212" decoding="async" style="--x:'+k[i+(3-t.length)][0]+'px;--r:'+k[i+(3-t.length)][1]+'deg;z-index:'+(i===1?2:1)+'">').join('')}
   if(cnt&&all.length){const n=all.length,a=n%10,b=n%100,f=a===1&&b!==11?'сайт':(a>=2&&a<=4&&(b<12||b>14))?'сайта':'сайтов';cnt.textContent=n+' '+f+' с описанием и ссылками'}
   if(!box||!list.length)return;
