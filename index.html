@@ -475,7 +475,7 @@ html{scroll-behavior:auto}
   const all=(typeof WORKS!=='undefined'&&Array.isArray(WORKS))?WORKS:[];
   const th=document.getElementById('pfThumbs'),cnt=document.getElementById('pfCount');
   if(th){const t=all.filter(w=>w.home!==false).slice(-3),k=[[-30,-13],[0,0],[30,13]];
-    th.innerHTML=t.map((w,i)=>'<img src="portfolio/img/'+String(w.id).replace(/[^a-z0-9_-]/gi,'')+'-phone.webp" alt="" width="560" height="1212" decoding="async" style="--x:'+k[i+(3-t.length)][0]+'px;--r:'+k[i+(3-t.length)][1]+'deg;z-index:'+(i===1?2:1)+'">').join('')}
+    th.innerHTML=t.map((w,i)=>'<img src="portfolio/img/'+String(w.id).replace(/[^a-z0-9_-]/gi,'')+'-phone.webp'+(w.v?'?v='+String(w.v).replace(/[^0-9a-z]/gi,''):'')+'" alt="" width="560" height="1212" decoding="async" style="--x:'+k[i+(3-t.length)][0]+'px;--r:'+k[i+(3-t.length)][1]+'deg;z-index:'+(i===1?2:1)+'">').join('')}
   if(cnt&&all.length){const n=all.length,a=n%10,b=n%100,f=a===1&&b!==11?'сайт':(a>=2&&a<=4&&(b<12||b>14))?'сайта':'сайтов';cnt.textContent=n+' '+f+' с описанием и ссылками'}
   if(!box||!list.length)return;
   const esc=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -484,7 +484,7 @@ html{scroll-behavior:auto}
   box.innerHTML=list.map((w,i)=>{
     const u=esc(url(w.url)),id=sid(w.id),n=esc(w.name);
     return '<article class="pf rv" style="--d:'+((i%2)*0.08).toFixed(2)+'s">'+
-      '<a class="pf-cover" href="'+u+'" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт '+n+'"><img src="portfolio/img/'+id+'.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="'+n+': сайт на компьютере и телефоне"></a>'+
+      '<a class="pf-cover" href="'+u+'" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт '+n+'"><img src="portfolio/img/'+id+'.webp'+(w.v?'?v='+String(w.v).replace(/[^0-9a-z]/gi,''):'')+'" width="1600" height="1000" loading="lazy" decoding="async" alt="'+n+': сайт на компьютере и телефоне"></a>'+
       '<p class="pf-type">'+esc(w.type)+'</p><h3 class="pf-name">'+n+'</h3><p class="pf-text">'+esc(w.text)+'</p>'+
       (Array.isArray(w.done)&&w.done.length?'<ul class="pf-done" aria-label="Что сделано">'+w.done.map(d=>'<li>'+esc(d)+'</li>').join('')+'</ul>':'')+
       '<a class="btn" href="'+u+'" target="_blank" rel="noopener noreferrer">Открыть сайт<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>'+

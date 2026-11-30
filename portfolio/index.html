@@ -163,9 +163,10 @@ img{display:block;max-width:100%;height:auto}
   const shown = list.filter(w => w.top === true).concat(list.filter(w => w.top !== true));
   document.getElementById('list').innerHTML = shown.map(w => {
     const id = safeId(w.id), url = safeUrl(w.url), host = url.replace(/^https?:\/\//, '').replace(/\/$/, '');
+    const ver = w.v ? '?v=' + String(w.v).replace(/[^0-9a-z]/gi, '') : '';
     return '<article class="work" id="w-' + id + '" aria-labelledby="t-' + id + '">' +
       '<a class="cover" href="' + esc(url) + '" target="_blank" rel="noopener" style="--c:' + safeColor(w.color) + '" aria-label="Открыть сайт ' + esc(w.name) + '">' +
-        '<img src="img/' + id + '.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="' + esc(w.name) + ': сайт на компьютере и телефоне"></a>' +
+        '<img src="img/' + id + '.webp' + ver + '" width="1600" height="1000" loading="lazy" decoding="async" alt="' + esc(w.name) + ': сайт на компьютере и телефоне"></a>' +
       '<div class="wt">' +
         '<span class="wtype">' + esc(w.type) + '</span>' +
         '<h3 class="wname" id="t-' + id + '">' + esc(w.name) + MARK + '</h3>' +
@@ -182,9 +183,10 @@ img{display:block;max-width:100%;height:auto}
   const n = last.length, mid = (n - 1) / 2;
   fan.innerHTML = last.map((w, i) => {
     const k = i - mid, id = safeId(w.id);
+    const ver = w.v ? '?v=' + String(w.v).replace(/[^0-9a-z]/gi, '') : '';
     const style = '--x:calc(var(--sp) * ' + k + ');--y:' + (Math.abs(k) * Math.abs(k) * 10 + Math.abs(k) * 6) + 'px;--r:' + (k * 6.5) + 'deg;z-index:' + (10 - Math.round(Math.abs(k))) + ';transition-delay:' + (0.12 + i * 0.07) + 's';
     return '<button class="card" type="button" role="listitem" data-go="w-' + id + '" style="' + style + '" aria-label="' + esc(w.name) + ', перейти к описанию">' +
-      '<img src="img/' + id + '-phone.webp" width="560" height="1212" alt="" decoding="async">' +
+      '<img src="img/' + id + '-phone.webp' + ver + '" width="560" height="1212" alt="" decoding="async">' +
       '<span class="tag" aria-hidden="true">' + esc(w.name) + '</span></button>';
   }).join('');
   fan.addEventListener('click', e => {
