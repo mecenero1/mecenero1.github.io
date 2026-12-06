@@ -10,13 +10,13 @@
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="mecenero">
 <meta property="og:url" content="https://mecenero1.github.io/">
-<meta property="og:image" content="https://mecenero.ru/assets/preview-ink.jpg">
+<meta property="og:image" content="https://mecenero.ru/assets/mecenero-birch.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="mecenero — сайты для кофеен, брендов и бизнеса">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://mecenero.ru/assets/preview-ink.jpg">
+<meta name="twitter:image" content="https://mecenero.ru/assets/mecenero-birch.jpg">
 <link rel="canonical" href="https://mecenero1.github.io/">
 <link rel="apple-touch-icon" href="https://mecenero1.github.io/apple-touch-icon-ink.png">
 <meta property="og:title" content="mecenero — сайты для бизнеса">
@@ -403,7 +403,16 @@ html{scroll-behavior:auto}
 @media(hover:hover){.pf-cover:hover img{transform:scale(1.03)}}
 @media(max-width:820px){.pf-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
-<link rel="stylesheet" href="ink.css"></head>
+<link rel="stylesheet" href="ink.css"><style>
+section:has(> .ink-star){position:relative}
+.ink-star{position:absolute;width:clamp(22px,3vw,44px);height:auto;pointer-events:none;right:7%;top:12px}
+#top>.ink-star{top:clamp(84px,14vh,130px);right:10%;transform:rotate(12deg)}
+#works>.ink-star{left:10%;transform:rotate(-16deg)}
+#services>.ink-star{right:18%;transform:rotate(24deg)}
+#steps>.ink-star{left:21%;transform:rotate(-9deg)}
+#contact>.ink-star{right:8%;transform:rotate(14deg)}
+@media(max-width:600px){#top>.ink-star{top:80px;width:20px}}
+</style></head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
 <header class="nav band" id="nav">
@@ -428,8 +437,8 @@ html{scroll-behavior:auto}
 
 <div class="wrap">
 <main id="main">
-<section class="hero band" id="top">
-  <video class='walker' muted loop playsinline preload='none' poster='assets/walker.jpg' data-src='assets/walker.mp4' aria-hidden='true'></video><img class='birch' src='assets/birch.jpg' alt=''><div class='hero-in'>
+<section class="hero band" id="top"><img class="ink-star" src="assets/ink-star.png" alt="">
+  <video class='walker' muted loop playsinline preload='none' poster='assets/walker.jpg' data-src='assets/walker.mp4' aria-hidden='true'></video><div class='hero-in'>
     <div class="hlogo" aria-hidden="true"><span class="logo"></span></div>
     <h1 class="h1"><span class="w" style="--i:0"><span>Делаю</span></span> <span class="w" style="--i:1"><span>сайты</span></span> <span class="w" style="--i:2"><span>для&nbsp;бизнеса&nbsp;—</span></span> <span class="w" style="--i:3"><span>от&nbsp;визитки</span></span> <span class="w" style="--i:4"><span>до&nbsp;интернет-</span></span><wbr><span class="w" style="--i:5"><span>магазина</span></span></h1>
     <div class="hero-txt">
@@ -448,7 +457,7 @@ html{scroll-behavior:auto}
 
 <div class="track" id="track" aria-hidden="true"><div class="horse-runner"><video class='horse' muted loop playsinline preload='none' poster='assets/horse.jpg' data-src='assets/horse.mp4' aria-hidden='true'></video></div></div>
 
-<section class="band sec" id="works" aria-labelledby="works-t">
+<section class="band sec" id="works" aria-labelledby="works-t"><img class="ink-star" src="assets/ink-star.png" alt="">
   <div class="in">
     <div class="head"><h2 class="h2 sw" id="works-t">Мои работы</h2><p class="sub rv">Живые сайты, которые я&nbsp;сделал. Нажмите на&nbsp;обложку, чтобы открыть сайт.</p></div>
     <div class='pf-grid'><article class='pf'><a class='pf-cover' href='https://mecenero1.github.io/gazu/' target='_blank' rel='noopener noreferrer'><img src='assets/gazu.webp' width='1600' height='1000' loading='lazy' alt='GAZU: сайт на компьютере и телефоне'></a><p class='pf-type'>Сайт магазина одежды</p><h3 class='pf-name'>GAZU</h3><p class='pf-text'>Чёрно-белый сайт магазина в стиле модного журнала: огромное имя бренда за моделью на первом экране, каталог из четырёх разделов с крупными фото, подписка на рассылку с двумя согласиями и документы для покупателей.</p><ul class='pf-done'><li>дизайн и вёрстка</li><li>каталог</li><li>подписка с согласиями</li><li>документы по законам РФ</li></ul><a class='btn' href='https://mecenero1.github.io/gazu/' target='_blank' rel='noopener noreferrer'>Открыть сайт</a></article>
@@ -474,14 +483,14 @@ html{scroll-behavior:auto}
   </div>
 </section>
 
-<section class="band sec" id="services" aria-labelledby="services-t">
+<section class="band sec" id="services" aria-labelledby="services-t"><img class="ink-star" src="assets/ink-star.png" alt="">
   <div class="in">
     <div class="head"><h2 class="h2 sw" id="services-t">Что я&nbsp;делаю</h2><p class="sub rv">Откройте формат, чтобы увидеть, что входит в&nbsp;работу и&nbsp;кому он&nbsp;подходит.</p></div>
     <div class="svc rv" id="svc"></div>
   </div>
 </section>
 
-<section class='band sec' id='steps' aria-labelledby='steps-t'><video class='scribble' muted loop playsinline preload='none' poster='assets/scribble.jpg' data-src='assets/scribble.mp4' aria-hidden='true'></video>
+<section class='band sec' id='steps' aria-labelledby='steps-t'><img class="ink-star" src="assets/ink-star.png" alt=""><video class='scribble' muted loop playsinline preload='none' poster='assets/scribble.jpg' data-src='assets/scribble.mp4' aria-hidden='true'></video>
   <div class="in proc">
     <div class="proc-h"><h2 class="h2 sw" id="steps-t">Как идёт работа</h2><p class="sub rv">Шесть шагов от&nbsp;первого сообщения до&nbsp;запущенного сайта. На&nbsp;каждом понятно, что происходит и&nbsp;что дальше.</p></div>
     <ol class="tl" id="tl"></ol>
@@ -495,7 +504,7 @@ html{scroll-behavior:auto}
   </div>
 </section>
 
-<section class="band contact" id="contact" aria-labelledby="contact-t">
+<section class="band contact" id="contact" aria-labelledby="contact-t"><img class="ink-star" src="assets/ink-star.png" alt="">
   <div class="in">
     <h2 class="hxl sw" id="contact-t">Расскажите, какой сайт вам нужен</h2>
     <p class="lead rv">Пары фраз о&nbsp;вашем деле достаточно, чтобы начать. Лучше всего писать в&nbsp;Telegram: отвечу, задам вопросы и&nbsp;предложу решение.</p>
