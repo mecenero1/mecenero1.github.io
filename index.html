@@ -91,7 +91,18 @@
 .archive .projects{padding:4vw}.archive .projects article{margin:0 0 8vw}.archive .projects article:last-child{margin:0}.archive .projects article span{font-size:4.85vw}.poster{font-size:8vw}.lower{margin:3vw auto 0;font-size:14px}
 }
 @media(prefers-reduced-motion:reduce){#sheets{animation:none}}
-</style></head>
+</style><style>#vinyl,#radioError{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));z-index:1000}
+#vinyl{width:clamp(54px,5vw,78px);aspect-ratio:1;border-radius:50%;background:#ffefd2;padding:2px;box-shadow:0 3px 9px #28170766,0 1px 2px #17080588;transition:scale .18s;touch-action:manipulation}
+#vinyl:active{scale:.93}
+#vinyl:focus-visible{outline:3px solid #3475cd;outline-offset:3px}
+#vinyl svg{display:block;width:100%;height:100%;animation:nyspin 4.5s linear infinite paused}
+#vinyl.on svg{animation-play-state:running}
+#vinyl i{position:absolute;bottom:-2%;right:-2%;width:37%;aspect-ratio:1;background:#ffca39;box-shadow:0 1px 3px #0006;border:1.5px solid #211711;border-radius:50%;display:grid;place-items:center}
+#vinyl i:before{content:'';background:#201c18;width:45%;height:53%;clip-path:polygon(10% 0,100% 50%,10% 100%)}
+#vinyl.on i:before{clip-path:none;background:linear-gradient(90deg,#201c18 35%,transparent 35% 65%,#201c18 65%)}
+#radioError:not(:empty){bottom:calc(104px + env(safe-area-inset-bottom));max-width:230px;padding:10px;background:#fff2ce;color:#201c18;font-size:14px}
+@keyframes nyspin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#vinyl svg{animation:none}}</style></head>
 <body id="top">
 <a class="skip" href="#works">К проектам</a>
 <main>
@@ -243,4 +254,48 @@ tags.forEach(tag=>tag.onclick=()=>{
  sheets.querySelectorAll('article').forEach(a=>a.hidden=tag.dataset.kind!=='all'&&tag.dataset.kind!==a.dataset.type)
 })
 }
+</script><audio id="nyRadio" src="/ny-desk/morning.mp3" preload="none" loop></audio>
+<button id="vinyl" type="button" aria-label="Включить музыку — Good Morning New Yorkers" title="Включить музыку — Good Morning New Yorkers">
+<svg viewBox="0 0 100 100" aria-hidden="true">
+<defs>
+<radialGradient id="wax"><stop stop-color="#444"/><stop offset="1" stop-color="#0d0d0f"/></radialGradient>
+<path id="labelArc" d="M35 50a15 15 0 0 1 30 0"/>
+</defs>
+<circle cx="50" cy="50" r="48" stroke="#181414" stroke-width="2" fill="url(#wax)"/>
+<path fill="#fff" opacity=".24" d="M50 50 9 28Q15 16 32 7ZM50 50 91 72Q85 84 68 93Z"/>
+<g fill="none" stroke="#08080a" stroke-width="1.25" opacity=".8"><circle cx="50" cy="50" r="24"/><circle cx="50" cy="50" r="26.35"/><circle cx="50" cy="50" r="28.7"/><circle cx="50" cy="50" r="31.05"/><circle cx="50" cy="50" r="33.4"/><circle cx="50" cy="50" r="35.75"/><circle cx="50" cy="50" r="38.1"/><circle cx="50" cy="50" r="40.45"/><circle cx="50" cy="50" r="42.8"/><circle cx="50" cy="50" r="45.150000000000006"/></g>
+<circle cx="50" cy="50" r="21" fill="#c53721" stroke="#140d0b" stroke-width="2"/>
+<text font-family="Arial,sans-serif" font-weight="bold" font-size="7" fill="#fff2cd"><textPath href="#labelArc" startOffset="50%" text-anchor="middle">NYC</textPath></text>
+<circle cx="50" cy="50" r="4" fill="#fff0c8" stroke="#2b170f" stroke-width="2"/>
+<path stroke="#ffdf97" stroke-width="2" d="M41 60h18m-14 4h10"/>
+</svg><i aria-hidden="true"></i></button>
+<span id="radioError" role="status"></span>
+<script>
+(()=>{
+ const audio=document.getElementById('nyRadio'),button=document.getElementById('vinyl'),error=document.getElementById('radioError'),modal=document.getElementById('viewer')
+ let timer
+ function sync(){
+  const on=!audio.paused
+  button.classList.toggle('on',on)
+  button.title=(on?'Поставить на паузу':'Включить музыку')+' — Good Morning New Yorkers'
+  button.setAttribute('aria-label',button.title)
+ }
+ function failed(){
+  audio.pause()
+  sync()
+  error.textContent='Не удалось включить музыку. Нажми ещё раз.'
+  clearTimeout(timer)
+  timer=setTimeout(()=>error.textContent='',4500)
+ }
+ button.onclick=()=>{
+  error.textContent=''
+  if(!audio.paused){audio.pause();return}
+  if(audio.error)audio.load()
+  audio.play().catch(e=>{if(e.name!=='AbortError')failed()})
+ }
+ audio.addEventListener('play',sync)
+ audio.addEventListener('pause',sync)
+ audio.addEventListener('error',failed)
+ new MutationObserver(()=>{(modal.open?modal:document.body).append(button,error)}).observe(modal,{attributes:true,attributeFilter:['open']})
+})()
 </script></body></html>
