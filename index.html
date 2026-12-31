@@ -53,7 +53,7 @@
 .archive.opening .pocket{transform:rotateX(-89deg)}
 .archive.opening .printout{translate:0 -8%}
 .archive [hidden]{display:none!important}
-#sheets{background:var(--dust) 0 0/150px,var(--card);background-blend-mode:overlay;padding:1.65vw;border-radius:1.3vw;box-shadow:0 6px 15px #47241333;scroll-margin-top:1rem;animation:unpack .38s ease-out}
+.sheets{background:var(--dust) 0 0/150px,var(--card);background-blend-mode:overlay;padding:1.65vw;border-radius:1.3vw;box-shadow:0 6px 15px #47241333;scroll-margin-top:1rem;animation:unpack .38s ease-out}
 @keyframes unpack{from{transform:translateY(2rem);opacity:0}}
 .folders{display:flex;gap:.45rem;align-items:center;flex-wrap:wrap;margin-bottom:1.5vw}
 .folders [data-kind]{padding:.65em .9em;font-weight:700;font-size:.94rem;border-radius:.42em}
@@ -77,18 +77,40 @@
 .slip{font-size:2.2cqw}.slip i{font-size:1.8cqw}.stamp{bottom:38%;right:5%;font-size:3.3cqw}.unlock{bottom:6%;padding:.69em 1.35em}
 .archive .ny{right:-4%;top:10%;width:21%}.archive:not(.open) .flight{display:none}
 .archive.open{width:109%;margin-left:-4.5%}.archive.open .flight{display:none}
-#sheets{padding:3vw;border-radius:3vw}.folders{gap:.15rem;justify-content:space-between;margin-bottom:3vw}
+.sheets{padding:3vw;border-radius:3vw}.folders{gap:.15rem;justify-content:space-between;margin-bottom:3vw}
 .folders [data-kind]{padding:.65em .36em;font-size:clamp(12px,3.55vw,18px)}
 .folders .shut{order:-1;width:100%;margin-bottom:2vw}
 .archive .projects{padding:4vw}.archive .projects article{margin:0 0 8vw}.archive .projects article:last-child{margin:0}.archive .projects article span{font-size:4.85vw}.lower{margin:3vw auto 0;font-size:14px}
 }
-@media(prefers-reduced-motion:reduce){#sheets{animation:none}}
+@media(prefers-reduced-motion:reduce){.sheets{animation:none}}
 
 .archive .projects article.plain-shot .row{justify-content:space-between;align-items:baseline;gap:1.5cqw;flex-wrap:wrap}
 .archive .projects article.plain-shot .row h3{position:static;transform:none;width:auto;color:var(--ink);font:700 7cqw/1.1 Inter,Arial,sans-serif;letter-spacing:-.05em;text-shadow:none}
 .projects .plain-shot .project-image{border-radius:0;box-shadow:none;background:none;aspect-ratio:auto}
 .projects .plain-shot .project-image:after{content:none}
 .projects .plain-shot .project-image img{height:auto;transform:none}
+
+@media(min-width:761px){
+ .portfolio-files{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2vw}
+ .portfolio-files .archive{width:100%;min-width:0}
+ .portfolio-files .archive.open{grid-column:1/-1}
+ .portfolio-files:has(.open) .archive:not(.open){display:none}
+ .portfolio-files .unlock{font-size:clamp(12px,3cqw,20px);padding:.8em 1.15em}
+ .portfolio-files .stamp{right:4%}
+ .portfolio-files .ledger{font-size:2.55cqw}
+ .portfolio-files .entry{font-size:1.55cqw}
+ .portfolio-files .archive .flight{left:-6%}
+}
+.portfolio-files .ledger strong:first-child{font-size:3.1cqw;letter-spacing:-.04em}
+.portfolio-files .file:focus-visible{outline:3px solid #193e82;outline-offset:6px}
+.game-sticker{position:absolute;width:14%;right:2%;top:9%;z-index:3;transform:rotate(11deg);filter:drop-shadow(0 3px 2px #32100355)}
+.game-files .stamp{color:#193e82}
+.game-files .folders strong{margin-left:1vw}
+@media(min-width:1000px){.game-files .projects{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5vw}}
+.archive .projects article.study .row h3{left:6%;width:89%;text-align:left;font-size:var(--title-size);letter-spacing:-.055em}
+.archive .projects article.study .project-image:after{background:linear-gradient(90deg,#09060e44,transparent 83%)}
+@media(max-width:760px){.game-files .folders strong{margin-bottom:2vw}.game-sticker{width:19%;right:-2%}.portfolio-files .ledger strong:first-child{font-size:3.6cqw}}
+.portfolio-files .ledger strong:first-child{max-width:39%;line-height:1.04}.portfolio-files .archive:not(.game-files) .ledger strong:first-child{font-size:2.55cqw}
 </style><style>#vinyl,#radioError{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));z-index:1000}
 #vinyl{width:clamp(54px,5vw,78px);aspect-ratio:1;border-radius:50%;background:#ffefd2;padding:2px;box-shadow:0 3px 9px #28170766,0 1px 2px #17080588;transition:scale .18s;touch-action:manipulation}
 #vinyl:active{scale:.93}
@@ -137,7 +159,7 @@
 </section>
 <section class="block work" id="works">
 <div class="row"><h2>Мои работы<svg aria-hidden="true" class="stars" viewBox="0 0 90 76"><path d="M37 9L40 29 60 34 41 41 42 61 29 46 8 53 20 34 11 19 29 24 37 9 40 27M65 6L68 16 79 15 71 22 75 31 64 26 56 33 58 22 49 17 61 16ZM72 47L76 54 85 53 78 59 81 67 73 63 65 68 67 59 60 55 69 55Z" stroke-width="2.8"/></svg></h2><a href="https://t.me/mecenerostd" class="under" target="_blank" rel="noopener">Проекты в Telegram</a></div>
-<div class="archive">
+<div class="portfolio-files"><div class="archive">
 
 <svg class="margin-art decal ny" aria-hidden="true" viewBox="0 0 202 139">
 <defs>
@@ -153,22 +175,22 @@
 <path stroke-width="2.6" d="M63 14 67 42 94 52 68 58 60 86 48 61 19 62 42 44 35 16 56 33 63 14 64 41 88 51M24 60 49 57 59 81M52 72Q44 98 15 111M42 67Q31 86 11 90M61 94Q44 125 9 134M25 112 18 115 M35 118 18 129 M77 69 83 80 94 80 86 88 89 98 79 93 68 100 72 87 64 82 75 81Z"/>
 </svg>
 
-<button class="file" aria-expanded="false" aria-controls="sheets" aria-label="Открыть папку со всеми работами">
+<button class="file" aria-expanded="false" aria-controls="sheets" aria-label="Открыть папку с сайтами и приложениями">
 <span class="back kraft"></span>
 <span class="slip black">MECENERO STUDIO <i>PROJECT FILES</i></span>
 <span class="slip grey">АРХИВ ПРОЕКТОВ <i>ДИЗАЙН И РАЗРАБОТКА</i></span>
-<img class="printout pyltsa" src="/frambini/art/preview.jpg" alt=""><img class="printout gazu" src="/ny-desk/cooldock-hd.webp" alt=""><img class="printout kromka" src="/ny-desk/rubezh-hd.webp" alt="">
+<img class="printout pyltsa" src="/frambini/art/preview.jpg" alt=""><img class="printout gazu" src="/ny-desk/cooldock-hd.webp" alt=""><img class="printout kromka" src="/ny-desk/zerno-hd.webp" alt="">
 <span class="pocket kraft">
-<span class="ledger"><strong>ПОРТФОЛИО</strong><strong>ЛИЧНОЕ ДЕЛО</strong></span>
-<span class="entry"><span>АВТОР<b>mecenero</b></span><span>СОДЕРЖАНИЕ<b>Сайты, приложения, игры</b></span></span>
-<span class="ruled"></span><span class="stamp">13 РАБОТ</span>
+<span class="ledger"><strong>САЙТЫ И ПРИЛОЖЕНИЯ</strong><strong>ЛИЧНОЕ ДЕЛО</strong></span>
+<span class="entry"><span>АВТОР<b>mecenero</b></span><span>СОДЕРЖАНИЕ<b>Веб-проекты</b></span></span>
+<span class="ruled"></span><span class="stamp">10 РАБОТ</span>
 <span class="unlock">Открыть папку</span>
 </span></button>
-<div id="sheets" hidden>
-<div class="folders"><button data-kind="all" aria-pressed="true">Все 13</button><button data-kind="sites" aria-pressed="false">Сайты</button><button data-kind="apps" aria-pressed="false">Приложения</button><button data-kind="games" aria-pressed="false">Игры</button><button class="shut">Закрыть папку</button></div>
+<div class="sheets" id="sheets" hidden>
+<div class="folders"><button data-kind="all" aria-pressed="true">Все 10</button><button data-kind="sites" aria-pressed="false">Сайты</button><button data-kind="apps" aria-pressed="false">Приложения</button><button class="shut">Закрыть папку</button></div>
 <div class="projects"><article style="--title-size:11cqw" data-type="sites"><a class="project-image" href="https://mecenero.ru/cooldock/" target="_blank" rel="noopener" aria-label="Открыть CoolDock"><img loading="lazy" decoding="async" alt="" src="/cooldock/night.webp"></a><div class="row"><h3>CoolDock</h3><span>Приложение для Mac</span></div></article>
 <article style="--title-size:11cqw" data-type="sites"><button class="cover project-image" aria-label="Посмотреть проект Frambini" data-url="https://mecenero.ru/frambini/" data-caption="Концепт сайта для ягод в шоколаде. Можно рассмотреть упаковку, сравнить девять вкусов и узнать, как подать десерт."><picture><source srcset="/ny-desk/art-frambini.webp"><img width="1920" height="1200" loading="lazy" decoding="async" src="/frambini/art/preview.jpg" alt="Розовая главная страница Frambini с малиной в шоколаде"></picture></button><div class="row"><h3>Frambini</h3><span>Ягоды в шоколаде</span></div></article>
-<article style="--title-size:11cqw" data-type="games"><a class="project-image" href="https://mecenero.ru/rubezh/" target="_blank" rel="noopener" aria-label="Открыть Рубеж"><img loading="lazy" decoding="async" alt="" src="/ny-desk/rubezh-hd.webp"></a><div class="row"><h3>Рубеж</h3><span>Оборона крепости</span></div></article><article style="--title-size:11cqw" data-type="sites"><a class="project-image" href="https://mecenero.ru/zerno-coffee/" target="_blank" rel="noopener" aria-label="Открыть Зерно"><img loading="lazy" decoding="async" alt="" src="/zerno-coffee/latte.webp"></a><div class="row"><h3>Зерно</h3><span>Кофейня</span></div></article><article class="plain-shot" data-type="sites"><button class="cover project-image" aria-label="Посмотреть проект GAZU" data-url="https://mecenero.ru/gazu/" data-caption="Каталог в стиле модного журнала. Покупатель выбирает вещи из четырёх коллекций и может подписаться на новые поступления."><img width="1776" height="1100" loading="lazy" src="/ny-desk/gazu-flat.jpg" alt="Главная страница проекта GAZU"></button><div class="row"><h3>GAZU</h3><span>Магазин одежды</span></div></article><article class="plain-shot" data-type="sites"><button class="cover project-image" aria-label="Посмотреть проект SILK" data-url="https://mecenero.ru/silk/" data-caption="На одной странице собраны работы мастера, услуги и цены. Записаться можно через Telegram, MAX или по телефону."><img width="1600" height="1000" loading="lazy" src="/ny-desk/silk-flat.jpg" alt="Главная страница проекта SILK"></button><div class="row"><h3>SILK</h3><span>Нейл-студия</span></div></article>
+<article style="--title-size:11cqw" data-type="sites"><a class="project-image" href="https://mecenero.ru/zerno-coffee/" target="_blank" rel="noopener" aria-label="Открыть Зерно"><img loading="lazy" decoding="async" alt="" src="/zerno-coffee/latte.webp"></a><div class="row"><h3>Зерно</h3><span>Кофейня</span></div></article><article class="plain-shot" data-type="sites"><button class="cover project-image" aria-label="Посмотреть проект GAZU" data-url="https://mecenero.ru/gazu/" data-caption="Каталог в стиле модного журнала. Покупатель выбирает вещи из четырёх коллекций и может подписаться на новые поступления."><img width="1776" height="1100" loading="lazy" src="/ny-desk/gazu-flat.jpg" alt="Главная страница проекта GAZU"></button><div class="row"><h3>GAZU</h3><span>Магазин одежды</span></div></article><article class="plain-shot" data-type="sites"><button class="cover project-image" aria-label="Посмотреть проект SILK" data-url="https://mecenero.ru/silk/" data-caption="На одной странице собраны работы мастера, услуги и цены. Записаться можно через Telegram, MAX или по телефону."><img width="1600" height="1000" loading="lazy" src="/ny-desk/silk-flat.jpg" alt="Главная страница проекта SILK"></button><div class="row"><h3>SILK</h3><span>Нейл-студия</span></div></article>
 
 
 <article class="plain-shot" data-type="sites"><button class="cover project-image" aria-label="Посмотреть проект Кромка" data-url="https://mecenero.ru/kromka/" data-caption="3D-медальон реагирует на движение мыши. Можно посмотреть работы барберов, сравнить цены и записаться к своему мастеру."><img width="1776" height="1100" loading="lazy" src="/ny-desk/kromka-flat.jpg" alt="Главная страница проекта Кромка"></button><div class="row"><h3>Кромка</h3><span>Барбершоп</span></div></article>
@@ -176,12 +198,25 @@
 
 
 <article style="--title-size:11cqw" data-type="sites"><button class="cover project-image" aria-label="Посмотреть проект Пыльца" data-url="https://mecenero.ru/pyltsa/" data-caption="Посетитель может собрать свой букет в конструкторе, сохранить понравившиеся цветы и оформить заказ в корзине."><picture><source srcset="/ny-desk/art-pyltsa.webp"><img width="1600" height="1000" loading="lazy" src="ny-desk/pyltsa.webp" alt="Главная страница проекта Пыльца"></picture></button><div class="row"><h3>Пыльца</h3><span>Цветочная мастерская</span></div></article>
-<article class="plain-shot" data-type="apps"><a class="project-image" href="https://mecenero.ru/letopis/" target="_blank" rel="noopener" aria-label="Открыть Летопись"><img loading="lazy" decoding="async" alt="" src="/ny-desk/letopis-hd.webp"></a><div class="row"><h3>Летопись</h3><span>История России</span></div></article>
+<article class="study" style="--title-size:12cqw" data-type="apps"><a class="project-image" href="https://mecenero.ru/letopis/" target="_blank" rel="noopener" aria-label="Открыть Летопись"><img loading="lazy" decoding="async" alt="" src="/ny-desk/history-cover.webp"></a><div class="row"><h3>Летопись</h3><span>История России</span></div></article>
 <article class="plain-shot" data-type="apps"><a class="project-image" href="https://mecenero.ru/domoschet/" target="_blank" rel="noopener" aria-label="Открыть Домосчёт"><img loading="lazy" decoding="async" alt="" src="/domoschet/assets/og.jpg"></a><div class="row"><h3>Домосчёт</h3><span>Калькулятор расходов</span></div></article>
-<article class="plain-shot" data-type="apps"><a class="project-image" href="https://mecenero.ru/ege-obshchestvo/" target="_blank" rel="noopener" aria-label="Открыть тренажёр ЕГЭ по обществознанию"><img loading="lazy" decoding="async" alt="" src="/ny-desk/ege-obshchestvo-hd.webp"></a><div class="row"><h3>Обществознание</h3><span>Тренажёр ЕГЭ</span></div></article>
-<article style="--title-size:9.6cqw" data-type="games"><a class="project-image" href="https://t.me/mecenerostd/35" target="_blank" rel="noopener" aria-label="История любви — посмотреть пост в Telegram"><img loading="lazy" decoding="async" alt="" src="/ny-desk/love-hd.webp"></a><div class="row"><h3>История любви</h3><span>Игра · пост в Telegram</span></div></article>
-<article style="--title-size:11cqw" data-type="games"><a class="project-image" href="https://mecenero.ru/genesis/" target="_blank" rel="noopener" aria-label="Открыть GENESIS"><img loading="lazy" decoding="async" alt="" src="/ny-desk/genesis-hd.webp"></a><div class="row"><h3>GENESIS</h3><span>Симулятор цивилизации</span></div></article></div>
+<article class="study" style="--title-size:8.2cqw" data-type="apps"><a class="project-image" href="https://mecenero.ru/ege-obshchestvo/" target="_blank" rel="noopener" aria-label="Открыть тренажёр ЕГЭ по обществознанию"><img loading="lazy" decoding="async" alt="" src="/ny-desk/social-cover.webp"></a><div class="row"><h3>Обществознание</h3><span>Тренажёр ЕГЭ</span></div></article>
+
+</div>
 <button class="shut lower">Закрыть папку</button></div></div>
+<div class="archive game-files" id="games"><button class="file" aria-expanded="false" aria-controls="game-sheets" aria-label="Открыть папку с играми">
+<span class="back kraft"></span>
+<span class="slip black">MECENERO STUDIO <i>GAME FILES</i></span>
+<span class="slip grey">АРХИВ ИГР <i>ИГРЫ</i></span>
+<img class="printout pyltsa" src="/ny-desk/love-hd.webp" alt=""><img class="printout gazu" src="/ny-desk/rubezh-hd.webp" alt=""><img class="printout kromka" src="/ny-desk/genesis-hd.webp" alt="">
+<svg aria-hidden="true" class="game-sticker" viewBox="0 0 34 31"><path stroke="#fff9ed" stroke-width="4" fill="#24151d" d="M2 6h4V2h8v4h6V2h8v4h4v11h-4v4h-4v4h-4v4h-6v-4h-4v-4H6v-4H2Z"/><path fill="#f43132" d="M5 9h4V5h4v4h8V5h4v4h4v6h-4v4h-4v3h-3v4h-2v-4h-3v-3H9v-4H5Z"/><path fill="#fff" d="M8 10h4v4H8Z"/></svg><span class="pocket kraft">
+<span class="ledger"><strong>ИГРЫ</strong><strong>ЛИЧНОЕ ДЕЛО</strong></span>
+<span class="entry"><span>АВТОР<b>mecenero</b></span><span>СОДЕРЖАНИЕ<b>Браузерные игры</b></span></span>
+<span class="ruled"></span><span class="stamp">3 ИГРЫ</span>
+<span class="unlock">Открыть папку</span>
+</span></button><div class="sheets" id="game-sheets" hidden><div class="folders"><strong>Игры · 3</strong><button class="shut">Закрыть папку</button></div><div class="projects"><article style="--title-size:11cqw" data-type="games"><a class="project-image" href="https://mecenero.ru/rubezh/" target="_blank" rel="noopener" aria-label="Открыть Рубеж"><img loading="lazy" decoding="async" alt="" src="/ny-desk/rubezh-hd.webp"></a><div class="row"><h3>Рубеж</h3><span>Оборона крепости</span></div></article>
+<article style="--title-size:9.6cqw" data-type="games"><a class="project-image" href="https://t.me/mecenerostd/35" target="_blank" rel="noopener" aria-label="История любви — посмотреть пост в Telegram"><img loading="lazy" decoding="async" alt="" src="/ny-desk/love-hd.webp"></a><div class="row"><h3>История любви</h3><span>Игра · пост в Telegram</span></div></article>
+<article style="--title-size:11cqw" data-type="games"><a class="project-image" href="https://mecenero.ru/genesis/" target="_blank" rel="noopener" aria-label="Открыть GENESIS"><img loading="lazy" decoding="async" alt="" src="/ny-desk/genesis-hd.webp"></a><div class="row"><h3>GENESIS</h3><span>Симулятор цивилизации</span></div></article></div><button class="shut lower">Закрыть папку</button></div></div></div>
 </section>
 <section class="block pad" id="services"><div class="split"><div><h2>Услуги</h2><div class="face" aria-hidden="true"></div></div><div id="svc"></div></div>
 <div id="niches">
@@ -229,7 +264,8 @@
 </dialog>
 <script>
 {
-const file=document.querySelector('.file'),archive=file.parentElement,sheets=document.querySelector('#sheets'),tags=[...sheets.querySelectorAll('[data-kind]')];
+for(const file of document.querySelectorAll('.archive .file')){
+const archive=file.parentElement,sheets=document.getElementById(file.getAttribute('aria-controls')),tags=[...sheets.querySelectorAll('[data-kind]')];
 const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
 function reveal(el){el.focus({preventScroll:true});archive.scrollIntoView({block:'start',behavior:reduce()?'instant':'smooth'})}
 file.onclick=()=>{
@@ -252,6 +288,7 @@ tags.forEach(tag=>tag.onclick=()=>{
  tags.forEach(t=>t.setAttribute('aria-pressed',String(t===tag)))
  sheets.querySelectorAll('article').forEach(a=>a.hidden=tag.dataset.kind!=='all'&&tag.dataset.kind!==a.dataset.type)
 })
+}
 }
 </script><audio id="nyRadio" src="/ny-desk/morning.mp3" preload="none" loop></audio>
 <button id="vinyl" type="button" aria-label="Включить музыку — Good Morning New Yorkers" title="Включить музыку — Good Morning New Yorkers">
