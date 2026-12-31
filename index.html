@@ -148,7 +148,7 @@
 <span class="back kraft"></span>
 <span class="slip black">MECENERO STUDIO <i>PROJECT FILES</i></span>
 <span class="slip grey">АРХИВ ПРОЕКТОВ <i>ДИЗАЙН И РАЗРАБОТКА</i></span>
-<img class="printout pyltsa" src="/frambini/art/preview.jpg" alt=""><img class="printout gazu" src="/ny-desk/cooldock-hd.webp" alt=""><img class="printout kromka" src="/ny-desk/rubezh-hd.webp" alt="">
+<img class="printout pyltsa" src="ny-desk/pyltsa.webp" alt=""><img class="printout gazu" src="ny-desk/gazu.webp" alt=""><img class="printout kromka" src="ny-desk/kromka.webp" alt="">
 <span class="pocket kraft">
 <span class="ledger"><strong>ПОРТФОЛИО</strong><strong>ЛИЧНОЕ ДЕЛО</strong></span>
 <span class="entry"><span>АВТОР<b>mecenero</b></span><span>СОДЕРЖАНИЕ<b>Сайты, приложения, игры</b></span></span>
@@ -243,14 +243,16 @@ tags.forEach(tag=>tag.onclick=()=>{
  tags.forEach(t=>t.setAttribute('aria-pressed',String(t===tag)))
  sheets.querySelectorAll('article').forEach(a=>a.hidden=tag.dataset.kind!=='all'&&tag.dataset.kind!==a.dataset.type)
 })
-function openGames(){
- if(location.hash!=='#games')return
- sheets.querySelector('[data-kind="games"]').click()
- if(file.hidden)reveal(sheets.querySelector('[data-kind="games"]'))
+function showCollection(){
+ const kind=location.hash==='#games'?'games':location.hash==='#portfolio'?'all':null
+ if(!kind)return
+ const tag=tags.find(t=>t.dataset.kind===kind)
+ tag.click()
+ if(file.hidden)reveal(tag)
  else file.click()
 }
-window.addEventListener('hashchange',openGames)
-openGames()
+window.addEventListener('hashchange',showCollection)
+showCollection()
 }
 </script><audio id="nyRadio" src="/ny-desk/morning.mp3" preload="none" loop></audio>
 <button id="vinyl" type="button" aria-label="Включить музыку — Good Morning New Yorkers" title="Включить музыку — Good Morning New Yorkers">
